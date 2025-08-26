@@ -6,7 +6,7 @@ import { Link } from "wouter";
 import SEOHead from "@/components/SEOHead";
 import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
 import { generateSimpleDelawareMapsEmbed } from "@/utils/delawareGoogleMaps";
-import type { Municipality } from "@/data/sussexCountyMunicipalities";
+import type { Municipality } from "@/data/oceanCountyMunicipalities";
 
 interface LocationPageProps {
   municipality: Municipality;
@@ -47,10 +47,10 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
   return (
     <>
       <SEOHead 
-        title={`${name} Golf Carts | DENAGO & EVOLUTION Sales & Rentals Delaware`}
-        description={`Professional golf cart sales, rentals, and service in ${name}, Delaware. DENAGO and EVOLUTION electric vehicles with expert service throughout Delaware.`}
-        keywords={`${name} golf carts, ${slug} golf cart sales, Delaware golf cart rentals, DENAGO ${name}, EVOLUTION ${name}, Delaware golf carts`}
-        canonicalUrl={`https://delawaregolfcarts.com${municipality.url}`}
+        title={`${name} Golf Carts | DENAGO & EVOLUTION Sales & Rentals Ocean County NJ`}
+        description={`Professional golf cart sales, rentals, and service in ${name}, New Jersey. DENAGO and EVOLUTION electric vehicles with expert service throughout Ocean County.`}
+        keywords={`${name} golf carts, ${slug} golf cart sales, Ocean County golf cart rentals, DENAGO ${name}, EVOLUTION ${name}, New Jersey golf carts`}
+        canonicalUrl={`https://bayvillegolfcarts.com${municipality.url}`}
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_ZIJgnM0qSLqCnmqzAiha0w_Tcds7ckvRe6FNLFDKo_aDg_1755541056710.jpeg"
         ogType="website"
       />
@@ -70,7 +70,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
             </h1>
             <p className="text-xl md:text-2xl mb-8 max-w-4xl mx-auto">
               Premium DENAGO and EVOLUTION electric golf cart sales, rentals, and service 
-              in {name}, Delaware. Your trusted Delaware golf cart specialists.
+              in {name}, New Jersey. Your trusted Ocean County golf cart specialists.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:1-844-844-6638">
@@ -153,7 +153,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                       <Mail className="w-5 h-5 text-theme-orange mr-3" />
                       <div>
                         <p className="font-semibold">Email</p>
-                        <p className="text-gray-600">info@delawaregolfcarts.com</p>
+                        <p className="text-gray-600">info@bayvillegolfcarts.com</p>
                       </div>
                     </div>
                     <div className="flex items-center">
@@ -167,7 +167,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                       <MapPin className="w-5 h-5 text-theme-orange mr-3" />
                       <div>
                         <p className="font-semibold">Service Area</p>
-                        <p className="text-gray-600">{name} & Delaware</p>
+                        <p className="text-gray-600">{name} & Ocean County</p>
                       </div>
                     </div>
                   </div>
@@ -185,7 +185,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                 Find Us in {name}
               </h2>
               <p className="text-xl text-gray-600">
-                We serve {name} and all surrounding areas in Delaware
+                We serve {name} and all surrounding areas in Ocean County, New Jersey
               </p>
             </div>
             
@@ -201,7 +201,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                         <MapPin className="w-5 h-5 text-theme-orange mr-3" />
                         <div>
                           <p className="font-semibold">Primary Service Location</p>
-                          <p className="text-gray-600">{name}, Delaware</p>
+                          <p className="text-gray-600">{name}, New Jersey</p>
                         </div>
                       </div>
                       <div className="flex items-center">
@@ -215,7 +215,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                         <Star className="w-5 h-5 text-theme-orange mr-3" />
                         <div>
                           <p className="font-semibold">Coverage Area</p>
-                          <p className="text-gray-600">All of Delaware</p>
+                          <p className="text-gray-600">All of Ocean County</p>
                         </div>
                       </div>
                     </div>
@@ -232,7 +232,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title={`Map of ${name}, Delaware - Delaware Golf Carts Service Area`}
+                  title={`Map of ${name}, New Jersey - Bayville Golf Carts Service Area`}
                 />
               </div>
             </div>
@@ -246,8 +246,8 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
               Ready to Get Started in {name}?
             </h2>
             <p className="text-xl mb-8">
-              Contact Delaware Golf Carts today for expert golf cart sales, rentals, and service 
-              throughout {name} and all of Delaware.
+              Contact Bayville Golf Carts today for expert golf cart sales, rentals, and service 
+              throughout {name} and all of Ocean County.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:1-844-844-6638">

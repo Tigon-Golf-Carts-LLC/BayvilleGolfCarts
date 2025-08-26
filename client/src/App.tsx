@@ -23,80 +23,37 @@ import NewAboutPage from "@/pages/NewAboutPage";
 import EcoImpactPage from "@/pages/EcoImpactPage";
 import FinancingPage from "@/pages/FinancingPage";
 
-// Delaware County Pages
-import NewCastleCountyPage from "@/pages/counties/NewCastleCountyPage";
-import KentCountyPage from "@/pages/counties/KentCountyPage";
-import SussexCountyPage from "@/pages/counties/SussexCountyPage";
+// Ocean County Pages
 
-// New Castle County Location Pages
+// Ocean County Location Pages
 import {
-  ArdenPage,
-  ArdencroftPage,
-  ArdentownPage,
-  BellefontePage,
-  ClaytonPage,
-  DelawareCityPage,
-  ElsmerePage,
-  MiddletownPage,
-  NewCastlePage,
-  NewarkPage,
-  NewportPage,
-  OdessaPage,
-  SmyrnaPage,
-  TownsendPage,
-  WilmingtonPage
-} from "@/pages/locations/NewCastleCountyLocationPages";
+  BayvillePage,
+  TomsRiverPage,
+  BeachwoodPage,
+  OceanGatePage,
+  PineBeachPage,
+  IslandHeightsPage,
+  SouthTomsRiverPage,
+  SeasideHeightsPage,
+  SeasideParkPage,
+  LanokaHarborPage,
+  BerkeleyShoresPage,
+  BarnegatPage,
+  LaceyTownshipPage,
+  ManchesterTownshipPage,
+  OceanTownshipPage,
+  LittleEggHarborPage,
+  TuckertonPage,
+  BarnegatLightPage,
+  BeachHavenPage,
+  SurfCityPage,
+  ShipBottomPage,
+  LongBeachTownshipPage,
+  StaffordTownshipPage,
+  BerkeleyTownshipPage
+} from "@/pages/locations/OceanCountyLocationPages";
 
-// Kent County Location Pages
-import {
-  BowersPage,
-  CamdenPage,
-  CheswoldPage,
-  DoverPage,
-  FarmingtonPage,
-  FeltonPage,
-  FredericaPage,
-  HarringtonPage,
-  HartlyPage,
-  HoustonPage,
-  KentonPage,
-  LeipsicPage,
-  LittleCreekPage,
-  MagnoliaPage,
-  MilfordKentPage,
-  ViolaPage,
-  WoodsidePage,
-  WyomingPage
-} from "@/pages/locations/KentCountyLocationPages";
 
-// Sussex County Location Pages
-import {
-  BethanyBeachPage,
-  BethelPage,
-  BladesPage,
-  BridgevillePage,
-  DagsboroPage,
-  DelmarPage,
-  DeweyBeachPage,
-  EllendalesPage,
-  FenwickIslandPage,
-  FrankfordPage,
-  GeorgetownPage,
-  GreenwoodPage,
-  HenlopenAcresPage,
-  LaurelPage,
-  LewesPage,
-  MilfordPage,
-  MillsboroPage,
-  MillvillePage,
-  MiltonPage,
-  OceanViewPage,
-  RehobothBeachPage,
-  SeafordPage,
-  SelbyvillePage,
-  SlaughterBeachPage,
-  SouthBethanyPage
-} from "@/pages/locations/SussexCountyLocationPages";
 
 import { PrivacyPolicyPage } from "@/pages/PrivacyPolicyPage";
 import { TermsOfServicePage } from "@/pages/TermsOfServicePage";
@@ -165,10 +122,10 @@ export default function App() {
             <Route path="/privacy" component={PrivacyPolicyPage} />
             <Route path="/terms" component={TermsOfServicePage} />
             
-            {/* Delaware County Pages */}
-            <Route path="/new-castle-county-golf-carts" component={NewCastleCountyPage} />
-            <Route path="/kent-county-golf-carts" component={KentCountyPage} />
-            <Route path="/sussex-county-golf-carts" component={SussexCountyPage} />
+            {/* Ocean County Pages */}
+            <Route path="/toms-river-golf-carts" component={TomsRiverPage} />
+            <Route path="/seaside-heights-golf-carts" component={SeasideHeightsPage} />
+            <Route path="/beachwood-golf-carts" component={BeachwoodPage} />
 
             {/* Policy Pages */}
             <Route path="/policies/terms-conditions" component={TermsConditionsPage} />
@@ -183,69 +140,33 @@ export default function App() {
             <Route path="/policies/ethics-policy" component={EthicsPolicyPage} />
             <Route path="/policies/staffing-report" component={StaffingReportPage} />
 
-            {/* New Castle County Municipality Pages - All 15 locations */}
-            <Route path="/arden-golf-carts" component={ArdenPage} />
-            <Route path="/ardencroft-golf-carts" component={ArdencroftPage} />
-            <Route path="/ardentown-golf-carts" component={ArdentownPage} />
-            <Route path="/bellefonte-golf-carts" component={BellefontePage} />
-            <Route path="/clayton-golf-carts" component={ClaytonPage} />
-            <Route path="/delaware-city-golf-carts" component={DelawareCityPage} />
-            <Route path="/elsmere-golf-carts" component={ElsmerePage} />
-            <Route path="/middletown-golf-carts" component={MiddletownPage} />
-            <Route path="/new-castle-golf-carts" component={NewCastlePage} />
-            <Route path="/newark-golf-carts" component={NewarkPage} />
-            <Route path="/newport-golf-carts" component={NewportPage} />
-            <Route path="/odessa-golf-carts" component={OdessaPage} />
-            <Route path="/smyrna-golf-carts" component={SmyrnaPage} />
-            <Route path="/townsend-golf-carts" component={TownsendPage} />
-            <Route path="/wilmington-golf-carts" component={WilmingtonPage} />
+            {/* Ocean County Municipality Pages - All 24 locations */}
+            <Route path="/bayville-golf-carts" component={BayvillePage} />
+            <Route path="/toms-river-golf-carts" component={TomsRiverPage} />
+            <Route path="/beachwood-golf-carts" component={BeachwoodPage} />
+            <Route path="/ocean-gate-golf-carts" component={OceanGatePage} />
+            <Route path="/pine-beach-golf-carts" component={PineBeachPage} />
+            <Route path="/island-heights-golf-carts" component={IslandHeightsPage} />
+            <Route path="/south-toms-river-golf-carts" component={SouthTomsRiverPage} />
+            <Route path="/seaside-heights-golf-carts" component={SeasideHeightsPage} />
+            <Route path="/seaside-park-golf-carts" component={SeasideParkPage} />
+            <Route path="/lanoka-harbor-golf-carts" component={LanokaHarborPage} />
+            <Route path="/berkeley-shores-golf-carts" component={BerkeleyShoresPage} />
+            <Route path="/barnegat-golf-carts" component={BarnegatPage} />
+            <Route path="/lacey-township-golf-carts" component={LaceyTownshipPage} />
+            <Route path="/manchester-township-golf-carts" component={ManchesterTownshipPage} />
+            <Route path="/ocean-township-golf-carts" component={OceanTownshipPage} />
+            <Route path="/little-egg-harbor-golf-carts" component={LittleEggHarborPage} />
+            <Route path="/tuckerton-golf-carts" component={TuckertonPage} />
+            <Route path="/barnegat-light-golf-carts" component={BarnegatLightPage} />
+            <Route path="/beach-haven-golf-carts" component={BeachHavenPage} />
+            <Route path="/surf-city-golf-carts" component={SurfCityPage} />
+            <Route path="/ship-bottom-golf-carts" component={ShipBottomPage} />
+            <Route path="/long-beach-township-golf-carts" component={LongBeachTownshipPage} />
+            <Route path="/stafford-township-golf-carts" component={StaffordTownshipPage} />
+            <Route path="/berkeley-township-golf-carts" component={BerkeleyTownshipPage} />
 
-            {/* Kent County Municipality Pages - All 18 locations */}
-            <Route path="/bowers-golf-carts" component={BowersPage} />
-            <Route path="/camden-golf-carts" component={CamdenPage} />
-            <Route path="/cheswold-golf-carts" component={CheswoldPage} />
-            <Route path="/dover-golf-carts" component={DoverPage} />
-            <Route path="/farmington-golf-carts" component={FarmingtonPage} />
-            <Route path="/felton-golf-carts" component={FeltonPage} />
-            <Route path="/frederica-golf-carts" component={FredericaPage} />
-            <Route path="/harrington-golf-carts" component={HarringtonPage} />
-            <Route path="/hartly-golf-carts" component={HartlyPage} />
-            <Route path="/houston-golf-carts" component={HoustonPage} />
-            <Route path="/kenton-golf-carts" component={KentonPage} />
-            <Route path="/leipsic-golf-carts" component={LeipsicPage} />
-            <Route path="/little-creek-golf-carts" component={LittleCreekPage} />
-            <Route path="/magnolia-golf-carts" component={MagnoliaPage} />
-            <Route path="/milford-golf-carts-kent" component={MilfordKentPage} />
-            <Route path="/viola-golf-carts" component={ViolaPage} />
-            <Route path="/woodside-golf-carts" component={WoodsidePage} />
-            <Route path="/wyoming-golf-carts" component={WyomingPage} />
 
-            {/* Sussex County Municipality Pages - All 24 locations */}
-            <Route path="/bethany-beach-golf-carts" component={BethanyBeachPage} />
-            <Route path="/bethel-golf-carts" component={BethelPage} />
-            <Route path="/blades-golf-carts" component={BladesPage} />
-            <Route path="/bridgeville-golf-carts" component={BridgevillePage} />
-            <Route path="/dagsboro-golf-carts" component={DagsboroPage} />
-            <Route path="/delmar-golf-carts" component={DelmarPage} />
-            <Route path="/dewey-beach-golf-carts" component={DeweyBeachPage} />
-            <Route path="/ellendale-golf-carts" component={EllendalesPage} />
-            <Route path="/fenwick-island-golf-carts" component={FenwickIslandPage} />
-            <Route path="/frankford-golf-carts" component={FrankfordPage} />
-            <Route path="/georgetown-golf-carts" component={GeorgetownPage} />
-            <Route path="/greenwood-golf-carts" component={GreenwoodPage} />
-            <Route path="/henlopen-acres-golf-carts" component={HenlopenAcresPage} />
-            <Route path="/laurel-golf-carts" component={LaurelPage} />
-            <Route path="/lewes-golf-carts" component={LewesPage} />
-            <Route path="/milford-golf-carts" component={MilfordPage} />
-            <Route path="/millsboro-golf-carts" component={MillsboroPage} />
-            <Route path="/millville-golf-carts" component={MillvillePage} />
-            <Route path="/milton-golf-carts" component={MiltonPage} />
-            <Route path="/ocean-view-golf-carts" component={OceanViewPage} />
-            <Route path="/rehoboth-beach-golf-carts" component={RehobothBeachPage} />
-            <Route path="/seaford-golf-carts" component={SeafordPage} />
-            <Route path="/selbyville-golf-carts" component={SelbyvillePage} />
-            <Route path="/slaughter-beach-golf-carts" component={SlaughterBeachPage} />
-            <Route path="/south-bethany-golf-carts" component={SouthBethanyPage} />
 
             {/* All vehicle detail pages handled by dynamic VehicleDetailPage component */}
 

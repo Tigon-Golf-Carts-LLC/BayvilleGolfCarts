@@ -36,14 +36,14 @@ export default function Navigation() {
             <div className="rounded-lg">
               <img 
                 src="/attached_assets/Delaware Golf Carts_1756222749921.png" 
-                alt="Delaware Golf Carts Logo" 
+                alt="Bayville Golf Carts Logo" 
                 className="h-20 w-20 object-contain"
               />
             </div>
             <Link href="/">
               <div className="cursor-pointer">
                 <div className="text-lg font-bold text-theme-primary" style={{lineHeight: '1.1'}}>
-                  DELAWARE<br />
+                  BAYVILLE<br />
                   GOLF CARTS
                 </div>
               </div>
@@ -67,26 +67,26 @@ export default function Navigation() {
                 </Link>
               ))}
               
-              {/* Counties Dropdown */}
+              {/* Areas Dropdown */}
               <DropdownMenu>
                 <DropdownMenuTrigger className="flex items-center px-3 py-2 text-sm font-medium text-gray-700 hover:text-gray-900 transition-colors">
-                  Counties
+                  Areas
                   <ChevronDown className="ml-1 h-4 w-4" />
                 </DropdownMenuTrigger>
                 <DropdownMenuContent align="end">
                   <DropdownMenuItem asChild>
-                    <Link href="/new-castle-county-golf-carts" className="w-full">
-                      New Castle County
+                    <Link href="/toms-river-golf-carts" className="w-full">
+                      Toms River
                     </Link>
                   </DropdownMenuItem>
                   <DropdownMenuItem asChild>
-                    <Link href="/kent-county-golf-carts" className="w-full">
-                      Kent County
+                    <Link href="/seaside-heights-golf-carts" className="w-full">
+                      Seaside Heights
                     </Link>
                   </DropdownMenuItem>
                   <DropdownMenuItem asChild>
-                    <Link href="/sussex-county-golf-carts" className="w-full">
-                      Sussex County
+                    <Link href="/beachwood-golf-carts" className="w-full">
+                      Beachwood
                     </Link>
                   </DropdownMenuItem>
                 </DropdownMenuContent>
@@ -153,31 +153,31 @@ export default function Navigation() {
                     </Link>
                   ))}
                   
-                  {/* Mobile Counties Section */}
+                  {/* Mobile Areas Section */}
                   <div className="border-t pt-4">
                     <div className="text-sm font-semibold text-gray-500 uppercase tracking-wider mb-2">
-                      Counties
+                      Areas
                     </div>
                     <Link
-                      href="/new-castle-county-golf-carts"
+                      href="/toms-river-golf-carts"
                       className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
-                      New Castle County
+                      Toms River
                     </Link>
                     <Link
-                      href="/kent-county-golf-carts"
+                      href="/seaside-heights-golf-carts"
                       className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
-                      Kent County
+                      Seaside Heights
                     </Link>
                     <Link
-                      href="/sussex-county-golf-carts"
+                      href="/beachwood-golf-carts"
                       className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
-                      Sussex County
+                      Beachwood
                     </Link>
                   </div>
                   

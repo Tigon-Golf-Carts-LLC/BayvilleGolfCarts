@@ -9,25 +9,25 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
     const baseStructuredData = {
       "@context": "https://schema.org",
       "@type": "Organization",
-      "name": "Rehoboth Golf Carts",
-      "description": "Premier golf cart dealership in Sussex County, Delaware specializing in electric golf carts, sales, service, rentals, and financing serving Rehoboth Beach, Lewes, Bethany Beach, and all Delaware beaches.",
-      "url": "https://rehobothgolfcarts.com",
-      "logo": "https://rehobothgolfcarts.com/attached_assets/Lackawanna County Golf Carts_1753809066045.png",
-      "image": "https://rehobothgolfcarts.com/attached_assets/Lackawanna County Golf Carts_1753809066045.png",
+      "name": "Bayville Golf Carts",
+      "description": "Premier golf cart dealership in Ocean County, New Jersey specializing in electric golf carts, sales, service, rentals, and financing serving Bayville, Toms River, Seaside Heights, and all Ocean County communities.",
+      "url": "https://bayvillegolfcarts.com",
+      "logo": "https://bayvillegolfcarts.com/attached_assets/Delaware Golf Carts_1756222749921.png",
+      "image": "https://bayvillegolfcarts.com/attached_assets/Delaware Golf Carts_1756222749921.png",
       "telephone": "1-844-844-6638",
-      "email": "info@rehobothgolfcarts.com",
+      "email": "info@bayvillegolfcarts.com",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "123 Golf Cart Lane",
-        "addressLocality": "Rehoboth Beach",
-        "addressRegion": "DE",
-        "postalCode": "19971",
+        "addressLocality": "Bayville",
+        "addressRegion": "NJ",
+        "postalCode": "08721",
         "addressCountry": "US"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "38.7215",
-        "longitude": "-75.0760"
+        "latitude": "39.9090",
+        "longitude": "-74.1521"
       },
       "openingHours": [
         "Mo-Fr 09:00-18:00",
@@ -35,7 +35,7 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
       ],
       "serviceArea": {
         "@type": "AdministrativeArea",
-        "name": "Sussex County, Delaware"
+        "name": "Ocean County, New Jersey"
       },
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
@@ -132,7 +132,7 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
         "@type": "Organization",
         "provider": {
           "@type": "Organization",
-          "name": "Lehigh County Golf Carts"
+          "name": "Bayville Golf Carts"
         }
       } as any;
     }
