@@ -12,24 +12,24 @@ export default function LocationSchema({
   municipalityName, 
   municipalityType, 
   pageType = 'location',
-  latitude = "38.7215",
-  longitude = "-75.0760"
+  latitude = "39.9106",
+  longitude = "-74.1569"
 }: LocationSchemaProps) {
   useEffect(() => {
     const baseStructuredData = {
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
-      "name": `Delaware Golf Carts - ${municipalityName} ${municipalityType}`,
-      "description": `Professional golf cart sales, service, and rentals serving ${municipalityName} ${municipalityType}, Delaware. Premium DENAGO and Evolution electric golf carts available.`,
-      "url": `https://delawaregolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-golf-carts`,
-      "logo": "https://delawaregolfcarts.com/attached_assets/Delaware Golf Carts_logo.png",
-      "image": "https://delawaregolfcarts.com/attached_assets/Delaware Golf Carts_logo.png",
+      "name": `Bayville Golf Carts - ${municipalityName} ${municipalityType}`,
+      "description": `Professional golf cart sales, service, and rentals serving ${municipalityName} ${municipalityType}, New Jersey. Premium DENAGO and Evolution electric golf carts available.`,
+      "url": `https://bayvillegolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-golf-carts`,
+      "logo": "https://bayvillegolfcarts.com/attached_assets/Delaware Golf Carts_logo.png",
+      "image": "https://bayvillegolfcarts.com/attached_assets/Delaware Golf Carts_logo.png",
       "telephone": "1-844-844-6638",
-      "email": "info@delawaregolfcarts.com",
+      "email": "info@bayvillegolfcarts.com",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": municipalityName,
-        "addressRegion": "DE",
+        "addressRegion": "NJ",
         "addressCountry": "US"
       },
       "geo": {
@@ -42,10 +42,10 @@ export default function LocationSchema({
         "name": `${municipalityName} ${municipalityType}`,
         "containedInPlace": {
           "@type": "AdministrativeArea",
-          "name": "Delaware",
+          "name": "Ocean County",
           "containedInPlace": {
             "@type": "State",
-            "name": "Delaware"
+            "name": "New Jersey"
           }
         }
       },
@@ -96,8 +96,8 @@ export default function LocationSchema({
         ...baseStructuredData,
         "@type": ["LocalBusiness", "RentalCarAgency"],
         "name": `Golf Cart Rentals - ${municipalityName} ${municipalityType}`,
-        "description": `Professional golf cart rentals in ${municipalityName} ${municipalityType}, Montgomery County. Daily, weekly, and monthly rental options available for events, recreation, and personal use.`,
-        "url": `https://delawaregolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-rentals`,
+        "description": `Professional golf cart rentals in ${municipalityName} ${municipalityType}, Ocean County. Daily, weekly, and monthly rental options available for events, recreation, and personal use.`,
+        "url": `https://bayvillegolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-rentals`,
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
           "name": `Golf Cart Rental Services in ${municipalityName} ${municipalityType}`,

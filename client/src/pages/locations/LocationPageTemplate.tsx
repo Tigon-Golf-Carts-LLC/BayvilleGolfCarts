@@ -5,7 +5,7 @@ import { MapPin, Phone, Mail, Clock, Star, Shield, Truck, ArrowRight } from "luc
 import { Link } from "wouter";
 import SEOHead from "@/components/SEOHead";
 import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
-import { generateSimpleDelawareMapsEmbed } from "@/utils/delawareGoogleMaps";
+import { generateSimpleOceanCountyMapsEmbed } from "@/utils/oceanCountyGoogleMaps";
 import type { Municipality } from "@/data/oceanCountyMunicipalities";
 
 interface LocationPageProps {
@@ -96,8 +96,8 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                 Golf Cart Services in {name}
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Comprehensive golf cart solutions for residents and businesses in {name}, Delaware. 
-                From sales to service, we're your local Delaware golf cart experts.
+                Comprehensive golf cart solutions for residents and businesses in {name}, New Jersey. 
+                From sales to service, we're your local Ocean County golf cart experts.
               </p>
             </div>
 
@@ -225,7 +225,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
               
               <div className="w-full h-96 rounded-lg shadow-lg overflow-hidden">
                 <iframe
-                  src={generateSimpleDelawareMapsEmbed(name, municipality.coordinates)}
+                  src={generateSimpleOceanCountyMapsEmbed(name, municipality.coordinates)}
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}
