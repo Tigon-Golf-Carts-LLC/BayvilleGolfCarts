@@ -12,8 +12,8 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
       "name": "Bayville Golf Carts",
       "description": "Premier golf cart dealership in Ocean County, New Jersey specializing in electric golf carts, sales, service, rentals, and financing serving Bayville, Toms River, Seaside Heights, and all Ocean County communities.",
       "url": "https://bayvillegolfcarts.com",
-      "logo": "https://bayvillegolfcarts.com/attached_assets/Delaware Golf Carts_1756222749921.png",
-      "image": "https://bayvillegolfcarts.com/attached_assets/Delaware Golf Carts_1756222749921.png",
+      "logo": "https://bayvillegolfcarts.com/attached_assets/Bayville_Golf_Carts_logo.png",
+      "image": "https://bayvillegolfcarts.com/attached_assets/Bayville_Golf_Carts_logo.png",
       "telephone": "1-844-844-6638",
       "email": "info@bayvillegolfcarts.com",
       "address": {
@@ -99,9 +99,9 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
         "worstRating": "1"
       },
       "sameAs": [
-        "https://www.facebook.com/montcogolfcarts",
-        "https://www.instagram.com/montcogolfcarts",
-        "https://www.linkedin.com/company/montcogolfcarts"
+        "https://www.facebook.com/bayvillegolfcarts",
+        "https://www.instagram.com/bayvillegolfcarts",
+        "https://www.linkedin.com/company/bayvillegolfcarts"
       ]
     };
 
@@ -121,7 +121,7 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
         "@type": "Organization",
         "contactPoint": {
           "@type": "ContactPoint",
-          "telephone": "(215) 555-0123",
+          "telephone": "1-844-844-6638",
           "contactType": "customer service",
           "availableLanguage": "English"
         }

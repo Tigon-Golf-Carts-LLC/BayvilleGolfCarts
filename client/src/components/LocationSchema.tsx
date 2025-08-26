@@ -22,8 +22,8 @@ export default function LocationSchema({
       "name": `Bayville Golf Carts - ${municipalityName} ${municipalityType}`,
       "description": `Professional golf cart sales, service, and rentals serving ${municipalityName} ${municipalityType}, New Jersey. Premium DENAGO and Evolution electric golf carts available.`,
       "url": `https://bayvillegolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-golf-carts`,
-      "logo": "https://bayvillegolfcarts.com/attached_assets/Delaware Golf Carts_logo.png",
-      "image": "https://bayvillegolfcarts.com/attached_assets/Delaware Golf Carts_logo.png",
+      "logo": "https://bayvillegolfcarts.com/attached_assets/Bayville_Golf_Carts_logo.png",
+      "image": "https://bayvillegolfcarts.com/attached_assets/Bayville_Golf_Carts_logo.png",
       "telephone": "1-844-844-6638",
       "email": "info@bayvillegolfcarts.com",
       "address": {
