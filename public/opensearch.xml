@@ -4,8 +4,8 @@
   
   <ShortName>Bayville Golf Carts</ShortName>
   <Description>Search New Jersey's premier electric golf cart dealership. DENAGO & Evolution vehicles, sales, service, rentals throughout Ocean County.</Description>
-  <Image width="16" height="16" type="image/x-icon">https://bayvillegolfcarts.com/attached_assets/Delaware Golf Carts (1)_1756223019614.png</Image>
-  <Image width="64" height="64" type="image/png">https://bayvillegolfcarts.com/attached_assets/Delaware Golf Carts (1)_1756223019614.png</Image>
+  <Image width="16" height="16" type="image/x-icon">https://bayvillegolfcarts.com/attached_assets/BAYVILLE GOLF CARTS_1756300900325.png</Image>
+  <Image width="64" height="64" type="image/png">https://bayvillegolfcarts.com/attached_assets/BAYVILLE GOLF CARTS_1756300900325.png</Image>
   
   <Url type="text/html" method="get" template="https://bayvillegolfcarts.com/search?q={searchTerms}"/>
   <Url type="application/opensearchdescription+xml" rel="self" template="https://bayvillegolfcarts.com/opensearch.xml"/>
@@ -29,6 +29,6 @@
   <moz:SearchForm>https://bayvillegolfcarts.com/</moz:SearchForm>
   <moz:UpdateInterval>7</moz:UpdateInterval>
   <moz:UpdateUrl>https://bayvillegolfcarts.com/opensearch.xml</moz:UpdateUrl>
-  <moz:IconUpdateUrl>https://bayvillegolfcarts.com/attached_assets/Delaware Golf Carts (1)_1756223019614.png</moz:IconUpdateUrl>
+  <moz:IconUpdateUrl>https://bayvillegolfcarts.com/attached_assets/BAYVILLE GOLF CARTS_1756300900325.png</moz:IconUpdateUrl>
   
 </OpenSearchDescription>
