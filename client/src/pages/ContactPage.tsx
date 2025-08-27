@@ -74,14 +74,14 @@ export default function ContactPage() {
   const contactInfo = [
     {
       icon: MapPin,
-      label: "Delaware Golf Carts - Main Location",
-      value: "123 Golf Cart Lane, Delaware 19971",
+      label: "Bayville Golf Carts - Main Location",
+      value: "123 Golf Cart Lane, Bayville NJ 08721",
       phone: "1-844-844-6638",
     },
     {
       icon: MapPin,
-      label: "Delaware Statewide Service Area",
-      value: "Serving all Delaware counties and municipalities",
+      label: "Ocean County Service Area",
+      value: "Serving all Ocean County municipalities and communities",
       phone: "1-844-844-6638",
     },
     {

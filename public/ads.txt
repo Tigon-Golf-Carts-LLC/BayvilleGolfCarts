@@ -1,14 +1,14 @@
-# ads.txt - Delaware Golf Carts
+# ads.txt - Bayville Golf Carts
 # Authorized Digital Sellers Declaration
 
 # ADVERTISING TRANSPARENCY DECLARATION
-# This file identifies authorized digital advertising sellers for delawaregolfcarts.com
+# This file identifies authorized digital advertising sellers for bayvillegolfcarts.com
 # in compliance with IAB Tech Lab ads.txt standard
 
 # BUSINESS ADVERTISING AUTHORIZATION
-# Company: Rehoboth Golf Carts
+# Company: Bayville Golf Carts
 # Industry: Electric Golf Cart & Low Speed Vehicle Dealership
-# Website: https://rehobothgolfcarts.com
+# Website: https://bayvillegolfcarts.com
 # Contact: 1-844-844-6638
 
 # GOOGLE ADVERTISING PLATFORMS (AUTHORIZED)
@@ -43,22 +43,22 @@ bing.com, EXAMPLE123456789, DIRECT, 5d62403b78aa5b02
 # BUSINESS CLASSIFICATION FOR ADVERTISING
 # Primary Industry: Automotive - Electric Vehicles
 # Secondary Industry: Recreation - Golf Equipment
-# Geographic Focus: Sussex County, Delaware
+# Geographic Focus: Ocean County, New Jersey
 # Service Categories: Sales, Service, Rentals, Parts, Financing
 
 # ADVERTISING POLICY STATEMENT
-# Rehoboth Golf Carts maintains strict advertising standards:
+# Bayville Golf Carts maintains strict advertising standards:
 # - Honest and accurate product representation
 # - Transparent pricing without hidden fees
 # - Compliance with automotive advertising regulations
 # - Focus on environmental benefits of electric vehicles
-# - Local market emphasis on Delaware communities
+# - Local market emphasis on New Jersey communities
 
 # AUTHORIZED ADVERTISING CONTENT THEMES
 # - Electric golf cart sales and features
 # - DENAGO and Evolution vehicle specifications
-# - Sussex County delivery and service areas
-# - Delaware LSV regulations and compliance
+# - Ocean County delivery and service areas
+# - New Jersey LSV regulations and compliance
 # - Environmental benefits of electric transportation
 # - Local business expertise and experience
 # - Customer testimonials and satisfaction

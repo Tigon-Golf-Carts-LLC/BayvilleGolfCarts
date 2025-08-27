@@ -41,14 +41,14 @@ export default function HomePage() {
           reviews: [
             {
               author: "John Smith",
-              reviewBody: "Excellent service and quality golf carts. The team at Delaware Golf Carts helped me find the perfect cart for my needs in Rehoboth Beach.",
+              reviewBody: "Excellent service and quality golf carts. The team at Bayville Golf Carts helped me find the perfect cart for my needs in Ocean County.",
               reviewRating: 5,
               datePublished: "2025-01-15",
               headline: "Outstanding service and selection"
             },
             {
               author: "Maria Garcia",
-              reviewBody: "Professional staff and great prices. Highly recommend for anyone looking for golf carts in Delaware.",
+              reviewBody: "Professional staff and great prices. Highly recommend for anyone looking for golf carts in New Jersey.",
               reviewRating: 5,
               datePublished: "2025-01-20",
               headline: "Professional and affordable"
