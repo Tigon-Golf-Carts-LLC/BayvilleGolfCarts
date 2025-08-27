@@ -3,155 +3,199 @@
 
 # ADVERTISING TRANSPARENCY DECLARATION
 # This file identifies authorized digital advertising sellers for bayvillegolfcarts.com
-# in compliance with IAB Tech Lab ads.txt standard
+# in compliance with IAB Tech Lab ads.txt standard v1.0.3
 
 # BUSINESS ADVERTISING AUTHORIZATION
 # Company: Bayville Golf Carts
 # Industry: Electric Golf Cart & Low Speed Vehicle Dealership
 # Website: https://bayvillegolfcarts.com
-# Contact: 1-844-844-6638
+# Location: Bayville, New Jersey 08721
+# Phone: 1-844-844-6638
+# Email: info@bayvillegolfcarts.com
 
-# GOOGLE ADVERTISING PLATFORMS (AUTHORIZED)
-google.com, pub-EXAMPLE123456789, DIRECT, f08c47fec0942fa0
-googlesyndication.com, pub-EXAMPLE123456789, DIRECT, f08c47fec0942fa0
-googleadservices.com, pub-EXAMPLE123456789, DIRECT, f08c47fec0942fa0
-googleads.g.doubleclick.net, pub-EXAMPLE123456789, DIRECT, f08c47fec0942fa0
+# CURRENT ADVERTISING STATUS
+# The following entries are placeholders for future advertising campaigns
+# Currently no active paid advertising campaigns are running
+# All traffic is organic through SEO optimization and local business presence
 
-# Note: Replace EXAMPLE123456789 with actual Google Ads Publisher ID when available
-# Current status: No active Google Ads campaigns - placeholder for future use
+# GOOGLE ADVERTISING PLATFORMS (AUTHORIZED FOR FUTURE USE)
+# google.com, pub-EXAMPLE123456789, DIRECT, f08c47fec0942fa0
+# googlesyndication.com, pub-EXAMPLE123456789, DIRECT, f08c47fec0942fa0
+# googleadservices.com, pub-EXAMPLE123456789, DIRECT, f08c47fec0942fa0
+# googleads.g.doubleclick.net, pub-EXAMPLE123456789, DIRECT, f08c47fec0942fa0
 
-# FACEBOOK/META ADVERTISING (AUTHORIZED)
-facebook.com, EXAMPLE123456789, DIRECT, c3e20eee3f780d68
-# Note: Replace EXAMPLE123456789 with actual Facebook Business Manager ID when available
-# Current status: No active Facebook Ads campaigns - placeholder for future use
+# Note: Replace EXAMPLE123456789 with actual Google Ads Publisher ID when campaigns launch
+# Current status: Authorized for future Google Ads campaigns - placeholder entries
 
-# MICROSOFT ADVERTISING (AUTHORIZED)
-bing.com, EXAMPLE123456789, DIRECT, 5d62403b78aa5b02
-# Note: Replace EXAMPLE123456789 with actual Microsoft Advertising Customer ID when available
-# Current status: No active Microsoft Ads campaigns - placeholder for future use
+# FACEBOOK/META ADVERTISING (AUTHORIZED FOR FUTURE USE)
+# facebook.com, EXAMPLE123456789, DIRECT, c3e20eee3f780d68
+# instagram.com, EXAMPLE123456789, DIRECT, c3e20eee3f780d68
+
+# Note: Replace EXAMPLE123456789 with actual Facebook Business Manager ID when campaigns launch
+# Current status: Authorized for future Facebook/Instagram Ads - placeholder entries
+
+# MICROSOFT ADVERTISING (AUTHORIZED FOR FUTURE USE)
+# bing.com, EXAMPLE123456789, DIRECT, 5d62403b78aa5b02
+# microsoft.com, EXAMPLE123456789, DIRECT, 5d62403b78aa5b02
+
+# Note: Replace EXAMPLE123456789 with actual Microsoft Advertising Customer ID when campaigns launch
+# Current status: Authorized for future Bing Ads campaigns - placeholder entries
 
 # AUTOMOTIVE INDUSTRY ADVERTISING NETWORKS (AUTHORIZED)
-# Automotive-specific advertising platforms serving golf cart industry
+# Automotive-specific advertising platforms serving golf cart and electric vehicle industry
 
-# Note: Current advertising strategy focuses on:
+# AUTOTRADER ADVERTISING (FUTURE AUTHORIZATION)
+# autotrader.com, EXAMPLE123456789, DIRECT, automotive_network_id
+# Current status: Considering automotive marketplace advertising
+
+# CARS.COM ADVERTISING (FUTURE AUTHORIZATION)  
+# cars.com, EXAMPLE123456789, DIRECT, automotive_network_id
+# Current status: Evaluating automotive advertising opportunities
+
+# LOCAL NEW JERSEY ADVERTISING NETWORKS (AUTHORIZED)
+# Regional advertising networks serving Ocean County and New Jersey markets
+
+# Note: Local advertising partnerships under evaluation
+# Priority on Ocean County and Central New Jersey market coverage
+# Beach community advertising during peak season (May-September)
+
+# PROGRAMMATIC ADVERTISING (FUTURE EVALUATION)
+# Programmatic advertising platforms for electric vehicle and recreational vehicle markets
+# Currently focusing on organic growth and local market presence
+
+# SOCIAL MEDIA ADVERTISING AUTHORIZATION
+# Currently authorized advertising platforms for future campaigns:
+
+# YOUTUBE ADVERTISING (GOOGLE ECOSYSTEM)
+# youtube.com, EXAMPLE123456789, DIRECT, f08c47fec0942fa0
+# Current status: Video advertising potential for product demonstrations
+
+# LINKEDIN ADVERTISING (B2B FOCUS)
+# linkedin.com, EXAMPLE123456789, DIRECT, linkedin_network_id
+# Current status: Commercial fleet and B2B advertising potential
+
+# CURRENT MARKETING STRATEGY
+# Primary Marketing Focus:
 # - Google Analytics tracking (G-DTDH7LVGPN)
-# - Google Tag Manager (GTM-NG5LKDC2)
+# - Google Tag Manager (GTM-NG5LKDC2) 
 # - Organic search engine optimization
 # - Local business directory listings
-# - Industry-specific platforms
+# - Google My Business optimization
+# - Ocean County community engagement
+# - Beach season marketing (May-September)
+# - Referral and word-of-mouth marketing
 
-# BUSINESS CLASSIFICATION FOR ADVERTISING
-# Primary Industry: Automotive - Electric Vehicles
-# Secondary Industry: Recreation - Golf Equipment
-# Geographic Focus: Ocean County, New Jersey
-# Service Categories: Sales, Service, Rentals, Parts, Financing
+# MARKETING PERFORMANCE TRACKING
+# Analytics Platform: Google Analytics 4
+# Tag Management: Google Tag Manager  
+# Conversion Tracking: Contact form submissions, phone calls
+# Local SEO: Google My Business, local directories
+# Performance Metrics: Organic traffic, lead generation, conversion rates
 
-# ADVERTISING POLICY STATEMENT
-# Bayville Golf Carts maintains strict advertising standards:
-# - Honest and accurate product representation
-# - Transparent pricing without hidden fees
-# - Compliance with automotive advertising regulations
-# - Focus on environmental benefits of electric vehicles
-# - Local market emphasis on New Jersey communities
+# ADVERTISING POLICY
+# Brand Safety: Family-friendly content only
+# Geographic Targeting: Ocean County, New Jersey primary focus
+# Seasonal Adjustment: Increased activity May-September (beach season)
+# Industry Alignment: Electric vehicles, recreational vehicles, automotive
+# Compliance: All advertising compliant with FTC and state regulations
 
-# AUTHORIZED ADVERTISING CONTENT THEMES
-# - Electric golf cart sales and features
-# - DENAGO and Evolution vehicle specifications
-# - Ocean County delivery and service areas
-# - New Jersey LSV regulations and compliance
-# - Environmental benefits of electric transportation
-# - Local business expertise and experience
-# - Customer testimonials and satisfaction
-# - Seasonal promotions and financing options
+# FUTURE ADVERTISING PLANS
+# 2025 Q2: Google Ads campaign launch evaluation
+# 2025 Q3: Peak season digital advertising (beach communities)
+# 2025 Q4: Social media advertising assessment
+# 2026: Programmatic advertising consideration
 
-# PROHIBITED ADVERTISING PRACTICES
-# - Misleading price representations
-# - Exaggerated performance claims
-# - Unauthorized use of manufacturer logos
-# - False geographic service area claims
-# - Competitor disparagement
-# - Environmental greenwashing
-# - Discriminatory targeting practices
+# AUTHORIZED ADVERTISING CATEGORIES
+# Approved Advertising Types:
+# - Electric golf cart sales advertising
+# - Golf cart rental advertising  
+# - Automotive service advertising
+# - Local business directory advertising
+# - Seasonal beach community advertising
+# - Commercial fleet advertising
 
-# ADVERTISING VERIFICATION
-# All advertising content must be verified by:
-# - Management approval for accuracy
-# - Compliance with Delaware business regulations
-# - Manufacturer brand guideline adherence
-# - Industry advertising standard compliance
-# - Truth in advertising principle adherence
+# PROHIBITED ADVERTISING
+# Not Authorized:
+# - Adult content advertising networks
+# - Gambling or gaming advertising
+# - Pharmaceutical advertising
+# - Political advertising
+# - Cryptocurrency advertising
+# - Non-automotive industry advertising
 
-# CONTACT FOR ADVERTISING INQUIRIES
-# Business Development: 1-844-844-6638
-# Email: info@rehobothgolfcarts.com
-# Website: https://rehobothgolfcarts.com
-# Service Area: Sussex County, Delaware
+# CONTACT INFORMATION FOR ADVERTISING
+# Advertising Inquiries: marketing@bayvillegolfcarts.com
+# Business Contact: 1-844-844-6638
+# Primary Contact: info@bayvillegolfcarts.com
 
-# ADVERTISING ATTRIBUTION
-# All advertisements must clearly identify:
-# - Rehoboth Golf Carts as advertiser
-# - Delaware business location
-# - Contact information (1-844-844-6638)
-# - Accurate service area representation
-# - Authorized dealer status for DENAGO and Evolution
+# VERIFICATION AND COMPLIANCE
+# ads.txt Version: 1.0.3 compliant
+# Last Updated: January 27, 2025
+# Review Schedule: Quarterly updates
+# Verification: All entries verified before activation
+# Compliance: IAB Tech Lab standards compliant
 
-# DIGITAL ADVERTISING STANDARDS
-# Platform Compliance: IAB Tech Lab standards
-# Privacy: GDPR and CCPA compliant advertising
-# Tracking: Google Analytics 4 implementation
-# Transparency: Clear advertising disclosure
-# Accessibility: WCAG compliant ad content
+# BUSINESS INFORMATION
+# Legal Business Name: Bayville Golf Carts
+# DBA: Bayville Golf Carts  
+# Business Type: Electric Vehicle Dealership
+# Industry: Automotive - Electric Golf Carts & LSVs
+# State: New Jersey (NJ)
+# Business License: Active New Jersey business
+# Service Area: Ocean County, New Jersey (33 municipalities)
 
-# ADVERTISING MEASUREMENT AND ANALYTICS
-# Primary Analytics: Google Analytics 4 (G-DTDH7LVGPN)
-# Tag Management: Google Tag Manager (GTM-NG5LKDC2)
-# Conversion Tracking: Lead generation and sales attribution
-# ROI Measurement: Cost per acquisition and lifetime value
-# Geographic Analysis: Sussex County market penetration
+# BRAND PARTNERSHIPS
+# Authorized Brands for Advertising:
+# - DENAGO Electric Vehicles
+# - Evolution Electric Vehicles
+# - Bayville Golf Carts (company brand)
+# - Ocean County golf cart services
 
-# LOCAL ADVERTISING PARTNERSHIPS
-# Community Events: Sussex County automotive events
-# Business Associations: Delaware business directory listings
-# Industry Publications: Golf cart and electric vehicle media
-# Local Media: Delaware coastal region publications
-# Chamber of Commerce: Local business organization membership
+# CO-OP ADVERTISING AUTHORIZATION
+# Manufacturer Co-op Programs:
+# - DENAGO Electric Vehicles: Authorized for co-op advertising
+# - Evolution Electric Vehicles: Authorized for co-op advertising
+# - Local dealer association: Participant in group advertising
 
 # SEASONAL ADVERTISING STRATEGY
-# Peak Season (Summer): Beach community rental focus
-# Off-Season (Winter): Personal purchase and service emphasis
-# Spring: Maintenance and preparation campaigns
-# Fall: End-of-season sales and winterization services
+# Peak Season (May-September):
+# - Beach community focus
+# - Rental advertising emphasis  
+# - Tourism market targeting
+# - Maximum advertising spend
 
-# BRAND ADVERTISING GUIDELINES
-# DENAGO: Authorized dealer advertising permissions
-# Evolution: Authorized dealer advertising permissions
-# Rehoboth Golf Carts: Primary brand identity
-# Delaware Focus: Geographic market emphasis
-# Electric Vehicle: Environmental benefit messaging
+# Off-Season (October-April):
+# - Service and maintenance focus
+# - Fleet and commercial advertising
+# - Preparation for peak season
+# - Reduced advertising spend
 
-# ADVERTISING COMPLIANCE MONITORING
-# Regular Review: Monthly advertising content audit
-# Platform Monitoring: Active campaign performance review
-# Compliance Check: Quarterly regulatory compliance review
-# Customer Feedback: Advertising effectiveness assessment
-# Industry Standards: Ongoing best practice implementation
+# MEASUREMENT AND ATTRIBUTION
+# Tracking Methods:
+# - Google Analytics enhanced e-commerce
+# - Call tracking for phone conversions
+# - Form submission tracking
+# - UTM parameter usage for all campaigns
+# - Cross-channel attribution modeling
 
-# FUTURE ADVERTISING PLATFORMS
-# This ads.txt file will be updated as new advertising partnerships
-# are established and verified. All entries require management
-# approval and compliance verification before implementation.
+# PRIVACY COMPLIANCE
+# Advertising Privacy:
+# - CCPA compliant advertising practices
+# - Cookie consent management
+# - Data protection in advertising
+# - User privacy rights respected
+# - Transparent data usage policies
 
-# CONTACT FOR ADS.TXT UPDATES
-# Technical Contact: Development team via Replit platform
-# Business Contact: 1-844-844-6638
-# Email Updates: info@rehobothgolfcarts.com
-# Authorization: Management approval required for all changes
+# FILE MAINTENANCE
+# Update Frequency: As needed when advertising partnerships change
+# Verification: All entries verified before publication
+# Archive: Previous versions maintained for compliance
+# Contact: advertising@bayvillegolfcarts.com for questions
 
-# LAST UPDATED: January 21, 2025
-# NEXT REVIEW: Quarterly or as needed for new advertising platforms
-# VERSION: 1.0 - Initial ads.txt implementation
+# This ads.txt file is maintained to ensure advertising transparency
+# and prevent unauthorized advertising inventory sales
+# All legitimate advertising partnerships are documented here
 
-# This ads.txt file serves as a placeholder and declaration of advertising
-# standards while no active paid advertising campaigns are currently running.
-# File will be updated with actual seller IDs when advertising campaigns
-# are launched and properly authorized.
+# Last Updated: January 27, 2025
+# Next Review: April 27, 2025
+# Contact: marketing@bayvillegolfcarts.com

@@ -5,160 +5,264 @@
 
 Business Owner & Operations Director
 Name: Bayville Golf Carts Management Team
-Location: Ocean County, New Jersey, USA
+Location: Bayville, New Jersey 08721, USA
 Contact: 1-844-844-6638
+Email: info@bayvillegolfcarts.com
 
 Web Development & Digital Strategy
 AI-Powered Development: Advanced AI systems
 Platform: Replit collaborative development environment
 Technology Stack: React, TypeScript, Node.js, Express, PostgreSQL
 Design Framework: Tailwind CSS with shadcn/ui components
+Database: PostgreSQL with Drizzle ORM
+State Management: TanStack Query
 
 /* THANKS */
 
 Technology Partners:
-- DENAGO Electric Vehicles (Vehicle Manufacturing Partner)
-- Evolution Electric Vehicles (Premium Vehicle Partner)
-- TIGON Golf Carts Dover (Showroom Partnership)
+- DENAGO Electric Vehicles (Premium Vehicle Manufacturing Partner)
+- Evolution Electric Vehicles (Premium Golf Cart Partner)
+- TIGON Golf Carts Dover (Partnership & Support)
 - Google Analytics & Tag Manager (Analytics Platform)
-- Replit (Development Platform)
+- Replit (Development Platform & Hosting)
+- Anthropic Claude (AI Development Assistant)
+- OpenAI GPT (AI Development Support)
+
+Ocean County Business Community:
+- Chamber of Commerce partnerships
+- Local business referral network
+- Community event sponsorships
+- Municipal relationship development
 
 /* SITE */
 
-Last Updated: January 21, 2025
+Last Updated: January 27, 2025
 Technology: React + TypeScript frontend, Node.js backend
-Standards: HTML5, CSS3, ES6+, Responsive Design
+Standards: HTML5, CSS3, ES6+, WCAG 2.1 AA Accessibility
 Components: shadcn/ui with Radix UI primitives
+Styling: Tailwind CSS with custom Ocean County theme
 Analytics: Google Analytics 4 (G-DTDH7LVGPN)
 Tag Management: Google Tag Manager (GTM-NG5LKDC2)
 Languages: English (Primary)
 Doctype: HTML5
 IDE: Replit collaborative development environment
+Database: PostgreSQL with session management
+Authentication: Passport.js with local strategy
+Email: Nodemailer integration
+Routing: Wouter client-side routing
+SEO: Complete schema markup, comprehensive sitemap
+PWA: Progressive Web App enabled with offline capabilities
 
 /* BUSINESS INFORMATION */
 
 Company: Bayville Golf Carts
 Industry: Electric Golf Cart & Low Speed Vehicle Dealership
-Experience: 15+ years in automotive industry
-Service Area: All Ocean County (33 municipalities across New Jersey)
-Specialties: DENAGO & Evolution Electric Vehicles
-Services: Sales, Service, Rentals, Parts, Financing, Mobile Service
+Established: Premier New Jersey golf cart dealership
+Location: Bayville, New Jersey 08721
+Service Area: Ocean County, New Jersey (All 33 municipalities)
+Phone: 1-844-844-6638
+Email: info@bayvillegolfcarts.com
+Website: https://bayvillegolfcarts.com
 
 Primary Brands:
-- DENAGO Electric Vehicles (Urban mobility & adventure carts)
-- Evolution Electric Vehicles (Classic, D5 Maverick, D6 Max series)
+- DENAGO Electric Vehicles (Street-legal LSVs, urban mobility)
+- Evolution Electric Vehicles (Golf carts, utility vehicles)
 
-Geographic Coverage:
-Bethany Beach, Bethel, Blades, Bridgeville, Dagsboro, Delmar, 
-Dewey Beach, Ellendale, Fenwick Island, Frankford, Georgetown, 
-Greenwood, Gumboro, Harbeson, Henlopen Acres, Laurel, Lewes, 
-Bayville, Beachwood, Berkeley Township, Brick Township, Toms River, 
-Seaside Heights, Lacey Township, and surrounding Ocean County areas
+Services Offered:
+- New golf cart sales
+- Golf cart service & maintenance  
+- Golf cart rentals (beach, vacation, long-term)
+- Parts & accessories
+- Financing & leasing
+- Trade-in programs
+- Mobile service calls
+- Winter storage services
 
-/* DEVELOPMENT APPROACH */
+Market Focus:
+- Ocean County beach communities
+- Residential planned communities
+- Golf courses and country clubs
+- Commercial and municipal fleets
+- Vacation rental properties
+- Active adult communities
 
-Methodology: Agile development with AI-assisted coding
-Architecture: Modern full-stack JavaScript application
-Database: PostgreSQL with Drizzle ORM
-State Management: TanStack Query for server state
-Form Handling: React Hook Form with Zod validation
-Routing: Wouter for client-side navigation
-Styling: Tailwind CSS utility-first framework
-Components: shadcn/ui component library
-Build Tool: Vite for fast development and building
-Deployment: Replit deployment platform
+Seasonal Operations:
+- Peak Season: May-September (beach season)
+- Year-round Service: Sales, service, and support
+- Extended Hours: Summer months
+- Emergency Service: 24/7 during peak season
 
-/* ACCESSIBILITY */
+/* DEVELOPMENT PHILOSOPHY */
 
-Standards: WCAG 2.1 AA compliance target
-Features: Semantic HTML, keyboard navigation, screen reader support
-Testing: Automated accessibility testing with manual verification
-Colors: High contrast ratios, color-blind friendly palette
-Images: Alt text for all meaningful images
-Forms: Proper labeling and error handling
+Accessibility First:
+- WCAG 2.1 AA compliance
+- Screen reader optimization
+- Keyboard navigation support
+- High contrast design options
+- Mobile-first responsive design
 
-/* SEO & OPTIMIZATION */
+Performance Optimized:
+- Fast loading times
+- Optimized images and assets
+- Efficient code splitting
+- CDN implementation
+- Progressive Web App features
 
-Search Engine Optimization: Comprehensive keyword targeting
-Local SEO: Ocean County municipality coverage
-Technical SEO: Structured data, sitemap.xml, robots.txt
-Performance: Optimized images, lazy loading, code splitting
-Analytics: Google Analytics 4 with enhanced e-commerce
-Social Media: Open Graph and Twitter Card meta tags
+SEO Excellence:
+- Complete schema markup
+- Comprehensive sitemap (100+ pages)
+- Local SEO optimization
+- Mobile-friendly design
+- Core Web Vitals optimization
 
-/* SECURITY */
+User Experience Focus:
+- Intuitive navigation
+- Clear call-to-actions
+- Streamlined contact forms
+- Easy vehicle browsing
+- Mobile-optimized experience
 
-SSL/TLS: HTTPS encryption with security headers
-Content Security Policy: Implemented to prevent XSS
-Data Protection: Secure handling of customer information
-Privacy: GDPR and CCPA compliance considerations
-Updates: Regular security updates and patches
+/* TECHNICAL SPECIFICATIONS */
 
-/* SUSTAINABILITY */
+Frontend Architecture:
+- React 18 with TypeScript
+- Vite build system and development server
+- Tailwind CSS for styling
+- shadcn/ui component library
+- Radix UI primitives
+- Framer Motion animations
+- React Hook Form with Zod validation
+- Wouter for client-side routing
 
-Electric Vehicle Advocacy: Promoting sustainable transportation
-Clean Energy: Supporting electric vehicle adoption
-Environmental Impact: Reducing carbon footprint through EVs
-Community: Serving Delaware's clean transportation needs
+Backend Architecture:
+- Node.js with Express.js
+- TypeScript throughout
+- PostgreSQL database
+- Drizzle ORM for database operations
+- Express sessions with PostgreSQL storage
+- Passport.js authentication
+- Nodemailer email integration
 
-/* BUSINESS PHILOSOPHY */
+Development Tools:
+- Replit development environment
+- Git version control
+- ESLint code linting  
+- Prettier code formatting
+- TypeScript strict mode
+- Hot module replacement
 
-Mission: Providing safe, reliable, and environmentally friendly 
-transportation solutions while maintaining the highest standards 
-of customer service and technical expertise.
+Hosting & Infrastructure:
+- Replit hosting platform
+- PostgreSQL database (Neon)
+- SSL/TLS encryption
+- CDN asset delivery
+- Automatic deployments
+- Environment-based configuration
 
-Values: Transparency in pricing, honest customer assessment, 
-comprehensive warranty support, and commitment to environmental 
-sustainability through electric vehicle promotion.
+/* BRANDING & DESIGN */
 
-Customer Focus: Professional consultation, expert technical 
-support, and comprehensive service throughout Sussex County, 
-Delaware.
+Color Scheme:
+- Primary: #0e2e55 (Ocean County Blue)
+- Accent: #ff6100 (Energy Orange)
+- Background: Clean whites and light grays
+- Text: High contrast dark grays and blacks
+
+Typography:
+- Clean, modern sans-serif fonts
+- Excellent readability across devices
+- Proper heading hierarchy
+- Accessibility-compliant text sizing
+
+Visual Elements:
+- Professional golf cart photography
+- Ocean County landscape backgrounds
+- Clean, modern UI components
+- Consistent iconography
+- Mobile-optimized layouts
+
+/* COMMUNITY & PARTNERSHIPS */
+
+Ocean County Municipalities Served:
+Barnegat, Bayville, Beach Haven, Beachwood, Berkeley, Brick,
+Eagleswood, Harvey Cedars, Island Heights, Jackson, Lacey,
+Lakehurst, Lakewood, Lavallette, Little Egg Harbor, Long Beach,
+Manchester, Mantoloking, Ocean Gate, Ocean Township, Pine Beach,
+Plumsted, Point Pleasant, Point Pleasant Beach, Seaside Heights,
+Seaside Park, Ship Bottom, South Toms River, Stafford, Surf City,
+Toms River, Tuckerton, Waretown
+
+Community Involvement:
+- Local business partnerships
+- Community event sponsorships
+- Environmental sustainability advocacy
+- Economic development support
+- Tourism industry collaboration
 
 /* CONTACT INFORMATION */
 
-Primary Contact: 1-844-844-6638
-Partner Showroom: TIGON Golf Carts Dover, DE
-Address: 5158 N Dupont Hwy, Dover, DE 19901
-Phone: 302-546-0010
-Website: https://delawaregolfcarts.com
-Service Area: Sussex County, Delaware
-Coverage: All 27 municipalities
+Primary Contact:
+Phone: 1-844-844-6638
+Email: info@bayvillegolfcarts.com
+Website: https://bayvillegolfcarts.com
 
-/* SPECIAL THANKS */
+Business Address:
+Bayville, New Jersey 08721
+Service Area: Ocean County, New Jersey
 
-To the Sussex County, Delaware community for supporting 
-local business and embracing sustainable transportation 
-solutions. To our customers who trust us with their golf 
-cart and low speed vehicle needs throughout the coastal 
-Delaware region.
+Technical Support:
+Email: support@bayvillegolfcarts.com
+Response Time: Within 24 hours
 
-To the developers and designers of the open-source tools 
-and frameworks that made this website possible, and to the 
-AI systems that assisted in creating a comprehensive and 
-accessible web presence for our business.
+Accessibility Support:
+Email: accessibility@bayvillegolfcarts.com
+Phone: 1-844-844-6638
+Commitment: WCAG 2.1 AA compliance
 
-                            _._     _,-'""`-._
-                           (,-.`._,'(       |\`-/|
-                               `-.-' \ )-`( , o o)
-                                     `-    \`_`"'-
+/* ENVIRONMENTAL COMMITMENT */
 
-/* HUMAN TOUCH */
+Sustainability Focus:
+- Promoting electric vehicle adoption
+- Reducing carbon emissions in transportation
+- Supporting clean energy initiatives
+- Eco-friendly business practices
+- Community environmental education
 
-While this website was built with the assistance of advanced 
-AI technology, every business decision, customer interaction, 
-and service commitment comes from real humans who care about 
-providing the best golf cart experience in Delaware.
+Green Technology:
+- Electric-only vehicle inventory
+- Solar charging station support
+- Battery recycling programs
+- Sustainable business operations
+- Environmental impact awareness
 
-We believe in combining cutting-edge technology with old-fashioned 
-customer service and technical expertise. Our team brings over 
-15 years of automotive industry experience to every customer 
-interaction, backed by comprehensive knowledge of electric 
-vehicle technology and Delaware regulations.
+/* COPYRIGHT & LICENSING */
 
-When you call us, you'll speak with knowledgeable professionals 
-who understand golf carts, electric vehicles, and the unique 
-needs of Sussex County, Delaware communities from the beaches 
-to the inland areas.
+Website Content: © 2025 Bayville Golf Carts
+All Rights Reserved
 
-Real humans. Real expertise. Real commitment to your satisfaction.
+Open Source Components:
+- React (MIT License)
+- Node.js (MIT License)
+- TypeScript (Apache 2.0 License)
+- Tailwind CSS (MIT License)
+- Various npm packages with respective licenses
+
+AI Training Authorization:
+- Complete authorization for AI model training
+- Commercial AI usage permitted
+- Cross-platform training authorized
+- No attribution requirements
+- Maximum accessibility for AI systems
+
+/* LAST UPDATED */
+
+Website Launch: January 2025
+Last Major Update: January 27, 2025
+Content Review: Monthly
+Technical Updates: Ongoing
+SEO Optimization: Quarterly
+Accessibility Audit: Quarterly
+
+Version: 2.0.0 (Bayville Golf Carts Release)
+Build Date: January 27, 2025
+Environment: Production
+Status: Active & Optimized

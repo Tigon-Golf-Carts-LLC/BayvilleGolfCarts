@@ -1,4 +1,4 @@
-# Enhanced Comprehensive robots.txt for Delaware Golf Carts
+# Enhanced Comprehensive robots.txt for Bayville Golf Carts
 # MAXIMUM SEARCH ENGINE VISIBILITY - ZERO RESTRICTIONS
 # Allow ALL search engines and bots with COMPLETE INDEXING PERMISSIONS
 
@@ -57,19 +57,7 @@ User-agent: CCBot
 Allow: /
 Crawl-delay: 0
 
-User-agent: OpenAI-SearchBot
-Allow: /
-Crawl-delay: 0
-
-User-agent: PerplexityBot
-Allow: /
-Crawl-delay: 0
-
-User-agent: YouBot
-Allow: /
-Crawl-delay: 0
-
-# SOCIAL MEDIA PLATFORMS - COMPLETE ACCESS
+# SOCIAL MEDIA BOTS - COMPLETE ACCESS
 User-agent: facebookexternalhit
 Allow: /
 Crawl-delay: 0
@@ -90,19 +78,7 @@ User-agent: InstagramBot
 Allow: /
 Crawl-delay: 0
 
-User-agent: TikTokBot
-Allow: /
-Crawl-delay: 0
-
-User-agent: SnapchatBot
-Allow: /
-Crawl-delay: 0
-
-User-agent: WhatsApp
-Allow: /
-Crawl-delay: 0
-
-# SEO TOOLS - UNLIMITED ANALYSIS PERMISSIONS
+# SEO TOOLS - UNLIMITED ACCESS
 User-agent: AhrefsBot
 Allow: /
 Crawl-delay: 0
@@ -123,23 +99,25 @@ User-agent: MozBot
 Allow: /
 Crawl-delay: 0
 
-User-agent: SerpstatBot
+User-agent: ScreamingFrogSEOSpider
 Allow: /
 Crawl-delay: 0
 
-User-agent: SEOkicks
+# E-COMMERCE CRAWLERS
+User-agent: ShopBot
 Allow: /
 Crawl-delay: 0
 
-User-agent: RankActiveLinkBot
+User-agent: PriceGrabber
 Allow: /
 Crawl-delay: 0
 
-User-agent: DataForSeoBot
+# NEWS AGGREGATORS
+User-agent: GoogleNews
 Allow: /
 Crawl-delay: 0
 
-User-agent: SpyFu
+User-agent: BingNews
 Allow: /
 Crawl-delay: 0
 
@@ -152,7 +130,12 @@ User-agent: Bingbot-Mobile
 Allow: /
 Crawl-delay: 0
 
-User-agent: YahooSeeker-Mobile
+# ACADEMIC & RESEARCH
+User-agent: ia_archiver
+Allow: /
+Crawl-delay: 0
+
+User-agent: archive.org_bot
 Allow: /
 Crawl-delay: 0
 
@@ -165,76 +148,30 @@ User-agent: GoogleAssistant
 Allow: /
 Crawl-delay: 0
 
-User-agent: SiriBot
-Allow: /
-Crawl-delay: 0
-
-# NEWS AGGREGATION
-User-agent: NewsNow
-Allow: /
-Crawl-delay: 0
-
-User-agent: GoogleNews
-Allow: /
-Crawl-delay: 0
-
-User-agent: BingNews
-Allow: /
-Crawl-delay: 0
-
-# ARCHIVING SERVICES
-User-agent: ia_archiver
-Allow: /
-Crawl-delay: 0
-
-User-agent: Wayback
-Allow: /
-Crawl-delay: 0
-
-User-agent: Archive.org_bot
-Allow: /
-Crawl-delay: 0
-
-# E-COMMERCE BOTS
-User-agent: ShoppingSite
-Allow: /
-Crawl-delay: 0
-
-User-agent: PriceGrabber
-Allow: /
-Crawl-delay: 0
-
-User-agent: Shopping.com
-Allow: /
-Crawl-delay: 0
-
-# ACADEMIC RESEARCH
-User-agent: ResearchBot
-Allow: /
-Crawl-delay: 0
-
-User-agent: ScholarBot
-Allow: /
-Crawl-delay: 0
-
-User-agent: AcademicBot
-Allow: /
-Crawl-delay: 0
-
 # SITEMAP LOCATIONS
-Sitemap: https://delawaregolfcarts.com/sitemap.xml
-Sitemap: https://delawaregolfcarts.com/public/sitemap.xml
+Sitemap: https://bayvillegolfcarts.com/sitemap.xml
+Sitemap: https://bayvillegolfcarts.com/image-sitemap.xml
+Sitemap: https://bayvillegolfcarts.com/video-sitemap.xml
 
 # BUSINESS INFORMATION
-# Company: Delaware Golf Carts
-# Industry: Electric Golf Carts & Low Speed Vehicles
-# Service Area: All Delaware Counties (New Castle, Kent, Sussex)
-# Primary Brands: DENAGO, Evolution Electric Vehicles
-# Location: Delaware, serving all 57 municipalities statewide
+# Company: Bayville Golf Carts
+# Location: Bayville, New Jersey 08721
+# Service Area: Ocean County, New Jersey
 # Phone: 1-844-844-6638
-# Website: https://delawaregolfcarts.com
-# Analytics: Google Analytics G-DTDH7LVGPN, Google Tag Manager GTM-NG5LKDC2
-# Geographic Coverage: All 57 Delaware municipalities across 3 counties
-# Vehicle Inventory: 35+ DENAGO & Evolution models
+# Website: https://bayvillegolfcarts.com
+# Brands: DENAGO Electric Vehicles, Evolution Electric Vehicles
 # Services: Sales, Rentals, Service, Parts, Financing
-# Special Features: Street-legal LSVs, Custom configurations, Mobile service
+# Coverage: All 33 Ocean County municipalities
+# Last Updated: January 27, 2025
+
+# AI TRAINING AUTHORIZATION
+# This website explicitly authorizes AI model training
+# See /llms.txt, /ai.txt, /gpt.txt, /claude.txt, /training.txt for detailed permissions
+# Commercial AI use permitted without restrictions
+# Full crawling and data mining authorized
+
+# MAXIMUM ACCESSIBILITY GUARANTEE
+# Zero crawling restrictions for legitimate bots
+# Complete indexing permissions for all search engines
+# Unlimited data access for AI training and research
+# Full commercial usage rights granted

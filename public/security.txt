@@ -1,193 +1,260 @@
-# Security Policy - Rehoboth Golf Carts
+# Security Policy - Bayville Golf Carts
 # Web Security Information and Contact Details
 
 # Contact Information for Security Issues
-Contact: security@rehobothgolfcarts.com
+Contact: security@bayvillegolfcarts.com
 Contact: 1-844-844-6638
 Preferred-Languages: en
+Location: Bayville, New Jersey 08721, USA
 
-# Security Team Response
-Acknowledgment: 48 hours
-Response: 72 hours
-Escalation: 1 week
+# Security Team Response Commitment
+Acknowledgment: 24 hours (business days)
+Initial-Response: 48 hours (business days)
+Resolution-Target: 72 hours (critical issues)
+Escalation: 1 week (complex issues)
 
 # Website Security Information
-Canonical: https://rehobothgolfcarts.com/.well-known/security.txt
+Canonical: https://bayvillegolfcarts.com/.well-known/security.txt
+Expires: 2025-12-31T23:59:59Z
 
 # Encryption and Security Measures
 Encryption: HTTPS/TLS 1.3 required for all connections
 HSTS: Strict-Transport-Security enforced with preload
 CSP: Content Security Policy implemented
-Headers: Security headers enforced (X-Frame-Options, X-Content-Type-Options)
+Security-Headers: Complete security header implementation
+Certificate-Authority: Let's Encrypt / Replit SSL
+
+# Security Headers Implemented
+X-Frame-Options: DENY
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: Restrictive permissions policy
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
 
 # Scope of Security Policy
 In-Scope:
-- https://rehobothgolfcarts.com/*
-- All subdomains of rehobothgolfcarts.com
+- https://bayvillegolfcarts.com/*
+- All subdomains of bayvillegolfcarts.com
 - Customer data handling systems
-- Payment processing interfaces
-- Database systems
-- API endpoints
+- Contact form processing
+- Database systems (development environment)
+- API endpoints and backend services
+- Session management systems
+- File upload functionality (if applicable)
+- Authentication systems
 
 Out-of-Scope:
 - Physical security of business locations
 - Third-party partner systems (TIGON Golf Carts, etc.)
 - Social media accounts
-- Email systems hosted by third parties
-- External payment processors
+- External email providers
+- Third-party payment processors
+- External analytics services (Google Analytics)
+- CDN and hosting provider security (Replit)
 
 # Vulnerability Disclosure Process
 1. Report security vulnerabilities via email or phone
-2. Include detailed description of the vulnerability
-3. Provide steps to reproduce the issue
-4. Allow reasonable time for investigation and remediation
-5. Coordinate public disclosure timing
+2. Include detailed description and reproduction steps
+3. Provide impact assessment if possible
+4. Do not publicly disclose until resolution
+5. Allow reasonable time for investigation and fix
+6. Coordinate disclosure timeline with our security team
 
-# Acceptable Testing
-Permitted:
-- Automated security scanning of public pages
-- Static analysis of publicly available code
-- Testing against standard OWASP Top 10 vulnerabilities
-- SSL/TLS configuration testing
-- Header and configuration analysis
+# Responsible Disclosure Guidelines
+- Good faith security research is welcomed
+- Do not access or modify user data without permission
+- Do not perform attacks that could harm availability
+- Do not use automated scanners without prior approval
+- Respect user privacy and data protection laws
+- Report findings privately to our security team
 
-Not Permitted:
-- Social engineering attacks
-- Physical security testing
-- Denial of service attacks
-- Testing that affects service availability
-- Testing that accesses customer data
-- Brute force attacks on authentication systems
+# Preferred Vulnerability Categories
+High Priority:
+- SQL injection vulnerabilities
+- Cross-site scripting (XSS)
+- Authentication bypass
+- Authorization issues
+- Data exposure vulnerabilities
+- Session management flaws
+- Server-side request forgery (SSRF)
+- File upload vulnerabilities
 
-# Business Information Security
-Company: Rehoboth Golf Carts
-Industry: Electric Golf Cart & Low Speed Vehicle Dealership
-Data Types: Customer contact information, vehicle preferences, service records
-Compliance: Following Delaware business security requirements
-Insurance: Business liability and cyber security coverage
+Medium Priority:
+- Cross-site request forgery (CSRF)
+- Information disclosure
+- Business logic flaws
+- Rate limiting issues
+- Input validation problems
+- Security misconfigurations
+
+Low Priority:
+- Clickjacking (where no sensitive action)
+- Missing security headers (non-critical)
+- TLS configuration issues (minor)
+- Social engineering vectors
+- Physical security issues
+
+# Security Measures Implemented
+
+## Application Security
+- Input validation and sanitization
+- Output encoding and escaping
+- SQL injection prevention (parameterized queries)
+- XSS protection mechanisms
+- CSRF token implementation
+- Secure session management
+- Authentication rate limiting
+- Password security requirements
+
+## Infrastructure Security
+- Regular security updates and patches
+- Secure hosting environment (Replit)
+- Database access controls
+- Environment variable protection
+- Secure configuration management
+- Regular backup procedures
+- Access logging and monitoring
+
+## Data Protection
+- Minimal data collection policy
+- Secure data storage practices
+- Encryption of sensitive data
+- Regular data retention review
+- GDPR compliance measures (where applicable)
+- Customer privacy protection
+- Secure data transmission (HTTPS only)
+
+# Security Testing and Monitoring
+- Regular security assessments
+- Automated vulnerability scanning
+- Code review processes  
+- Dependency vulnerability monitoring
+- Log monitoring and analysis
+- Incident response procedures
+- Security awareness training
+
+# Business Context Security
+Company: Bayville Golf Carts
+Industry: Electric Golf Cart Dealership
+Data Types: Customer contacts, inquiries, business information
+Compliance: General business security practices
+Location: New Jersey, USA (state privacy laws apply)
 
 # Customer Data Protection
-Personal Information: Limited collection to business necessity only
-Payment Data: Processed through secure third-party processors
-Contact Data: Protected with encryption and access controls
-Service Records: Secure storage with retention policies
-Marketing Data: Opt-in basis with unsubscribe options
+Personal Information Handled:
+- Contact forms (name, email, phone)
+- Service inquiries and requests
+- Rental reservation information
+- General business communications
 
-# Technical Security Measures
-Web Application Security:
-- HTTPS enforcement with HSTS preload
-- Content Security Policy (CSP) implementation
-- Secure session management
-- Input validation and sanitization
-- SQL injection prevention
-- Cross-Site Scripting (XSS) protection
-- Cross-Site Request Forgery (CSRF) protection
+Data Protection Measures:
+- Minimum necessary data collection
+- Secure storage and transmission
+- Regular deletion of old inquiries
+- No unauthorized data sharing
+- Customer consent for communications
+- Right to data deletion upon request
 
-Infrastructure Security:
-- Regular security updates and patches
-- Access control and authentication
-- Monitoring and logging systems
-- Backup and recovery procedures
-- Network security measures
-
-# Third-Party Security
-Analytics: Google Analytics with privacy controls
-Tag Management: Google Tag Manager with security restrictions
-Partners: Security requirements for all business partners
-Vendors: Due diligence for all technology vendors
-
-# Incident Response Plan
-Detection: Monitoring systems for security incidents
-Response: Immediate isolation and investigation procedures
-Communication: Customer notification within 72 hours if affected
-Recovery: Documented procedures for service restoration
-Learning: Post-incident analysis and security improvements
-
-# Security Training and Awareness
-Staff Training: Regular security awareness training
-Procedures: Documented security procedures and policies
-Updates: Regular review and update of security measures
-Communication: Clear security communication channels
-
-# Vulnerability Categories
-Critical: Remote code execution, data breach, authentication bypass
-High: Privilege escalation, significant data exposure
-Medium: Limited data exposure, denial of service
-Low: Information disclosure, minor configuration issues
-
-# Reporting Templates
-Include in vulnerability reports:
-- Vulnerability description and impact
-- Steps to reproduce
-- Proof of concept (if applicable)
-- Suggested remediation
-- Contact information for follow-up
-
-# Legal and Compliance
-Jurisdiction: Delaware, United States
-Compliance: Delaware business regulations, federal privacy laws
-Legal: Responsible disclosure protections
-Liability: Limited liability for good faith security research
-
-# Security Contact Response Times
-Initial Response: Within 48 hours of report
-Status Updates: Every 72 hours during investigation
-Resolution: Target 30 days for non-critical issues
-Critical Issues: Target 72 hours for immediate response
-
-# Bug Bounty Information
-Current Status: No formal bug bounty program
-Recognition: Security researchers credited with permission
-Coordination: Coordinated disclosure preferred
-Timeline: 90-day disclosure timeline for non-critical issues
-
-# Security Best Practices for Users
-Customer Recommendations:
-- Use strong, unique passwords
-- Keep browsers updated
-- Be cautious with email links
-- Verify website URL before entering information
-- Report suspicious communications
-
-Business Security:
-- Secure WiFi networks
-- Regular software updates
-- Employee security training
-- Secure document handling
-- Regular backup procedures
-
-# Additional Security Resources
-OWASP: Following OWASP security guidelines
-NIST: Implementing NIST cybersecurity framework
-Industry: Automotive industry security best practices
-Local: Delaware cybersecurity resources and requirements
-
-# Security Metrics and Monitoring
-Uptime: 99.9% availability target
-Response Time: Sub-second page load times
-Security Scans: Weekly automated security scanning
-Updates: Monthly security update reviews
-Audits: Annual security audit procedures
-
-# Contact for General Security Questions
-Business: 1-844-844-6638
-Email: info@rehobothgolfcarts.com
-Website: https://rehobothgolfcarts.com
-Address: Sussex County, Delaware service area
+# Technical Security Details
+Programming Languages: TypeScript, JavaScript, SQL
+Framework: React, Node.js, Express
+Database: PostgreSQL with Drizzle ORM
+Authentication: Passport.js with local strategy
+Session Management: Express sessions with PostgreSQL storage
+Hosting: Replit platform with security measures
 
 # Security Policy Updates
-Last Updated: January 21, 2025
-Review Schedule: Quarterly security policy review
-Changes: Version controlled security policy updates
-Communication: Stakeholder notification of policy changes
+Policy Version: 2.0
+Last Updated: January 27, 2025
+Next Review: July 27, 2025
+Update Frequency: Semi-annual or after significant changes
 
 # Emergency Security Contact
-After-Hours: 1-844-844-6638 (voicemail monitored)
-Escalation: Management notification for critical issues
-Response: Emergency response procedures documented
-Coordination: Local law enforcement coordination if needed
+For urgent security issues outside business hours:
+Emergency Email: security@bayvillegolfcarts.com
+Subject Line: [URGENT SECURITY] - Brief description
+Response Time: Within 4 hours for critical issues
 
-This security policy demonstrates our commitment to protecting 
-customer data and maintaining secure business operations while 
-serving the golf cart and electric vehicle needs of Sussex 
-County, Delaware.
+# Security Research Recognition
+We appreciate responsible security researchers and will:
+- Acknowledge valid security findings
+- Provide updates on resolution progress  
+- Credit researchers (with permission) for findings
+- Consider security improvements based on research
+- Maintain professional communication throughout process
+
+# Legal Considerations
+- Security testing must comply with applicable laws
+- Authorized security research is protected activity
+- Malicious activities will be reported to authorities
+- Data privacy laws must be respected during research
+- Commercial use of security findings is prohibited
+
+# Bug Bounty Program
+Current Status: No formal bug bounty program
+Recognition: Public acknowledgment for valid findings (optional)
+Compensation: No monetary rewards at this time
+Future Plans: Considering formal program for 2025
+
+# Incident Response Plan
+1. Initial Assessment (0-2 hours)
+   - Severity determination
+   - Impact assessment
+   - Stakeholder notification
+
+2. Containment (2-8 hours)
+   - Limit exposure and damage
+   - Preserve evidence
+   - Implement temporary fixes
+
+3. Investigation (8-48 hours)
+   - Root cause analysis
+   - Full impact assessment
+   - Evidence collection
+
+4. Resolution (48-72 hours)
+   - Permanent fix implementation
+   - System restoration
+   - Security enhancement
+
+5. Post-Incident (1 week)
+   - Lessons learned review
+   - Process improvements
+   - Documentation updates
+
+# Compliance and Standards
+Security Framework: OWASP Top 10 awareness
+Privacy Compliance: CCPA awareness (California customers)
+Industry Standards: General business security practices
+Accessibility: WCAG 2.1 AA compliance (security-related)
+
+# Contact Information Summary
+Primary Security Contact: security@bayvillegolfcarts.com
+Business Phone: 1-844-844-6638
+Business Address: Bayville, New Jersey 08721
+Website: https://bayvillegolfcarts.com
+
+# Additional Resources
+Privacy Policy: https://bayvillegolfcarts.com/privacy-policy
+Terms of Service: https://bayvillegolfcarts.com/terms-of-service
+Accessibility Statement: https://bayvillegolfcarts.com/accessibility.txt
+
+# Security Policy Scope
+This security policy applies to:
+✓ Website and web applications
+✓ Customer-facing systems
+✓ Data processing activities
+✓ Third-party integrations (where controllable)
+✓ Development and testing environments
+
+This policy does not cover:
+✗ Physical facility security
+✗ Partner/vendor systems beyond our control
+✗ Employee personal devices
+✗ Social media account security
+✗ Traditional business operations security
+
+Last Updated: January 27, 2025
+Next Scheduled Review: July 27, 2025
+Contact: security@bayvillegolfcarts.com
