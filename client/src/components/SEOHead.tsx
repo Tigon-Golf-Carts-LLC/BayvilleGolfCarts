@@ -16,7 +16,7 @@ export default function SEOHead({
   keywords = "golf carts, Ocean County, electric golf carts, golf cart sales, golf cart service, Bayville golf carts, New Jersey golf carts", 
   canonicalUrl,
   townName,
-  ogImage = "/attached_assets/BAYVILLE GOLF CARTS_1756300900325.png",
+  ogImage = "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png",
   ogType = "website"
 }: SEOHeadProps) {
   useEffect(() => {
@@ -61,23 +61,23 @@ export default function SEOHead({
     // Set favicon
     const existingFavicon = document.querySelector('link[rel="icon"]');
     if (existingFavicon) {
-      existingFavicon.setAttribute("href", "/attached_assets/BAYVILLE GOLF CARTS_1756300900325.png");
+      existingFavicon.setAttribute("href", "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png");
     } else {
       const favicon = document.createElement("link");
       favicon.rel = "icon";
       favicon.type = "image/png";
-      favicon.href = "/attached_assets/BAYVILLE GOLF CARTS_1756300900325.png";
+      favicon.href = "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png";
       document.head.appendChild(favicon);
     }
 
     // Set apple touch icon
     const existingAppleIcon = document.querySelector('link[rel="apple-touch-icon"]');
     if (existingAppleIcon) {
-      existingAppleIcon.setAttribute("href", "/attached_assets/BAYVILLE GOLF CARTS_1756300900325.png");
+      existingAppleIcon.setAttribute("href", "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png");
     } else {
       const appleIcon = document.createElement("link");
       appleIcon.rel = "apple-touch-icon";
-      appleIcon.href = "/attached_assets/BAYVILLE GOLF CARTS_1756300900325.png";
+      appleIcon.href = "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png";
       document.head.appendChild(appleIcon);
     }
 
@@ -140,7 +140,7 @@ export default function SEOHead({
         "telephone": "1-844-844-6638",
         "email": "info@bayvillegolfcarts.com",
         "url": canonicalUrl,
-        "logo": "https://bayvillegolfcarts.com/attached_assets/BAYVILLE GOLF CARTS_1756300900325.png",
+        "logo": "https://bayvillegolfcarts.com/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png",
         "image": `https://bayvillegolfcarts.com${ogImage}`,
         "serviceArea": {
           "@type": "GeoCircle",
