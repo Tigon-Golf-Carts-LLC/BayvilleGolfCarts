@@ -152,14 +152,14 @@ export default function NewAboutPage() {
               <div className="relative">
                 <div className="w-full h-64 sm:h-80 md:h-96 rounded-2xl overflow-hidden shadow-lg">
                   <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d195876.91772958!2d-75.5!3d39.0!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a1e6a1b7b7b%3A0x6f5e8c5e8c5e8c5e!2sDelaware%2C%20USA!5e0!3m2!1sen!2sus!4v1753817570000!5m2!1sen!2sus"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12192!2d-74.1569!3d39.9106!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zQmF5dmlsbGUlMkMlMjBOZXclMjBKZXJzZXklMjAwODcyMQ!5e0!3m2!1sen!2sus!4v${Date.now()}!5m2!1sen!2sus"
                     width="100%"
                     height="100%"
                     style={{ border: 0 }}
                     allowFullScreen
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"
-                    title="Delaware Service Area Map"
+                    title="Bayville, New Jersey Service Area Map"
                   ></iframe>
                 </div>
                 <div className="mt-6 text-center">
