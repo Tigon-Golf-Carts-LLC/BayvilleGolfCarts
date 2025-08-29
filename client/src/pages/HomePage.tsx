@@ -365,13 +365,13 @@ export default function HomePage() {
             <div className="relative order-1 lg:order-2">
               <div className="rounded-lg overflow-hidden shadow-lg">
                 <iframe 
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d98400.0!2d-74.1979!3d39.9537!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c19c7e73ddc5c1%3A0x1a7e7ae87e7c0b2f!2sOcean%20County%2C%20NJ%2C%20USA!5e0!3m2!1sen!2sus!4v1756231400000!5m2!1sen!2sus" 
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12192!2d-74.1569!3d39.9106!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zQmF5dmlsbGUlMkMlMjBOZXclMjBKZXJzZXklMjAwODcyMQ!5e0!3m2!1sen!2sus!4v${Date.now()}!5m2!1sen!2sus" 
                   className="w-full h-64 md:h-80 lg:h-96"
                   style={{border: 0}} 
                   allowFullScreen={true} 
                   loading="lazy" 
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="Bayville area, NJ Map"
+                  title="Bayville, New Jersey Map"
                 />
               </div>
             </div>
