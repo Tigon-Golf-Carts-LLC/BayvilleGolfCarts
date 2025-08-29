@@ -25,7 +25,7 @@ export default function ShowroomPage() {
     {
       name: "TIGON Golf Carts Delaware",
       address: "Delaware",
-      phone: "1-844-844-6638",
+      phone: "609-929-0998",
       coordinates: "39.145324,-75.386594",
       googleMapsUrl: "https://www.google.com/maps?cid=11044789483047204293",
       youtubeUrl: "https://www.youtube.com/@TIGONGolfCartsDelaware",
@@ -281,7 +281,7 @@ export default function ShowroomPage() {
                 Schedule Visit
               </Button>
             </Link>
-            <a href="tel:1-844-844-6638">
+            <a href="tel:609-929-0998">
               <Button size="lg" variant="outline" className="text-gray-900 bg-white border-white hover:bg-gray-100">
                 <Phone className="w-5 h-5 mr-2" />
                 Call Today

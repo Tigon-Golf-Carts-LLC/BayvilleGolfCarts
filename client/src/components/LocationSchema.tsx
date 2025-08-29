@@ -24,7 +24,7 @@ export default function LocationSchema({
       "url": `https://bayvillegolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-golf-carts`,
       "logo": "https://bayvillegolfcarts.com/attached_assets/Bayville_Golf_Carts_logo.png",
       "image": "https://bayvillegolfcarts.com/attached_assets/Bayville_Golf_Carts_logo.png",
-      "telephone": "1-844-844-6638",
+      "telephone": "609-929-0998",
       "email": "info@bayvillegolfcarts.com",
       "address": {
         "@type": "PostalAddress",

@@ -14,11 +14,11 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
       "url": "https://bayvillegolfcarts.com",
       "logo": "https://bayvillegolfcarts.com/attached_assets/Bayville_Golf_Carts_logo.png",
       "image": "https://bayvillegolfcarts.com/attached_assets/Bayville_Golf_Carts_logo.png",
-      "telephone": "1-844-844-6638",
+      "telephone": "609-929-0998",
       "email": "info@bayvillegolfcarts.com",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "123 Golf Cart Lane",
+        "streetAddress": "385 Atlantic City Blvd",
         "addressLocality": "Bayville",
         "addressRegion": "NJ",
         "postalCode": "08721",
@@ -121,7 +121,7 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
         "@type": "Organization",
         "contactPoint": {
           "@type": "ContactPoint",
-          "telephone": "1-844-844-6638",
+          "telephone": "609-929-0998",
           "contactType": "customer service",
           "availableLanguage": "English"
         }

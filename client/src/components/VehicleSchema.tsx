@@ -44,7 +44,7 @@ export default function VehicleSchema({
         "seller": {
           "@type": "Organization",
           "name": "Bayville Golf Carts",
-          "telephone": "1-844-844-6638",
+          "telephone": "609-929-0998",
           "email": "info@bayvillegolfcarts.com",
           "address": {
             "@type": "PostalAddress",

@@ -61,7 +61,7 @@ export default function FinancingPage() {
       subtitle: "The lowest APR without hidden fees",
       description: "Competitive rates with transparent pricing",
       buttonText: "Quick Apply⟶",
-      url: "tel:1-844-844-6638",
+      url: "tel:609-929-0998",
       image: gllFinancialImage,
       bgColor: "bg-white",
       borderColor: "border-orange-200"
@@ -91,7 +91,7 @@ export default function FinancingPage() {
       subtitle: "Buy Now, Pay with Direct Financing",
       description: "Work directly with our financing team for personalized solutions",
       buttonText: "Quick Apply⟶",
-      url: "tel:1-844-844-6638",
+      url: "tel:609-929-0998",
       image: dealerDirectImage,
       bgColor: "bg-white",
       borderColor: "border-gray-200"

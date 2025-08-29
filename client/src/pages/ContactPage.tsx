@@ -75,30 +75,30 @@ export default function ContactPage() {
     {
       icon: MapPin,
       label: "Bayville Golf Carts - Main Location",
-      value: "123 Golf Cart Lane, Bayville NJ 08721",
-      phone: "1-844-844-6638",
+      value: "385 Atlantic City Blvd, Bayville, NJ 08721",
+      phone: "609-929-0998",
     },
     {
       icon: MapPin,
       label: "Ocean County Service Area",
       value: "Serving all Ocean County municipalities and communities",
-      phone: "1-844-844-6638",
+      phone: "609-929-0998",
     },
     {
       icon: Phone,
-      label: "Delaware Main Line",
-      value: "1-844-844-6638",
+      label: "Main Phone Line",
+      value: "609-929-0998",
     },
     {
       icon: Mail,
       label: "Email",
-      value: "info@delawaregolfcarts.com",
+      value: "info@bayvillegolfcarts.com | bayvillegolfcarts@gmail.com",
     },
     {
       icon: Globe,
       label: "Website",
-      value: "delawaregolfcarts.com",
-      link: "https://delawaregolfcarts.com",
+      value: "bayvillegolfcarts.com",
+      link: "https://bayvillegolfcarts.com",
     },
   ];
 
@@ -111,10 +111,10 @@ export default function ContactPage() {
   return (
     <>
       <SEOHead 
-        title="Contact Delaware Golf Carts - Sales & Service"
-        description="Contact Delaware Golf Carts for sales, service, and support throughout all Delaware counties. Main: 1-844-844-6638. Serving Wilmington, Dover, Rehoboth Beach, and all Delaware communities."
-        keywords="contact Delaware golf carts, golf cart sales Delaware, Delaware golf cart service, Delaware showroom"
-        canonicalUrl="https://delawaregolfcarts.com/contact"
+        title="Contact Bayville Golf Carts - Sales & Service"
+        description="Contact Bayville Golf Carts for sales, service, and support throughout Ocean County, NJ. Main: 609-929-0998. Located at 385 Atlantic City Blvd, Bayville, NJ 08721."
+        keywords="contact Bayville golf carts, golf cart sales New Jersey, Ocean County golf cart service, Bayville showroom"
+        canonicalUrl="https://bayvillegolfcarts.com/contact"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png"
         ogType="website"
       />
@@ -124,20 +124,20 @@ export default function ContactPage() {
         <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("contact")}>
           <div className="max-w-7xl mx-auto text-center">
             <h1 className="text-5xl font-bold mb-6">
-              Contact Delaware Golf Carts
+              Contact Bayville Golf Carts
             </h1>
             <p className="text-xl mb-8 max-w-3xl mx-auto">
-              Get in touch with our team for sales, service, and support throughout all Delaware counties. 
-              Serving from Wilmington to Rehoboth Beach. Call us today.
+              Get in touch with our team for sales, service, and support throughout Ocean County, NJ. 
+              Located at 385 Atlantic City Blvd, Bayville, NJ 08721. Call us today.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:1-844-844-6638">
+              <a href="tel:609-929-0998">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call 1-844-844-6638
+                  Call 609-929-0998
                 </Button>
               </a>
-              <a href="mailto:info@delawaregolfcarts.com">
+              <a href="mailto:info@bayvillegolfcarts.com">
                 <Button size="lg" className="bg-white text-theme-primary hover:bg-gray-100">
                   <Mail className="w-5 h-5 mr-2" />
                   Email Us

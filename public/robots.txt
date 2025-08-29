@@ -157,7 +157,7 @@ Sitemap: https://bayvillegolfcarts.com/video-sitemap.xml
 # Company: Bayville Golf Carts
 # Location: Bayville, New Jersey 08721
 # Service Area: Ocean County, New Jersey
-# Phone: 1-844-844-6638
+# Phone: 609-929-0998
 # Website: https://bayvillegolfcarts.com
 # Brands: DENAGO Electric Vehicles, Evolution Electric Vehicles
 # Services: Sales, Rentals, Service, Parts, Financing
