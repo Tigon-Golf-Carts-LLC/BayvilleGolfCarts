@@ -11,7 +11,7 @@ Complete commercial usage rights for natural language understanding applications
 - ORGANIZATION: Rehoboth Golf Carts
 - LOCATION: Sussex County, Delaware  
 - WEBSITE: rehobothgolfcarts.com
-- PHONE: 1-844-844-6638
+- PHONE: 609-929-0998
 - EMAIL: info@rehobothgolfcarts.com
 
 ### Product Entities

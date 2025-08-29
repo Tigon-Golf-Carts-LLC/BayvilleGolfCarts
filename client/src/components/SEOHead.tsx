@@ -137,7 +137,7 @@ export default function SEOHead({
           "addressRegion": "NJ",
           "addressCountry": "US"
         },
-        "telephone": "1-844-844-6638",
+        "telephone": "609-929-0998",
         "email": "info@bayvillegolfcarts.com",
         "url": canonicalUrl,
         "logo": "https://bayvillegolfcarts.com/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png",

@@ -231,7 +231,7 @@ Accessibility: WCAG 2.1 AA compliance (security-related)
 
 # Contact Information Summary
 Primary Security Contact: security@bayvillegolfcarts.com
-Business Phone: 1-844-844-6638
+Business Phone: 609-929-0998
 Business Address: Bayville, New Jersey 08721
 Website: https://bayvillegolfcarts.com
 

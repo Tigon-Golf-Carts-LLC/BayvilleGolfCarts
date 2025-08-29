@@ -168,7 +168,7 @@ export default function NewAboutPage() {
                     <div className="bg-white p-4 rounded-lg shadow">
                       <h4 className="font-semibold text-theme-orange">Delaware Golf Carts</h4>
                       <p className="text-gray-600">Serving all Delaware counties</p>
-                      <p className="text-gray-700">1-844-844-6638</p>
+                      <p className="text-gray-700">609-929-0998</p>
                       <p className="text-gray-600">info@delawaregolfcarts.com</p>
                     </div>
                   </div>

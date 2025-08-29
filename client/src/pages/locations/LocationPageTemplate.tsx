@@ -73,10 +73,10 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
               in {name}, New Jersey. Your trusted Ocean County golf cart specialists.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:1-844-844-6638">
+              <a href="tel:609-929-0998">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call 1-844-844-6638
+                  Call 609-929-0998
                 </Button>
               </a>
               <Link href="/inventory">
@@ -146,7 +146,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                       <Phone className="w-5 h-5 text-theme-orange mr-3" />
                       <div>
                         <p className="font-semibold">Phone</p>
-                        <p className="text-gray-600">1-844-844-6638</p>
+                        <p className="text-gray-600">609-929-0998</p>
                       </div>
                     </div>
                     <div className="flex items-center">
@@ -250,10 +250,10 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
               throughout {name} and all of Ocean County.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:1-844-844-6638">
+              <a href="tel:609-929-0998">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call Now: 1-844-844-6638
+                  Call Now: 609-929-0998
                 </Button>
               </a>
               <Link href="/contact">

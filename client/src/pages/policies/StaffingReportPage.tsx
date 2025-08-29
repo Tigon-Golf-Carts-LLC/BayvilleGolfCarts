@@ -231,7 +231,7 @@ export default function StaffingReportPage() {
                 <p className="mb-2"><strong>Human Resources Department</strong></p>
                 <p className="mb-2">Lackawanna County Golf Carts</p>
                 <p className="mb-2">Email: info@lackawannagolfcarts.com</p>
-                <p className="mb-2">Phone: 1-844-844-6638</p>
+                <p className="mb-2">Phone: 609-929-0998</p>
                 <p className="mb-2">Serving Lackawanna County, Pennsylvania</p>
                 <p className="mb-2">Website: lackawannagolfcarts.com</p>
                 <p>Career opportunities and employment inquiries welcome</p>

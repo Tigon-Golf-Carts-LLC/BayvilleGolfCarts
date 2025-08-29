@@ -257,9 +257,9 @@ export default function FinancingPage() {
                   Contact our financing team today to discuss your options and find the perfect financing solution for your new golf cart.
                 </p>
                 <div className="space-y-3">
-                  <a href="tel:1-844-844-6638">
+                  <a href="tel:609-929-0998">
                     <Button size="lg" className="w-full bg-theme-orange hover:bg-orange-600 text-white">
-                      Call 1-844-844-6638
+                      Call 609-929-0998
                     </Button>
                   </a>
                   <Button size="lg" variant="outline" className="w-full">

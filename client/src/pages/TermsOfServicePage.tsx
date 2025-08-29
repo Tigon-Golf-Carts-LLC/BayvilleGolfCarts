@@ -147,7 +147,7 @@ export function TermsOfServicePage() {
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Bayville Golf Carts</strong></p>
                 <p className="mb-2">Email: info@bayvillegolfcarts.com</p>
-                <p className="mb-2">Phone: 1-844-844-6638</p>
+                <p className="mb-2">Phone: 609-929-0998</p>
                 <p className="mb-2">Serving Ocean County, New Jersey - All 24 municipalities</p>
                 <p>Website: bayvillegolfcarts.com</p>
               </div>

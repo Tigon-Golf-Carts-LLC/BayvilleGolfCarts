@@ -33,7 +33,7 @@ export default function ServiceSchema({
       "provider": {
         "@type": "LocalBusiness",
         "name": provider,
-        "telephone": "1-844-844-6638",
+        "telephone": "609-929-0998",
         "email": "info@lackawannagolfcarts.com",
         "address": {
           "@type": "PostalAddress",
@@ -53,7 +53,7 @@ export default function ServiceSchema({
       "availableChannel": availableChannel.map(channel => ({
         "@type": "ServiceChannel",
         "serviceUrl": channel === "https://schema.org/OnlineChannel" ? "https://lackawannagolfcarts.com" : undefined,
-        "serviceSmsNumber": channel === "https://schema.org/InStoreChannel" ? "1-844-844-6638" : undefined
+        "serviceSmsNumber": channel === "https://schema.org/InStoreChannel" ? "609-929-0998" : undefined
       })),
       ...(offers.length > 0 && {
         "offers": offers.map(offer => ({

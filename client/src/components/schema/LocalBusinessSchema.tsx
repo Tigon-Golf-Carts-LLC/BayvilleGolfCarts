@@ -37,7 +37,7 @@ export default function LocalBusinessSchema({
     latitude: "41.4084",
     longitude: "-75.6624"
   },
-  telephone = "1-844-844-6638",
+  telephone = "609-929-0998",
   email = "info@lackawannagolfcarts.com",
   url = "https://lackawannagolfcarts.com",
   openingHours = [

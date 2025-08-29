@@ -80,7 +80,7 @@ export default function ProductSchema({
         "seller": {
           "@type": "Organization",
           "name": "Lackawanna County Golf Carts",
-          "telephone": "1-844-844-6638",
+          "telephone": "609-929-0998",
           "email": "info@lackawannagolfcarts.com",
           "address": {
             "@type": "PostalAddress",

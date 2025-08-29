@@ -282,7 +282,7 @@ export default function RentalsPage() {
             </p>
             <a href="tel:609-929-0998">
               <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
-                Call Now 1-844-844-6638
+                Call Now 609-929-0998
               </Button>
             </a>
           </div>

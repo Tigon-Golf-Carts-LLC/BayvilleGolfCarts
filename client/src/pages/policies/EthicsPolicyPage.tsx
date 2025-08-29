@@ -241,7 +241,7 @@ export default function EthicsPolicyPage() {
                 <p className="mb-2"><strong>Ethics and Compliance</strong></p>
                 <p className="mb-2">Lackawanna County Golf Carts</p>
                 <p className="mb-2">Email: info@lackawannagolfcarts.com (Confidential Ethics Reports)</p>
-                <p className="mb-2">Phone: 1-844-844-6638</p>
+                <p className="mb-2">Phone: 609-929-0998</p>
                 <p className="mb-2">Serving Lackawanna County, Pennsylvania</p>
                 <p className="mb-2">Website: lackawannagolfcarts.com</p>
                 <p>Confidential and anonymous reporting available</p>

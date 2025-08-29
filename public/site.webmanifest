@@ -1,7 +1,7 @@
 {
   "name": "Bayville Golf Carts - New Jersey's Premier Electric Golf Cart Dealership",
   "short_name": "Bayville Golf Carts",
-  "description": "New Jersey's premier electric golf cart dealership serving Ocean County. DENAGO & Evolution vehicles, sales, service, rentals, financing. Call 1-844-844-6638.",
+  "description": "New Jersey's premier electric golf cart dealership serving Ocean County. DENAGO & Evolution vehicles, sales, service, rentals, financing. Call 609-929-0998.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0e2e55",
@@ -153,7 +153,7 @@
     {
       "name": "Contact & Service",
       "short_name": "Contact",
-      "description": "Call 1-844-844-6638 for sales and service",
+      "description": "Call 609-929-0998 for sales and service",
       "url": "/contact",
       "icons": [
         {
