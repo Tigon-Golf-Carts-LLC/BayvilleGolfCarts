@@ -10,7 +10,7 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
       "@context": "https://schema.org",
       "@type": "Organization",
       "name": "Bayville Golf Carts",
-      "description": "Premier golf cart dealership in Ocean County, New Jersey specializing in electric golf carts, sales, service, rentals, and financing serving Bayville, Toms River, Seaside Heights, and all Ocean County communities.",
+      "description": "Premier golf cart dealership in Bayville, New Jersey specializing in electric golf carts, sales, service, rentals, and financing serving Bayville, Toms River, Seaside Heights, and all Bayville area communities.",
       "url": "https://bayvillegolfcarts.com",
       "logo": "https://bayvillegolfcarts.com/attached_assets/Bayville_Golf_Carts_logo.png",
       "image": "https://bayvillegolfcarts.com/attached_assets/Bayville_Golf_Carts_logo.png",
@@ -35,7 +35,7 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
       ],
       "serviceArea": {
         "@type": "AdministrativeArea",
-        "name": "Ocean County, New Jersey"
+        "name": "Bayville, New Jersey"
       },
       "hasOfferCatalog": {
         "@type": "OfferCatalog",

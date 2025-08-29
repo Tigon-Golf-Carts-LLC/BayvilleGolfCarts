@@ -28,7 +28,7 @@ Technology Partners:
 - Anthropic Claude (AI Development Assistant)
 - OpenAI GPT (AI Development Support)
 
-Ocean County Business Community:
+Bayville Business Community:
 - Chamber of Commerce partnerships
 - Local business referral network
 - Community event sponsorships
@@ -40,7 +40,7 @@ Last Updated: January 27, 2025
 Technology: React + TypeScript frontend, Node.js backend
 Standards: HTML5, CSS3, ES6+, WCAG 2.1 AA Accessibility
 Components: shadcn/ui with Radix UI primitives
-Styling: Tailwind CSS with custom Ocean County theme
+Styling: Tailwind CSS with custom Bayville theme
 Analytics: Google Analytics 4 (G-DTDH7LVGPN)
 Tag Management: Google Tag Manager (GTM-NG5LKDC2)
 Languages: English (Primary)
@@ -59,7 +59,7 @@ Company: Bayville Golf Carts
 Industry: Electric Golf Cart & Low Speed Vehicle Dealership
 Established: Premier New Jersey golf cart dealership
 Location: Bayville, New Jersey 08721
-Service Area: Ocean County, New Jersey (All 33 municipalities)
+Service Area: Bayville, New Jersey (All 33 municipalities)
 Phone: 609-929-0998
 Email: info@bayvillegolfcarts.com | bayvillegolfcarts@gmail.com
 Website: https://bayvillegolfcarts.com
@@ -79,7 +79,7 @@ Services Offered:
 - Winter storage services
 
 Market Focus:
-- Ocean County beach communities
+- Bayville beach communities
 - Residential planned communities
 - Golf courses and country clubs
 - Commercial and municipal fleets
@@ -162,7 +162,7 @@ Hosting & Infrastructure:
 /* BRANDING & DESIGN */
 
 Color Scheme:
-- Primary: #0e2e55 (Ocean County Blue)
+- Primary: #0e2e55 (Bayville Blue)
 - Accent: #ff6100 (Energy Orange)
 - Background: Clean whites and light grays
 - Text: High contrast dark grays and blacks
@@ -175,14 +175,14 @@ Typography:
 
 Visual Elements:
 - Professional golf cart photography
-- Ocean County landscape backgrounds
+- Bayville landscape backgrounds
 - Clean, modern UI components
 - Consistent iconography
 - Mobile-optimized layouts
 
 /* COMMUNITY & PARTNERSHIPS */
 
-Ocean County Municipalities Served:
+Bayville Municipalities Served:
 Barnegat, Bayville, Beach Haven, Beachwood, Berkeley, Brick,
 Eagleswood, Harvey Cedars, Island Heights, Jackson, Lacey,
 Lakehurst, Lakewood, Lavallette, Little Egg Harbor, Long Beach,
@@ -207,7 +207,7 @@ Website: https://bayvillegolfcarts.com
 
 Business Address:
 Bayville, New Jersey 08721
-Service Area: Ocean County, New Jersey
+Service Area: Bayville, New Jersey
 
 Technical Support:
 Email: support@bayvillegolfcarts.com

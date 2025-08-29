@@ -5,8 +5,8 @@ import { MapPin, Phone, Mail, Clock, Star, Shield, Truck, ArrowRight } from "luc
 import { Link } from "wouter";
 import SEOHead from "@/components/SEOHead";
 import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
-import { generateSimpleOceanCountyMapsEmbed } from "@/utils/oceanCountyGoogleMaps";
-import type { Municipality } from "@/data/oceanCountyMunicipalities";
+import { generateSimpleBayvilleMapsEmbed } from "@/utils/bayvilleGoogleMaps";
+import type { Municipality } from "@/data/bayvilleAreaLocations";
 
 interface LocationPageProps {
   municipality: Municipality;
@@ -47,9 +47,9 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
   return (
     <>
       <SEOHead 
-        title={`${name} Golf Carts | DENAGO & EVOLUTION Sales & Rentals Ocean County NJ`}
-        description={`Professional golf cart sales, rentals, and service in ${name}, New Jersey. DENAGO and EVOLUTION electric vehicles with expert service throughout Ocean County.`}
-        keywords={`${name} golf carts, ${slug} golf cart sales, Ocean County golf cart rentals, DENAGO ${name}, EVOLUTION ${name}, New Jersey golf carts`}
+        title={`${name} Golf Carts | DENAGO & EVOLUTION Sales & Rentals Bayville NJ`}
+        description={`Professional golf cart sales, rentals, and service in ${name}, New Jersey. DENAGO and EVOLUTION electric vehicles with expert service throughout Bayville area.`}
+        keywords={`${name} golf carts, ${slug} golf cart sales, Bayville area golf cart rentals, DENAGO ${name}, EVOLUTION ${name}, New Jersey golf carts`}
         canonicalUrl={`https://bayvillegolfcarts.com${municipality.url}`}
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_ZIJgnM0qSLqCnmqzAiha0w_Tcds7ckvRe6FNLFDKo_aDg_1755541056710.jpeg"
         ogType="website"
@@ -70,7 +70,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
             </h1>
             <p className="text-xl md:text-2xl mb-8 max-w-4xl mx-auto">
               Premium DENAGO and EVOLUTION electric golf cart sales, rentals, and service 
-              in {name}, New Jersey. Your trusted Ocean County golf cart specialists.
+              in {name}, New Jersey. Your trusted Bayville area golf cart specialists.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:609-929-0998">
@@ -97,7 +97,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
                 Comprehensive golf cart solutions for residents and businesses in {name}, New Jersey. 
-                From sales to service, we're your local Ocean County golf cart experts.
+                From sales to service, we're your local Bayville area golf cart experts.
               </p>
             </div>
 
@@ -167,7 +167,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                       <MapPin className="w-5 h-5 text-theme-orange mr-3" />
                       <div>
                         <p className="font-semibold">Service Area</p>
-                        <p className="text-gray-600">{name} & Ocean County</p>
+                        <p className="text-gray-600">{name} & Bayville area</p>
                       </div>
                     </div>
                   </div>
@@ -185,7 +185,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                 Find Us in {name}
               </h2>
               <p className="text-xl text-gray-600">
-                We serve {name} and all surrounding areas in Ocean County, New Jersey
+                We serve {name} and all surrounding areas in Bayville, New Jersey
               </p>
             </div>
             
@@ -215,7 +215,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                         <Star className="w-5 h-5 text-theme-orange mr-3" />
                         <div>
                           <p className="font-semibold">Coverage Area</p>
-                          <p className="text-gray-600">All of Ocean County</p>
+                          <p className="text-gray-600">Bayville and surrounding areas</p>
                         </div>
                       </div>
                     </div>
@@ -225,7 +225,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
               
               <div className="w-full h-96 rounded-lg shadow-lg overflow-hidden">
                 <iframe
-                  src={generateSimpleOceanCountyMapsEmbed(name, municipality.coordinates)}
+                  src={generateSimpleBayvilleMapsEmbed(name, municipality.coordinates)}
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}
@@ -247,7 +247,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
             </h2>
             <p className="text-xl mb-8">
               Contact Bayville Golf Carts today for expert golf cart sales, rentals, and service 
-              throughout {name} and all of Ocean County.
+              throughout {name} and all of Bayville area.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:609-929-0998">

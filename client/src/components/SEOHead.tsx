@@ -13,7 +13,7 @@ interface SEOHeadProps {
 export default function SEOHead({ 
   title, 
   description, 
-  keywords = "golf carts, Ocean County, electric golf carts, golf cart sales, golf cart service, Bayville golf carts, New Jersey golf carts", 
+  keywords = "golf carts, Bayville area, electric golf carts, golf cart sales, golf cart service, Bayville golf carts, New Jersey golf carts", 
   canonicalUrl,
   townName,
   ogImage = "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png",

@@ -12,7 +12,7 @@ ORGANIZATION: Bayville Golf Carts
 ORGANIZATION: DENAGO
 ORGANIZATION: Evolution Electric Vehicles
 ORGANIZATION: TIGON Golf Carts
-LOCATION: Ocean County, New Jersey
+LOCATION: Bayville, New Jersey
 LOCATION: Bayville, New Jersey
 LOCATION: Toms River, New Jersey
 PHONE: 609-929-0998
@@ -45,7 +45,7 @@ PASSENGERS: 6
 ### Geographic Entities
 ```
 STATE: New Jersey
-COUNTY: Ocean County
+COUNTY: Bayville
 CITY: Bayville
 CITY: Toms River
 CITY: Seaside Heights
@@ -264,7 +264,7 @@ Response Framework:
 **Conversation Flow Example:**
 ```
 Turn 1: Customer: "Do you rent golf carts?"
-Bot: "Yes, we offer rentals throughout Ocean County. What dates and location?"
+Bot: "Yes, we offer rentals throughout Bayville. What dates and location?"
 
 Turn 2: Customer: "July 15-22 in Point Pleasant Beach"
 Bot: "Perfect! We have availability. How many passengers do you need?"

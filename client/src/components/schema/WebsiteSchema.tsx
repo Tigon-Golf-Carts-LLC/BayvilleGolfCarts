@@ -9,7 +9,7 @@ interface WebsiteSchemaProps {
 export default function WebsiteSchema({ 
   url = "https://bayvillegolfcarts.com",
   name = "Bayville Golf Carts",
-  description = "Premier golf cart dealership in Ocean County, New Jersey"
+  description = "Premier golf cart dealership in Bayville, New Jersey"
 }: WebsiteSchemaProps) {
   useEffect(() => {
     const structuredData = {

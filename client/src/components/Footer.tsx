@@ -10,7 +10,7 @@ export default function Footer() {
           {/* Company Description */}
           <div className="md:hidden">
             <p className="text-gray-600 text-sm leading-relaxed">
-              New Jersey's premier golf cart dealership serving Ocean County at 385 Atlantic City Blvd, Bayville, NJ 08721 with quality carts and expert service.
+              New Jersey's premier golf cart dealership serving Bayville area at 385 Atlantic City Blvd, Bayville, NJ 08721 with quality carts and expert service.
             </p>
           </div>
 
@@ -65,7 +65,7 @@ export default function Footer() {
             {/* Company Description */}
             <div className="md:col-span-1">
               <p className="text-gray-600 text-sm leading-relaxed">
-                New Jersey's premier golf cart dealership serving Ocean County at 385 Atlantic City Blvd, Bayville, NJ 08721 with quality carts and expert service.
+                New Jersey's premier golf cart dealership serving Bayville area at 385 Atlantic City Blvd, Bayville, NJ 08721 with quality carts and expert service.
               </p>
             </div>
 
@@ -140,7 +140,7 @@ export default function Footer() {
         {/* Towns Served - Lackawanna County */}
         <div className="border-t border-gray-200 pt-8 mb-8">
           <h3 className="text-lg font-semibold text-gray-900 mb-6 text-center">
-            Ocean County Locations We Serve
+            Bayville area Locations We Serve
           </h3>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-center">
             {DELAWARE_MUNICIPALITIES_LIST.map((municipality, index) => (
@@ -164,7 +164,7 @@ export default function Footer() {
               <Link href="/terms-of-service" className="hover:text-gray-900 ml-1">Terms of Service</Link>
             </div>
             <div className="text-gray-600 text-sm">
-              Bayville Golf Carts - Serving all Ocean County locations with premium golf carts and exceptional service.
+              Bayville Golf Carts - Serving all Bayville area locations with premium golf carts and exceptional service.
             </div>
           </div>
         </div>

@@ -42,7 +42,7 @@ export default function LocationSchema({
         "name": `${municipalityName} ${municipalityType}`,
         "containedInPlace": {
           "@type": "AdministrativeArea",
-          "name": "Ocean County",
+          "name": "Bayville area",
           "containedInPlace": {
             "@type": "State",
             "name": "New Jersey"
@@ -96,7 +96,7 @@ export default function LocationSchema({
         ...baseStructuredData,
         "@type": ["LocalBusiness", "RentalCarAgency"],
         "name": `Golf Cart Rentals - ${municipalityName} ${municipalityType}`,
-        "description": `Professional golf cart rentals in ${municipalityName} ${municipalityType}, Ocean County. Daily, weekly, and monthly rental options available for events, recreation, and personal use.`,
+        "description": `Professional golf cart rentals in ${municipalityName} ${municipalityType}, Bayville area. Daily, weekly, and monthly rental options available for events, recreation, and personal use.`,
         "url": `https://bayvillegolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-rentals`,
         "hasOfferCatalog": {
           "@type": "OfferCatalog",

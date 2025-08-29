@@ -100,7 +100,7 @@ Our website aims to conform to the Web Content Accessibility Guidelines (WCAG) 2
 ### Location and Contact Accessibility
 **Accessible Location Information:**
 - Clear directions to Bayville, NJ location
-- Service area information for all Ocean County municipalities
+- Service area information for all Bayville municipalities
 - Contact methods clearly listed with preferred options
 - Business hours in accessible format
 - Emergency service contact information prominently displayed

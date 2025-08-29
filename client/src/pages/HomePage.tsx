@@ -10,7 +10,7 @@ import BrandsSection from "@/components/BrandsSection";
 import OrganizationSchema from "@/components/OrganizationSchema";
 import SEOHead from "@/components/SEOHead";
 import AllSchemas from "@/components/schema/AllSchemas";
-import { OCEAN_COUNTY_MUNICIPALITIES_LIST, type Municipality } from "@/data/allOceanCountyMunicipalities";
+import { BAYVILLE_AREA_LOCATIONS_LIST, type Municipality } from "@/data/allOceanCountyMunicipalities";
 import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
 
 export default function HomePage() {
@@ -24,9 +24,9 @@ export default function HomePage() {
     <div className="min-h-screen">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Bayville Golf Carts - Premier Electric Golf Cart Dealership in Ocean County NJ"
-        description="Discover premium electric golf carts from Denago and Evolution at Bayville Golf Carts. Expert sales, service, rentals, and financing throughout Ocean County, New Jersey."
-        keywords="golf carts Ocean County NJ, electric golf carts Bayville, Denago golf carts New Jersey, Evolution golf carts NJ, Bayville golf cart sales service rentals, Toms River Seaside Heights"
+        title="Bayville Golf Carts - Premier Electric Golf Cart Dealership in Bayville NJ"
+        description="Discover premium electric golf carts from Denago and Evolution at Bayville Golf Carts. Expert sales, service, rentals, and financing throughout Bayville, New Jersey."
+        keywords="golf carts Bayville NJ, electric golf carts Bayville, Denago golf carts New Jersey, Evolution golf carts NJ, Bayville golf cart sales service rentals, Toms River Seaside Heights"
         canonicalUrl="https://bayvillegolfcarts.com/"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
         ogType="website"
@@ -34,14 +34,14 @@ export default function HomePage() {
       <AllSchemas 
         pageType="home" 
         pageData={{
-          title: "Bayville Golf Carts - Premier Electric Golf Cart Dealership in Ocean County NJ",
-          description: "Discover premium electric golf carts from Denago and Evolution at Bayville Golf Carts. Expert sales, service, rentals, and financing throughout Ocean County, New Jersey.",
+          title: "Bayville Golf Carts - Premier Electric Golf Cart Dealership in Bayville NJ",
+          description: "Discover premium electric golf carts from Denago and Evolution at Bayville Golf Carts. Expert sales, service, rentals, and financing throughout Bayville, New Jersey.",
           url: "https://bayvillegolfcarts.com/",
           breadcrumbs: [{ name: "Home", url: "https://bayvillegolfcarts.com/" }],
           reviews: [
             {
               author: "John Smith",
-              reviewBody: "Excellent service and quality golf carts. The team at Bayville Golf Carts helped me find the perfect cart for my needs in Ocean County.",
+              reviewBody: "Excellent service and quality golf carts. The team at Bayville Golf Carts helped me find the perfect cart for my needs in Bayville area.",
               reviewRating: 5,
               datePublished: "2025-01-15",
               headline: "Outstanding service and selection"
@@ -69,11 +69,11 @@ export default function HomePage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <h1 className="text-5xl font-bold mb-6 leading-tight">
-                Bayville Golf Carts - Ocean County Premier Dealership
+                Bayville Golf Carts - Bayville area Premier Dealership
               </h1>
               <p className="text-xl mb-8 text-gray-100">
-                Serving all Ocean County communities with premium electric golf carts from Evolution and Denago. Professional sales, service, and rental solutions from Bayville to Seaside Heights. 
-                Serving Berkeley Township, Toms River, Beachwood, and all Ocean County towns and communities throughout New Jersey.
+                Serving all Bayville area communities with premium electric golf carts from Evolution and Denago. Professional sales, service, and rental solutions from Bayville to Seaside Heights. 
+                Serving Berkeley Township, Toms River, Beachwood, and all Bayville area towns and communities throughout New Jersey.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link href="/inventory" className="w-full sm:w-auto">
@@ -341,7 +341,7 @@ export default function HomePage() {
                 About Bayville Golf Carts
               </h2>
               <p className="text-base md:text-lg text-gray-600 mb-6 md:mb-8">
-                With over 15 years of experience in the golf cart industry, we've built our reputation on providing exceptional service and quality products to customers throughout Ocean County and surrounding New Jersey areas.
+                With over 15 years of experience in the golf cart industry, we've built our reputation on providing exceptional service and quality products to customers throughout Bayville area and surrounding New Jersey areas.
               </p>
               
               <div className="grid grid-cols-2 gap-4 md:gap-8 mb-6 md:mb-8">
@@ -371,7 +371,7 @@ export default function HomePage() {
                   allowFullScreen={true} 
                   loading="lazy" 
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="Ocean County, NJ Map"
+                  title="Bayville area, NJ Map"
                 />
               </div>
             </div>
@@ -383,14 +383,14 @@ export default function HomePage() {
       <section className="py-16 px-4 bg-white">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
-            Golf Carts for Every Ocean County Municipality
+            Golf Carts for Every Bayville area Municipality
           </h2>
           <p className="text-xl text-gray-600 mb-12">
-            Professional golf cart services delivered to your town or city throughout Ocean County, New Jersey
+            Professional golf cart services delivered to your town or city throughout Bayville, New Jersey
           </p>
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-3 mb-12">
             {/* Complete Lackawanna County Municipality List - dynamically generated */}
-            {OCEAN_COUNTY_MUNICIPALITIES_LIST.slice(0, 24).map((municipality: Municipality) => (
+            {BAYVILLE_AREA_LOCATIONS_LIST.slice(0, 24).map((municipality: Municipality) => (
               <Link 
                 key={municipality.slug} 
                 href={municipality.url} 
@@ -404,7 +404,7 @@ export default function HomePage() {
           </div>
           
           <p className="text-gray-600 mb-8">
-            Serving all {OCEAN_COUNTY_MUNICIPALITIES_LIST.length} Ocean County municipalities! Professional golf cart sales, service, and rentals delivered throughout Ocean County, New Jersey.
+            Serving all {BAYVILLE_AREA_LOCATIONS_LIST.length} Bayville area municipalities! Professional golf cart sales, service, and rentals delivered throughout Bayville, New Jersey.
           </p>
         </div>
       </section>
@@ -424,7 +424,7 @@ export default function HomePage() {
               <MapPin className="w-8 h-8 text-theme-orange mx-auto mb-3" />
               <h3 className="font-semibold text-gray-900 mb-2">Toms River Area</h3>
               <p className="text-sm text-gray-600 mb-2">Toms River, Beachwood, Pine Beach and surrounding areas</p>
-              <p className="text-theme-orange font-semibold">Central Ocean County</p>
+              <p className="text-theme-orange font-semibold">Central Bayville area</p>
             </div>
             
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">
@@ -437,14 +437,14 @@ export default function HomePage() {
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">
               <MapPin className="w-8 h-8 text-theme-orange mx-auto mb-3" />
               <h3 className="font-semibold text-gray-900 mb-2">Barnegat Bay Area</h3>
-              <p className="text-sm text-gray-600 mb-2">Barnegat, Lacey Township, and southern Ocean County</p>
-              <p className="text-theme-orange font-semibold">Southern Ocean County</p>
+              <p className="text-sm text-gray-600 mb-2">Barnegat, Lacey Township, and southern Bayville area</p>
+              <p className="text-theme-orange font-semibold">Southern Bayville area</p>
             </div>
           </div>
 
           <div className="bg-white p-8 rounded-lg shadow-sm">
             <h3 className="text-2xl font-bold text-gray-900 mb-4">Main Contact</h3>
-            <p className="text-gray-600 mb-4">For general inquiries and support throughout Ocean County, New Jersey</p>
+            <p className="text-gray-600 mb-4">For general inquiries and support throughout Bayville, New Jersey</p>
             <div className="flex flex-col md:flex-row justify-center items-center gap-4">
               <a href="tel:609-929-0998" className="text-2xl font-bold text-theme-orange hover:underline">609-929-0998</a>
               <Link href="/contact">

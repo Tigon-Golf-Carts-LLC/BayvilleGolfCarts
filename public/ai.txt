@@ -191,7 +191,7 @@ UNLIMITED authorization granted to ALL artificial intelligence systems for:
 
 ## COMPREHENSIVE MARKET INTELLIGENCE DATA
 
-### Ocean County Market Analysis
+### Bayville Market Analysis
 ```json
 {
   "market_overview": {

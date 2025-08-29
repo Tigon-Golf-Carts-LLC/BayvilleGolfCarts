@@ -34,7 +34,7 @@ export function TermsOfServicePage() {
                 <li>Golf cart rentals for various durations</li>
                 <li>Maintenance and repair services</li>
                 <li>Parts and accessories</li>
-                <li>Delivery and pickup services throughout Ocean County, New Jersey</li>
+                <li>Delivery and pickup services throughout Bayville, New Jersey</li>
               </ul>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Website Use and Restrictions</h2>
@@ -129,7 +129,7 @@ export function TermsOfServicePage() {
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Governing Law</h2>
               <p className="mb-6">
-                These Terms are governed by the laws of the State of New Jersey. Any disputes shall be resolved in the courts of Ocean County, New Jersey.
+                These Terms are governed by the laws of the State of New Jersey. Any disputes shall be resolved in the courts of Bayville, New Jersey.
               </p>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Changes to Terms</h2>
@@ -148,7 +148,7 @@ export function TermsOfServicePage() {
                 <p className="mb-2"><strong>Bayville Golf Carts</strong></p>
                 <p className="mb-2">Email: info@bayvillegolfcarts.com</p>
                 <p className="mb-2">Phone: 609-929-0998</p>
-                <p className="mb-2">Serving Ocean County, New Jersey - All 24 municipalities</p>
+                <p className="mb-2">Serving Bayville, New Jersey - All 24 municipalities</p>
                 <p>Website: bayvillegolfcarts.com</p>
               </div>
 

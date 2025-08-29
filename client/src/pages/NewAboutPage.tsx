@@ -15,7 +15,7 @@ export default function NewAboutPage() {
       name: "Michael Thompson",
       role: "Owner & General Manager",
       experience: "15+ years in recreational vehicle sales",
-      description: "Passionate about providing all Ocean County communities with the best golf cart experience throughout New Jersey."
+      description: "Passionate about providing all Bayville area communities with the best golf cart experience throughout New Jersey."
     },
     {
       name: "Sarah Martinez",
@@ -63,9 +63,9 @@ export default function NewAboutPage() {
   return (
     <>
       <SEOHead 
-        title="About Bayville Golf Carts - Your Premier Ocean County Golf Cart Dealer"
-        description="Learn about Bayville Golf Carts, New Jersey's trusted golf cart dealer serving Ocean County with premium DENAGO and EVOLUTION vehicles at 385 Atlantic City Blvd, Bayville, NJ 08721."
-        keywords="Bayville golf carts, about us, golf cart dealer New Jersey, DENAGO dealer, EVOLUTION dealer, Ocean County NJ"
+        title="About Bayville Golf Carts - Your Premier Bayville area Golf Cart Dealer"
+        description="Learn about Bayville Golf Carts, New Jersey's trusted golf cart dealer serving Bayville area with premium DENAGO and EVOLUTION vehicles at 385 Atlantic City Blvd, Bayville, NJ 08721."
+        keywords="Bayville golf carts, about us, golf cart dealer New Jersey, DENAGO dealer, EVOLUTION dealer, Bayville NJ"
         canonicalUrl="https://bayvillegolfcarts.com/about"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
         ogType="website"

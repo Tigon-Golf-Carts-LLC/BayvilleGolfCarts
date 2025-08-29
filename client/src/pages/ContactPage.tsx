@@ -80,8 +80,8 @@ export default function ContactPage() {
     },
     {
       icon: MapPin,
-      label: "Ocean County Service Area",
-      value: "Serving all Ocean County municipalities and communities",
+      label: "Bayville area Service Area",
+      value: "Serving all Bayville area municipalities and communities",
       phone: "609-929-0998",
     },
     {
@@ -112,8 +112,8 @@ export default function ContactPage() {
     <>
       <SEOHead 
         title="Contact Bayville Golf Carts - Sales & Service"
-        description="Contact Bayville Golf Carts for sales, service, and support throughout Ocean County, NJ. Main: 609-929-0998. Located at 385 Atlantic City Blvd, Bayville, NJ 08721."
-        keywords="contact Bayville golf carts, golf cart sales New Jersey, Ocean County golf cart service, Bayville showroom"
+        description="Contact Bayville Golf Carts for sales, service, and support throughout Bayville area, NJ. Main: 609-929-0998. Located at 385 Atlantic City Blvd, Bayville, NJ 08721."
+        keywords="contact Bayville golf carts, golf cart sales New Jersey, Bayville area golf cart service, Bayville showroom"
         canonicalUrl="https://bayvillegolfcarts.com/contact"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png"
         ogType="website"
@@ -127,7 +127,7 @@ export default function ContactPage() {
               Contact Bayville Golf Carts
             </h1>
             <p className="text-xl mb-8 max-w-3xl mx-auto">
-              Get in touch with our team for sales, service, and support throughout Ocean County, NJ. 
+              Get in touch with our team for sales, service, and support throughout Bayville area, NJ. 
               Located at 385 Atlantic City Blvd, Bayville, NJ 08721. Call us today.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

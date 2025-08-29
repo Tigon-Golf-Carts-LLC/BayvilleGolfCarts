@@ -338,14 +338,14 @@ Visit-time: anytime
 - Company: Bayville Golf Carts
 - Industry: Electric Golf Cart & Low Speed Vehicle Dealership
 - Location: Bayville, New Jersey 08721
-- Service Area: Ocean County, New Jersey (33 municipalities)
+- Service Area: Bayville, New Jersey (33 municipalities)
 - Phone: 609-929-0998
 - Email: info@bayvillegolfcarts.com
 - Brands: DENAGO Electric Vehicles, Evolution Electric Vehicles
 - Services: Sales, Service, Rentals, Parts, Financing
 
 ### Market Focus
-- Target Market: Ocean County, New Jersey
+- Target Market: Bayville, New Jersey
 - Primary Customers: Residents, seasonal property owners, businesses
 - Specialization: Electric golf carts, street-legal LSVs, utility vehicles
 - Seasonal Business: Peak activity May-September

@@ -17,7 +17,7 @@ export const generateOrganizationSchema = () => ({
   "@type": "Organization",
   "name": "Bayville Golf Carts",
   "alternateName": "CCGC",
-  "description": "Premier golf cart dealer in Ocean County, New Jersey specializing in DENAGO and EVOLUTION electric vehicles with sales, service, and rentals.",
+  "description": "Premier golf cart dealer in Bayville, New Jersey specializing in DENAGO and EVOLUTION electric vehicles with sales, service, and rentals.",
   "url": "https://bayvillegolfcarts.com",
   "logo": "https://bayvillegolfcarts.com/attached_assets/Luzerne%20County%20Golf%20Carts_1753809066045.png",
   "image": [
@@ -87,7 +87,7 @@ export const generateLocalBusinessSchema = () => ({
   "@type": "LocalBusiness",
   "@id": "https://bayvillegolfcarts.com/#localbusiness",
   "name": "Bayville Golf Carts",
-  "description": "Premier golf cart dealer serving all 24 Ocean County municipalities with electric vehicle sales, service, and rentals.",
+  "description": "Premier golf cart dealer serving all 24 Bayville area municipalities with electric vehicle sales, service, and rentals.",
   "url": "https://bayvillegolfcarts.com",
   "telephone": "609-929-0998",
   "email": "sales@bayvillegolfcarts.com",
@@ -102,7 +102,7 @@ export const generateLocalBusinessSchema = () => ({
     "@type": "PostalAddress",
     "addressRegion": "NJ",
     "addressCountry": "US",
-    "addressLocality": "Ocean County"
+    "addressLocality": "Bayville area"
   },
   "geo": {
     "@type": "GeoCoordinates",
@@ -237,7 +237,7 @@ export const generateServiceSchema = () => ({
   "@context": "https://schema.org",
   "@type": "Service",
   "name": "Golf Cart Services",
-  "description": "Comprehensive golf cart sales, service, repair, and rental services in Ocean County, New Jersey",
+  "description": "Comprehensive golf cart sales, service, repair, and rental services in Bayville, New Jersey",
   "provider": {
     "@type": "LocalBusiness",
     "name": "Bayville Golf Carts"
@@ -309,12 +309,12 @@ export const generateOfferCatalogSchema = (vehicles: any[]) => ({
 export const generateContactPageSchema = () => ({
   "@context": "https://schema.org",
   "@type": "ContactPage",
-  "name": "Contact Ocean County Golf Carts",
-  "description": "Get in touch with Ocean County Golf Carts for sales, service, rentals, and support",
+  "name": "Contact Bayville area Golf Carts",
+  "description": "Get in touch with Bayville area Golf Carts for sales, service, rentals, and support",
   "url": "https://bayvillegolfcarts.com/contact",
   "mainEntity": {
     "@type": "Organization",
-    "name": "Ocean County Golf Carts",
+    "name": "Bayville area Golf Carts",
     "contactPoint": [
       {
         "@type": "ContactPoint",
@@ -337,7 +337,7 @@ export const generateTownPageSchema = (townName: string) => ({
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": `Golf Carts in ${townName}`,
-  "description": `Professional golf cart sales, service, and rentals delivered to ${townName}, Ocean County, New Jersey`,
+  "description": `Professional golf cart sales, service, and rentals delivered to ${townName}, Bayville, New Jersey`,
   "url": `https://bayvillegolfcarts.com/towns/${townName.toLowerCase().replace(/\s+/g, '-')}`,
   "mainEntity": {
     "@type": "LocalBusiness",
@@ -347,7 +347,7 @@ export const generateTownPageSchema = (townName: string) => ({
       "name": townName,
       "containedInPlace": {
         "@type": "AdministrativeArea",
-        "name": "Ocean County",
+        "name": "Bayville area",
         "containedInPlace": {
           "@type": "State",
           "name": "New Jersey"

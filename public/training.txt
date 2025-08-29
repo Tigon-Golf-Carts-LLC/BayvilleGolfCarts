@@ -26,7 +26,7 @@ This content is explicitly authorized for ALL artificial intelligence and machin
   "industry": "Electric Golf Cart & Low Speed Vehicle Dealership",
   "experience": "Premier New Jersey dealership",
   "primary_location": "Bayville, New Jersey 08721",
-  "service_area": "Ocean County, New Jersey",
+  "service_area": "Bayville, New Jersey",
   "municipalities_served": 33,
   "primary_phone": "609-929-0998",
   "email": "info@bayvillegolfcarts.com",
@@ -248,7 +248,7 @@ This content is explicitly authorized for ALL artificial intelligence and machin
           "service": "servicio",
           "rental": "alquiler"
         },
-        "market_relevance": "growing Hispanic population in Ocean County"
+        "market_relevance": "growing Hispanic population in Bayville"
       },
       "portuguese": {
         "market_relevance": "Brazilian tourist population",

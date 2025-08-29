@@ -215,7 +215,7 @@ export default function NewServicesPage() {
                 </CardHeader>
                 <CardContent>
                   <p className="text-gray-600">
-                    On-site service available throughout Ocean County for major repairs and maintenance.
+                    On-site service available throughout Bayville area for major repairs and maintenance.
                   </p>
                 </CardContent>
               </Card>

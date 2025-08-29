@@ -23,9 +23,9 @@ import NewAboutPage from "@/pages/NewAboutPage";
 import EcoImpactPage from "@/pages/EcoImpactPage";
 import FinancingPage from "@/pages/FinancingPage";
 
-// Ocean County Pages
+// Bayville area Pages
 
-// Ocean County Location Pages
+// Bayville area Location Pages
 import {
   BayvillePage,
   TomsRiverPage,
@@ -122,7 +122,7 @@ export default function App() {
             <Route path="/privacy" component={PrivacyPolicyPage} />
             <Route path="/terms" component={TermsOfServicePage} />
             
-            {/* Ocean County Pages */}
+            {/* Bayville area Pages */}
             <Route path="/toms-river-golf-carts" component={TomsRiverPage} />
             <Route path="/seaside-heights-golf-carts" component={SeasideHeightsPage} />
             <Route path="/beachwood-golf-carts" component={BeachwoodPage} />
@@ -140,7 +140,7 @@ export default function App() {
             <Route path="/policies/ethics-policy" component={EthicsPolicyPage} />
             <Route path="/policies/staffing-report" component={StaffingReportPage} />
 
-            {/* Ocean County Municipality Pages - All 24 locations */}
+            {/* Bayville area Municipality Pages - All 24 locations */}
             <Route path="/bayville-golf-carts" component={BayvillePage} />
             <Route path="/toms-river-golf-carts" component={TomsRiverPage} />
             <Route path="/beachwood-golf-carts" component={BeachwoodPage} />

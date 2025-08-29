@@ -53,10 +53,10 @@
 # Current status: Evaluating automotive advertising opportunities
 
 # LOCAL NEW JERSEY ADVERTISING NETWORKS (AUTHORIZED)
-# Regional advertising networks serving Ocean County and New Jersey markets
+# Regional advertising networks serving Bayville and New Jersey markets
 
 # Note: Local advertising partnerships under evaluation
-# Priority on Ocean County and Central New Jersey market coverage
+# Priority on Bayville and Central New Jersey market coverage
 # Beach community advertising during peak season (May-September)
 
 # PROGRAMMATIC ADVERTISING (FUTURE EVALUATION)
@@ -81,7 +81,7 @@
 # - Organic search engine optimization
 # - Local business directory listings
 # - Google My Business optimization
-# - Ocean County community engagement
+# - Bayville community engagement
 # - Beach season marketing (May-September)
 # - Referral and word-of-mouth marketing
 
@@ -94,7 +94,7 @@
 
 # ADVERTISING POLICY
 # Brand Safety: Family-friendly content only
-# Geographic Targeting: Ocean County, New Jersey primary focus
+# Geographic Targeting: Bayville, New Jersey primary focus
 # Seasonal Adjustment: Increased activity May-September (beach season)
 # Industry Alignment: Electric vehicles, recreational vehicles, automotive
 # Compliance: All advertising compliant with FTC and state regulations
@@ -142,14 +142,14 @@
 # Industry: Automotive - Electric Golf Carts & LSVs
 # State: New Jersey (NJ)
 # Business License: Active New Jersey business
-# Service Area: Ocean County, New Jersey (33 municipalities)
+# Service Area: Bayville, New Jersey (33 municipalities)
 
 # BRAND PARTNERSHIPS
 # Authorized Brands for Advertising:
 # - DENAGO Electric Vehicles
 # - Evolution Electric Vehicles
 # - Bayville Golf Carts (company brand)
-# - Ocean County golf cart services
+# - Bayville golf cart services
 
 # CO-OP ADVERTISING AUTHORIZATION
 # Manufacturer Co-op Programs:

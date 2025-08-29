@@ -1,18 +1,18 @@
-import { OCEAN_COUNTY_MUNICIPALITIES, Municipality } from './oceanCountyMunicipalities';
+import { BAYVILLE_AREA_LOCATIONS, Municipality } from './bayvilleAreaLocations';
 
-// All Ocean County municipalities
-export const ALL_OCEAN_COUNTY_MUNICIPALITIES = {
-  'Ocean County': OCEAN_COUNTY_MUNICIPALITIES
+// All Bayville area locations
+export const ALL_BAYVILLE_AREA_LOCATIONS = {
+  'Bayville Area': BAYVILLE_AREA_LOCATIONS
 };
 
-// Flattened list of all municipalities
-export const OCEAN_COUNTY_MUNICIPALITIES_LIST = [
-  ...OCEAN_COUNTY_MUNICIPALITIES
+// Flattened list of all locations
+export const BAYVILLE_AREA_LOCATIONS_LIST = [
+  ...BAYVILLE_AREA_LOCATIONS
 ];
 
-// Helper function to get municipality by slug
-export const getMunicipalityBySlug = (slug: string): Municipality | undefined => {
-  return OCEAN_COUNTY_MUNICIPALITIES_LIST.find(municipality => municipality.slug === slug);
+// Helper function to get location by slug
+export const getLocationBySlug = (slug: string): Municipality | undefined => {
+  return BAYVILLE_AREA_LOCATIONS_LIST.find(location => location.slug === slug);
 };
 
 // Export the types
