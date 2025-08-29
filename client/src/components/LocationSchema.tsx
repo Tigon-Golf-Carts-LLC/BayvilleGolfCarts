@@ -42,7 +42,7 @@ export default function LocationSchema({
         "name": `${municipalityName} ${municipalityType}`,
         "containedInPlace": {
           "@type": "AdministrativeArea",
-          "name": "Bayville area",
+          "name": "Ocean County",
           "containedInPlace": {
             "@type": "State",
             "name": "New Jersey"

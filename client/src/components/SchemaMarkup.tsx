@@ -30,7 +30,8 @@ export const generateOrganizationSchema = () => ({
     "@type": "PostalAddress",
     "addressRegion": "NJ",
     "addressCountry": "US",
-    "addressLocality": "Luzerne County"
+    "addressLocality": "Bayville",
+    "postalCode": "08721"
   },
   "areaServed": {
     "@type": "State",
@@ -40,10 +41,10 @@ export const generateOrganizationSchema = () => ({
     "@type": "GeoCircle",
     "geoMidpoint": {
       "@type": "GeoCoordinates",
-      "latitude": 40.8473,
-      "longitude": -75.7413
+      "latitude": 39.9106,
+      "longitude": -74.1569
     },
-    "geoRadius": "50000"
+    "geoRadius": "25000"
   },
   "foundingDate": "2008",
   "numberOfEmployees": "15-25",
