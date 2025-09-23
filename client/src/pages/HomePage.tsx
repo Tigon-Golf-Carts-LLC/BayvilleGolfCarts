@@ -24,11 +24,11 @@ export default function HomePage() {
     <div className="min-h-screen">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Bayville Golf Carts - Premier Electric Golf Cart Dealership in Bayville NJ"
-        description="Discover premium electric golf carts from Denago and Evolution at Bayville Golf Carts. Expert sales, service, rentals, and financing throughout Bayville, New Jersey."
+        title="Bayville Golf Carts - Bayville area Premier Dealership"
+        description="Get premium electric golf carts from Evolution and Denago at Bayville's premier dealership with expert sales, service, and rental solutions. Call 1-844-844-6638."
         keywords="golf carts Bayville NJ, electric golf carts Bayville, Denago golf carts New Jersey, Evolution golf carts NJ, Bayville golf cart sales service rentals, Toms River Seaside Heights"
         canonicalUrl="https://bayvillegolfcarts.com/"
-        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
+        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey_1756238390938.jpeg"
         ogType="website"
       />
       <AllSchemas 

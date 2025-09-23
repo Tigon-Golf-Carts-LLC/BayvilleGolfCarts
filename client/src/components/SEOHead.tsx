@@ -8,6 +8,9 @@ interface SEOHeadProps {
   townName?: string;
   ogImage?: string;
   ogType?: string;
+  ogImageWidth?: string;
+  ogImageHeight?: string;
+  heroBackgroundImage?: string;
 }
 
 export default function SEOHead({ 
@@ -16,9 +19,15 @@ export default function SEOHead({
   keywords = "golf carts, Bayville area, electric golf carts, golf cart sales, golf cart service, Bayville golf carts, New Jersey golf carts", 
   canonicalUrl,
   townName,
-  ogImage = "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png",
-  ogType = "website"
+  ogImage,
+  ogType = "website",
+  ogImageWidth = "1200",
+  ogImageHeight = "630",
+  heroBackgroundImage
 }: SEOHeadProps) {
+  
+  // Choose OG image: hero background > provided ogImage > fallback to logo
+  const finalOgImage = heroBackgroundImage || ogImage || "/public/og/logo.png";
   useEffect(() => {
     // Set page title
     document.title = title;
@@ -97,7 +106,9 @@ export default function SEOHead({
     updateOGTag("og:title", title);
     updateOGTag("og:description", description);
     updateOGTag("og:type", ogType);
-    updateOGTag("og:image", `https://bayvillegolfcarts.com${ogImage}`);
+    updateOGTag("og:image", `https://bayvillegolfcarts.com${finalOgImage}`);
+    updateOGTag("og:image:width", ogImageWidth);
+    updateOGTag("og:image:height", ogImageHeight);
     updateOGTag("og:site_name", "Bayville Golf Carts");
     updateOGTag("og:locale", "en_US");
     if (canonicalUrl) {
@@ -120,7 +131,7 @@ export default function SEOHead({
     updateTwitterTag("twitter:card", "summary_large_image");
     updateTwitterTag("twitter:title", title);
     updateTwitterTag("twitter:description", description);
-    updateTwitterTag("twitter:image", `https://bayvillegolfcarts.com${ogImage}`);
+    updateTwitterTag("twitter:image", `https://bayvillegolfcarts.com${finalOgImage}`);
     updateTwitterTag("twitter:site", "@BayvilleGolfCarts");
     updateTwitterTag("twitter:creator", "@BayvilleGolfCarts");
 

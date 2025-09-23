@@ -111,11 +111,11 @@ export default function ContactPage() {
   return (
     <>
       <SEOHead 
-        title="Contact Bayville Golf Carts - Sales & Service"
-        description="Contact Bayville Golf Carts for sales, service, and support throughout Bayville area, NJ. Main: 609-929-0998. Located at 385 Atlantic City Blvd, Bayville, NJ 08721."
+        title="Contact Bayville Golf Carts"
+        description="Connect with Bayville Golf Carts for premier sales, service, and support throughout New Jersey with expert assistance at 385 Atlantic City Blvd. Call 1-844-844-6638."
         keywords="contact Bayville golf carts, golf cart sales New Jersey, Bayville area golf cart service, Bayville showroom"
         canonicalUrl="https://bayvillegolfcarts.com/contact"
-        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png"
+        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 6_1756238390940.jpeg"
         ogType="website"
       />
 
