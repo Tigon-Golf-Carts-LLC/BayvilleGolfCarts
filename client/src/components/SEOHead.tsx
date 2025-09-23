@@ -27,7 +27,7 @@ export default function SEOHead({
 }: SEOHeadProps) {
   
   // Choose OG image: hero background > provided ogImage > fallback to logo
-  const finalOgImage = heroBackgroundImage || ogImage || "/public/og/logo.png";
+  const finalOgImage = heroBackgroundImage || ogImage || "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png";
   useEffect(() => {
     // Set page title
     document.title = title;

@@ -5,9 +5,10 @@ export default function TermsConditionsPage() {
   return (
     <>
       <SEOHead 
-        title="Terms & Conditions | Lackawanna County Golf Carts"
-        description="Read the complete terms and conditions for Lackawanna County Golf Carts. Understand your rights and responsibilities when purchasing, renting, or servicing golf carts in Pennsylvania."
-        keywords="terms conditions, Lackawanna County golf carts, Pennsylvania golf cart terms, legal agreement"
+        title="Terms & Conditions"
+        description="Read the complete terms and conditions for Bayville Golf Carts with clear rights and responsibilities for purchasing, renting, or servicing golf carts. Call 1-844-844-6638."
+        keywords="terms conditions, Bayville golf carts, New Jersey golf cart terms, legal agreement"
+        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 1_1756238390938.jpeg"
       />
       
       {/* Hero Section */}

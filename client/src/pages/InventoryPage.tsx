@@ -65,13 +65,13 @@ export default function InventoryPage() {
       <AllSchemas 
         pageType="inventory" 
         pageData={{
-          title: "Golf Cart Inventory - Lackawanna County Golf Carts",
-          description: "Browse our extensive inventory of new electric golf carts from DENAGO and Evolution. Premium quality golf carts available in Lackawanna County, Pennsylvania with expert service.",
-          url: "https://lackawannagolfcarts.com/inventory",
+          title: "Golf Cart Inventory - Bayville Golf Carts",
+          description: "Browse premium electric golf carts from DENAGO and Evolution at Bayville Golf Carts with expert service throughout New Jersey.",
+          url: "https://bayvillegolfcarts.com/inventory",
           breadcrumbs: breadcrumbItems,
           collectionItems: vehicles?.map(vehicle => ({
             name: vehicle.name,
-            url: `https://lackawannagolfcarts.com/vehicle/${vehicle.id}`,
+            url: `https://bayvillegolfcarts.com/vehicle/${vehicle.id}`,
             description: `${vehicle.brand} ${vehicle.name} electric golf cart`,
             image: vehicle.images[0]
           })) || [],

@@ -110,11 +110,11 @@ export default function FinancingPage() {
   return (
     <>
       <SEOHead 
-        title="Golf Cart Financing | Delaware Golf Carts | Street Legal LSV & NEV Financing"
-        description="Apply for flexible golf cart financing with Delaware Golf Carts. Multiple financing options available for DENAGO and EVOLUTION electric vehicles. Quick approval and competitive rates."
-        keywords="golf cart financing, Delaware golf cart loans, LSV financing, NEV financing, electric vehicle financing, golf cart payment plans"
-        canonicalUrl="https://delawaregolfcarts.com/financing"
-        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_ZIJgnM0qSLqCnmqzAiha0w_Tcds7ckvRe6FNLFDKo_aDg_1755541056710.jpeg"
+        title="Apply For Street Legal LSV, NEV & Golf Cart Financing"
+        description="Apply for flexible golf cart financing with Bayville Golf Carts with multiple options for DENAGO and EVOLUTION vehicles plus quick approval and competitive rates. Call 1-844-844-6638."
+        keywords="golf cart financing, Bayville NJ golf cart loans, LSV financing, NEV financing, electric vehicle financing, golf cart payment plans"
+        canonicalUrl="https://bayvillegolfcarts.com/financing"
+        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 3_1756238390939.jpeg"
         ogType="website"
       />
 
@@ -129,7 +129,7 @@ export default function FinancingPage() {
               Apply For Street Legal LSV, NEV &<br />Golf Cart Financing
             </h1>
             <p className="text-xl md:text-2xl mb-8 max-w-4xl mx-auto">
-              At Delaware Golf Carts, we understand that financing your purchase is an important aspect of the buying process. 
+              At Bayville Golf Carts, we understand that financing your purchase is an important aspect of the buying process. 
               That's why we offer flexible financing options to suit every budget.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

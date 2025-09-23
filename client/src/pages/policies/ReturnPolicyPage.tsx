@@ -5,9 +5,10 @@ export default function ReturnPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Return Policy | Lackawanna County Golf Carts"
-        description="Learn about Lackawanna County Golf Carts return policy for golf cart purchases, accessories, and parts. Understand return conditions, timelines, and procedures."
-        keywords="return policy, golf cart returns, Lackawanna County golf carts, refund policy Pennsylvania"
+        title="Return Policy"
+        description="Learn about Bayville Golf Carts return policy for golf cart purchases, accessories and parts with clear conditions, timelines and procedures. Call 1-844-844-6638."
+        keywords="return policy, golf cart returns, Bayville golf carts, refund policy New Jersey"
+        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 2_1756238390939.jpeg"
       />
       
       {/* Hero Section */}

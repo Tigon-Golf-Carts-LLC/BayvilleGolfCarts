@@ -51,31 +51,31 @@ export default function AboutPage() {
       <AllSchemas 
         pageType="about" 
         pageData={{
-          title: "About Lackawanna County Golf Carts",
-          description: "Learn about Lackawanna County Golf Carts, Pennsylvania's premier golf cart dealership since 2008. Expert team, authorized Denago and Evolution dealer with comprehensive service.",
-          url: "https://lackawannagolfcarts.com/about",
+          title: "About Bayville Golf Carts",
+          description: "Learn about Bayville Golf Carts, your trusted New Jersey golf cart dealership with expert team, authorized Denago and Evolution dealer services.",
+          url: "https://bayvillegolfcarts.com/about",
           breadcrumbs: [
-            { name: "Home", url: "https://lackawannagolfcarts.com/" },
-            { name: "About", url: "https://lackawannagolfcarts.com/about" }
+            { name: "Home", url: "https://bayvillegolfcarts.com/" },
+            { name: "About", url: "https://bayvillegolfcarts.com/about" }
           ],
           people: [
             {
               name: "Mike Johnson",
               jobTitle: "General Manager",
               description: "Leading our team with passion for customer service and golf cart expertise with 15+ years experience",
-              image: "/attached_assets/Lackawanna County Golf Carts_1753806477719.png"
+              image: "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png"
             },
             {
               name: "Sarah Davis",
               jobTitle: "Service Manager", 
               description: "Certified technician ensuring quality service and customer satisfaction with 12+ years experience",
-              image: "/attached_assets/Lackawanna County Golf Carts_1753806477719.png"
+              image: "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png"
             },
             {
               name: "Tom Wilson",
               jobTitle: "Sales Director",
               description: "Helping customers find the perfect golf cart for their needs with 10+ years experience",
-              image: "/attached_assets/Lackawanna County Golf Carts_1753806477719.png"
+              image: "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png"
             }
           ]
         }}

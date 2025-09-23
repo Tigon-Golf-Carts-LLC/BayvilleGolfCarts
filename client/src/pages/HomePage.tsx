@@ -34,8 +34,8 @@ export default function HomePage() {
       <AllSchemas 
         pageType="home" 
         pageData={{
-          title: "Bayville Golf Carts - Premier Electric Golf Cart Dealership in Bayville NJ",
-          description: "Discover premium electric golf carts from Denago and Evolution at Bayville Golf Carts. Expert sales, service, rentals, and financing throughout Bayville, New Jersey.",
+          title: "Bayville Golf Carts - Bayville area Premier Dealership",
+          description: "Get premium electric golf carts from Evolution and Denago at Bayville's premier dealership with expert sales, service, and rental solutions.",
           url: "https://bayvillegolfcarts.com/",
           breadcrumbs: [{ name: "Home", url: "https://bayvillegolfcarts.com/" }],
           reviews: [
