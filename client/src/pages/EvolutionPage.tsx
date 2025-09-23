@@ -226,11 +226,11 @@ export default function EvolutionPage() {
   return (
     <>
       <SEOHead 
-        title="EVOLUTION Golf Carts Sussex County | Premium Electric Vehicles Delaware"
-        description="Discover EVOLUTION golf carts in Sussex County, Delaware. Complete lineup of D5 RANGER, MAVERICK, CLASSIC, CARRIER, FORESTER, TURFMAN, and D6 MAX series. Expert sales & service."
-        keywords="EVOLUTION golf carts Sussex County, electric golf carts Delaware, EVOLUTION D5 RANGER, EVOLUTION MAVERICK, EVOLUTION CLASSIC, golf cart sales Delaware, Rehoboth Beach"
-        canonicalUrl="https://rehobothgolfcarts.com/evolution"
-        ogImage="/attached_assets/EVOLUTIOND6MAXXT4_1751893159005_1753135437836.jpg"
+        title="EVOLUTION Golf Carts"
+        description="Discover EVOLUTION golf carts in Bayville, New Jersey with complete D5 RANGER, MAVERICK, CLASSIC, CARRIER, FORESTER, TURFMAN and D6 MAX series lineup. Call 1-844-844-6638."
+        keywords="EVOLUTION golf carts Bayville NJ, electric golf carts New Jersey, EVOLUTION D5 RANGER, EVOLUTION MAVERICK, EVOLUTION CLASSIC, golf cart sales New Jersey"
+        canonicalUrl="https://bayvillegolfcarts.com/evolution"
+        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 5_1756238390939.jpeg"
         ogType="product.group"
       />
 

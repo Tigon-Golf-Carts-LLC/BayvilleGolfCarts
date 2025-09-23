@@ -138,11 +138,11 @@ export default function DenagoPage() {
   return (
     <>
       <SEOHead 
-        title="DENAGO Electric Golf Carts Sussex County | Premium Off-Road Vehicles Delaware"
-        description="Discover DENAGO electric golf carts in Sussex County, Delaware. Premium EV CITY, EV NOMAD, and EV ROVER series with advanced all-wheel drive technology. Sales, service & delivery."
-        keywords="DENAGO golf carts Sussex County, electric golf carts Delaware, DENAGO EV CITY, DENAGO EV NOMAD, DENAGO EV ROVER, off-road golf carts, Rehoboth Beach"
-        canonicalUrl="https://rehobothgolfcarts.com/denago"
-        ogImage="/attached_assets/DENAGONEVROVERXL_1751893047473_1753135231313.jpg"
+        title="DENAGO Electric Golf Carts"
+        description="Discover DENAGO electric golf carts in Bayville, New Jersey with premium EV CITY, EV NOMAD, and EV ROVER series featuring advanced all-wheel drive technology. Call 1-844-844-6638."
+        keywords="DENAGO golf carts Bayville NJ, electric golf carts New Jersey, DENAGO EV CITY, DENAGO EV NOMAD, DENAGO EV ROVER, off-road golf carts"
+        canonicalUrl="https://bayvillegolfcarts.com/denago"
+        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 4_1756238390939.jpeg"
         ogType="product.group"
       />
 

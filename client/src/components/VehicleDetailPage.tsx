@@ -86,8 +86,8 @@ export default function VehicleDetailPage({
           description: seoDescription,
           url: canonicalUrl,
           breadcrumbs: [
-            { name: "Home", url: "https://lackawannagolfcarts.com/" },
-            { name: "Inventory", url: "https://lackawannagolfcarts.com/inventory" },
+            { name: "Home", url: "https://bayvillegolfcarts.com/" },
+            { name: "Inventory", url: "https://bayvillegolfcarts.com/inventory" },
             { name: vehicleName, url: canonicalUrl }
           ],
           vehicleName,
