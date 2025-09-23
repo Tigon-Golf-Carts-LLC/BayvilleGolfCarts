@@ -201,11 +201,11 @@ export default function RentalsPage() {
   return (
     <>
       <SEOHead 
-        title="Golf Cart Rentals - Lackawanna County Golf Carts PA"
-        description="Rent premium golf carts in Lackawanna County, PA. Daily, weekly, and monthly rental options available with full insurance and delivery service."
-        keywords="golf cart rental, Lackawanna County rentals, golf cart hire, Pennsylvania golf cart rental"
-        canonicalUrl="https://lackawannagolfcarts.com/rentals"
-        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png"
+        title="Golf Cart Rentals in Bayville"
+        description="Rent premium golf carts in Bayville, New Jersey with daily, weekly and monthly options including full insurance and delivery service. Call 1-844-844-6638."
+        keywords="golf cart rental, Bayville NJ rentals, golf cart hire, New Jersey golf cart rental"
+        canonicalUrl="https://bayvillegolfcarts.com/rentals"
+        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 3_1756238390939.jpeg"
         ogType="website"
       />
 
@@ -214,7 +214,7 @@ export default function RentalsPage() {
         <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("rentals")}>
           <div className="max-w-7xl mx-auto text-center">
             <h1 className="text-5xl font-bold mb-6">
-              Golf Cart Rentals in Lackawanna County
+              Golf Cart Rentals in Bayville
             </h1>
             <p className="text-xl mb-8 max-w-3xl mx-auto">
               Rent premium electric golf carts throughout Lackawanna County, Pennsylvania. Perfect for events, vacations, and special occasions.

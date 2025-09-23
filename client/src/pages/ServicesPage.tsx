@@ -87,10 +87,11 @@ export default function ServicesPage() {
     <div className="min-h-screen bg-white">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Lackawanna County Golf Cart Services - Expert Maintenance & Repair in PA"
-        description="Professional golf cart maintenance, repair, customization, and warranty services in Lackawanna County, Pennsylvania. Certified technicians, quality parts, and comprehensive care."
-        keywords="golf cart service Lackawanna County PA, golf cart repair Pennsylvania, golf cart maintenance, battery service, customization"
-        canonicalUrl="https://lackawannagolfcarts.com/services"
+        title="Golf Cart Services in Bayville"
+        description="Professional golf cart maintenance, repair, customization and warranty services in Bayville, New Jersey with certified technicians and quality care. Call 1-844-844-6638."
+        keywords="golf cart service Bayville NJ, golf cart repair New Jersey, golf cart maintenance, battery service, customization"
+        canonicalUrl="https://bayvillegolfcarts.com/services"
+        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 4_1756238390939.jpeg"
       />
       <AllSchemas 
         pageType="services" 
@@ -117,7 +118,7 @@ export default function ServicesPage() {
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("services")}>
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-6">
-              Golf Cart Services in Lackawanna County
+              Golf Cart Services in Bayville
             </h1>
             <p className="text-xl mb-8 max-w-3xl mx-auto">
               Professional maintenance, repair, and customization services for all golf cart brands throughout Lackawanna County, Pennsylvania.

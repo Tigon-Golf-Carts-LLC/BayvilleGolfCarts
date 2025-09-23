@@ -48,18 +48,19 @@ export default function InventoryPage() {
   }
 
   const breadcrumbItems = [
-    { name: "Home", url: "https://lackawannagolfcarts.com" },
-    { name: "Inventory", url: "https://lackawannagolfcarts.com/inventory" }
+    { name: "Home", url: "https://bayvillegolfcarts.com" },
+    { name: "Inventory", url: "https://bayvillegolfcarts.com/inventory" }
   ];
 
   return (
     <div className="min-h-screen">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Golf Cart Inventory - Lackawanna County Golf Carts | New Electric Golf Carts PA"
-        description="Browse our extensive inventory of new electric golf carts from DENAGO and Evolution. Premium quality golf carts available in Lackawanna County, Pennsylvania with expert service."
-        keywords="golf cart inventory Lackawanna County PA, electric golf carts for sale, DENAGO golf carts, Evolution golf carts, new golf carts Pennsylvania"
-        canonicalUrl="https://lackawannagolfcarts.com/inventory"
+        title="Golf Cart Inventory - Bayville Golf Carts"
+        description="Browse premium electric golf carts from DENAGO and Evolution at Bayville Golf Carts with expert service throughout New Jersey. Call 1-844-844-6638."
+        keywords="golf cart inventory Bayville NJ, electric golf carts for sale, DENAGO golf carts, Evolution golf carts, new golf carts New Jersey"
+        canonicalUrl="https://bayvillegolfcarts.com/inventory"
+        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 2_1756238390939.jpeg"
       />
       <AllSchemas 
         pageType="inventory" 
