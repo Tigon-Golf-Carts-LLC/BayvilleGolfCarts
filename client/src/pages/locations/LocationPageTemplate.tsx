@@ -47,11 +47,11 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
   return (
     <>
       <SEOHead 
-        title={`${name} Golf Carts | DENAGO & EVOLUTION Sales & Rentals Bayville NJ`}
-        description={`Professional golf cart sales, rentals, and service in ${name}, New Jersey. DENAGO and EVOLUTION electric vehicles with expert service throughout Bayville area.`}
+        title={`${name} Golf Carts`}
+        description={`Get professional golf cart sales, rentals and service in ${name}, New Jersey with DENAGO and EVOLUTION electric vehicles from Bayville area specialists. Call 1-844-844-6638.`}
         keywords={`${name} golf carts, ${slug} golf cart sales, Bayville area golf cart rentals, DENAGO ${name}, EVOLUTION ${name}, New Jersey golf carts`}
         canonicalUrl={`https://bayvillegolfcarts.com${municipality.url}`}
-        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_ZIJgnM0qSLqCnmqzAiha0w_Tcds7ckvRe6FNLFDKo_aDg_1755541056710.jpeg"
+        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 4_1756238390939.jpeg"
         ogType="website"
       />
 

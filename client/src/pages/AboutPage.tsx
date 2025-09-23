@@ -30,12 +30,12 @@ export default function AboutPage() {
   ];
 
   const milestones = [
-    { year: "2008", event: "Lackawanna County Golf Carts founded in Scranton" },
+    { year: "2008", event: "Bayville Golf Carts founded in Ocean County" },
     { year: "2010", event: "Became authorized EVOLUTION dealer" },
-    { year: "2013", event: "Expanded to serve all Lackawanna County municipalities" },
+    { year: "2013", event: "Expanded to serve all Ocean County municipalities" },
     { year: "2016", event: "Added DENAGO to our brand portfolio" },
-    { year: "2019", event: "Opened service center in Dunmore" },
-    { year: "2024", event: "Reached 750+ satisfied customers across Pennsylvania" }
+    { year: "2019", event: "Opened expanded service center in Bayville" },
+    { year: "2024", event: "Reached 750+ satisfied customers across New Jersey" }
   ];
 
   return (
@@ -88,9 +88,9 @@ export default function AboutPage() {
             About Bayville Golf Carts
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Since 2008, we've been Lackawanna County's premier destination for premium golf carts, 
-            exceptional service, and unmatched customer care. Serving all 39 municipalities 
-            across northeastern Pennsylvania with pride and professionalism.
+            Since 2008, we've been Bayville's premier destination for premium golf carts, 
+            exceptional service, and unmatched customer care. Serving all Ocean County municipalities 
+            across New Jersey with pride and professionalism.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">

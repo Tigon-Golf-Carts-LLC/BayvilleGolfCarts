@@ -75,14 +75,14 @@ export default function ContactPage() {
     {
       icon: MapPin,
       label: "Bayville Golf Carts - Main Location",
-      value: "385 Atlantic City Blvd, Bayville, NJ 08721",
-      phone: "609-929-0998",
+      value: "Serving Ocean County, Bayville, NJ 08721",
+      phone: "1-844-844-6638",
     },
     {
       icon: MapPin,
       label: "Bayville area Service Area",
-      value: "Serving all Bayville area municipalities and communities",
-      phone: "609-929-0998",
+      value: "Serving all Ocean County municipalities and communities",
+      phone: "1-844-844-6638",
     },
     {
       icon: Phone,

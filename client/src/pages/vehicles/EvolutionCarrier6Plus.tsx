@@ -10,9 +10,10 @@ export default function EvolutionCarrier6Plus() {
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® Carrier 6 Plus - Utility Golf Cart | Bayville area Golf Carts"
-        description="Discover the EVOLUTION® Carrier 6 Plus with enhanced cargo capacity and utility features. Perfect for work and recreation with 6-passenger seating."
-        keywords="EVOLUTION Carrier 6 Plus, utility golf cart, cargo capacity, 6-passenger, work vehicle, EVOLUTION dealer Bayville area"
+        title="Carrier 6 Plus"
+        description="Discover the EVOLUTION Carrier 6 Plus with enhanced cargo capacity and utility features perfect for work and recreation with 6-passenger seating. Call 1-844-844-6638."
+        keywords="EVOLUTION Carrier 6 Plus, utility golf cart, cargo capacity, 6-passenger, work vehicle, EVOLUTION dealer Bayville"
+        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 3_1756238390939.jpeg"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">

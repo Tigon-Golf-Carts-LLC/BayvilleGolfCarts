@@ -4,9 +4,10 @@ export function PrivacyPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Privacy Policy | Bayville Golf Carts"
-        description="Privacy Policy for Bayville Golf Carts. Learn how we collect, use, and protect your personal information when you visit our website or purchase golf carts."
+        title="Privacy Policy"
+        description="Learn how Bayville Golf Carts collects, uses and protects your personal information when you visit our website or purchase golf carts with transparency. Call 1-844-844-6638."
         keywords="privacy policy, data protection, personal information, Bayville Golf Carts"
+        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 6_1756238390940.jpeg"
       />
       <div className="min-h-screen bg-gray-50 py-12">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">

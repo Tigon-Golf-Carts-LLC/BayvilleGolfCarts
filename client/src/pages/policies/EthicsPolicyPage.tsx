@@ -5,9 +5,10 @@ export default function EthicsPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Ethics Policy | Lackawanna County Golf Carts"
-        description="Learn about Lackawanna County Golf Carts' code of ethics and business conduct standards for employees, customers, and partners in Pennsylvania."
-        keywords="ethics policy, business ethics, Lackawanna County golf carts, code of conduct Pennsylvania"
+        title="Ethics Policy"
+        description="Learn about Bayville Golf Carts' code of ethics and business conduct standards for employees, customers and partners in New Jersey. Call 1-844-844-6638."
+        keywords="ethics policy, business ethics, Bayville golf carts, code of conduct New Jersey"
+        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 1_1756238390938.jpeg"
       />
       
       {/* Hero Section */}
@@ -33,9 +34,9 @@ export default function EthicsPolicyPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Our Ethical Foundation</h2>
               <p className="mb-6">
-                Lackawanna County Golf Carts operates with the highest standards of integrity, honesty, 
+                Bayville Golf Carts operates with the highest standards of integrity, honesty, 
                 and ethical behavior. Our commitment to ethical business practices guides every 
-                interaction with customers, employees, suppliers, and the Pennsylvania communities we serve.
+                interaction with customers, employees, suppliers, and the New Jersey communities we serve.
               </p>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Core Ethical Principles</h2>

@@ -379,7 +379,7 @@ export default function EvolutionPage() {
                 Complete EVOLUTION Vehicle Lineup  
               </h2>
               <p className="text-xl text-gray-600">
-                Explore all 6 EVOLUTION electric vehicle models available in Atlantic County
+                Explore all 6 EVOLUTION electric vehicle models available in Ocean County
               </p>
             </div>
 
@@ -453,7 +453,7 @@ export default function EvolutionPage() {
           <div className="max-w-7xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-4xl font-bold mb-4 text-gray-900">
-                Why Choose EVOLUTION in Luzerne County?
+                Why Choose EVOLUTION in Ocean County?
               </h2>
             </div>
 
@@ -481,7 +481,7 @@ export default function EvolutionPage() {
                 <h3 className="text-xl font-bold text-gray-900 mb-4">Reliable Performance</h3>
                 <p className="text-gray-600">
                   Count on EVOLUTION's dependable electric systems and robust construction 
-                  for years of reliable service in Pennsylvania's varied conditions.
+                  for years of reliable service in New Jersey's coastal conditions.
                 </p>
               </div>
 
@@ -489,7 +489,7 @@ export default function EvolutionPage() {
                 <MapPin className="w-16 h-16 text-theme-orange mx-auto mb-4" />
                 <h3 className="text-xl font-bold text-gray-900 mb-4">Local Support</h3>
                 <p className="text-gray-600">
-                  Expert EVOLUTION service and genuine parts support right here in Luzerne County 
+                  Expert EVOLUTION service and genuine parts support right here in Ocean County 
                   with factory-trained technicians and comprehensive warranties.
                 </p>
               </div>

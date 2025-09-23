@@ -10,9 +10,10 @@ export default function EvolutionD5Ranger6Plus() {
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® D5 RANGER 6 PLUS - Premium Electric Golf Cart | Bayville area Golf Carts"
-        description="Discover the EVOLUTION® D5 RANGER 6 PLUS - Ultimate in electric vehicle performance with advanced capabilities and premium features. Available at Bayville area Golf Carts."
-        keywords="EVOLUTION D5 RANGER 6 PLUS, electric golf cart, premium electric vehicle, EVOLUTION dealer Bayville area"
+        title="D5 RANGER 6 PLUS"
+        description="Discover the EVOLUTION D5 RANGER 6 PLUS with ultimate electric vehicle performance featuring advanced capabilities and premium features. Call 1-844-844-6638."
+        keywords="EVOLUTION D5 RANGER 6 PLUS, electric golf cart, premium electric vehicle, EVOLUTION dealer Bayville"
+        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 4_1756238390939.jpeg"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">

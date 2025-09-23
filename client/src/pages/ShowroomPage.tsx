@@ -5,45 +5,44 @@ import { MapPin, Phone, Clock, Star, Facebook, ExternalLink, Youtube } from "luc
 import { Link } from "wouter";
 import SEOHead from "@/components/SEOHead";
 import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
-import { SUSSEX_COUNTY_MUNICIPALITIES } from "@/data/sussexCountyMunicipalities";
 
 export default function ShowroomPage() {
   const locations = [
     {
-      name: "TIGON Golf Carts",
-      address: "5158 N Dupont Hwy, Dover, DE 19901",
-      phone: "302-546-0010",
-      coordinates: "39.22044318468275, -75.57452048907642",
-      googleMapsUrl: "https://www.google.com/maps?cid=12843447677705895190",
-      facebookUrl: "https://www.facebook.com/TigonGolfCartsDover/",
-      youtubeUrl: "https://www.youtube.com/@TIGONGolfCartsDoverDE",
-      websiteUrl: "https://tigongolfcarts.com/dover/",
-      reviewUrl: "https://g.page/r/CRa9-YidFz2yEBM/review",
-      city: "Dover",
+      name: "Bayville Golf Carts",
+      address: "Bayville, NJ 08721",
+      phone: "1-844-844-6638",
+      coordinates: "39.9127,-74.1627",
+      googleMapsUrl: "https://www.google.com/maps/search/Bayville+Golf+Carts+NJ",
+      facebookUrl: "#",
+      youtubeUrl: "#",
+      websiteUrl: "https://bayvillegolfcarts.com",
+      reviewUrl: "#",
+      city: "Bayville",
       type: "physical"
     },
     {
-      name: "TIGON Golf Carts Delaware",
-      address: "Delaware",
-      phone: "609-929-0998",
-      coordinates: "39.145324,-75.386594",
-      googleMapsUrl: "https://www.google.com/maps?cid=11044789483047204293",
-      youtubeUrl: "https://www.youtube.com/@TIGONGolfCartsDelaware",
-      websiteUrl: "https://tigongolfcarts.com/delaware/",
-      reviewUrl: "https://g.page/r/CcW1_1uE-UaZEBM/review",
-      city: "Delaware",
-      type: "online"
+      name: "Bayville Golf Carts Service Center",
+      address: "Ocean County, NJ",
+      phone: "1-844-844-6638",
+      coordinates: "39.9127,-74.1627",
+      googleMapsUrl: "https://www.google.com/maps/search/Ocean+County+Golf+Cart+Service+NJ",
+      youtubeUrl: "#",
+      websiteUrl: "https://bayvillegolfcarts.com/services",
+      reviewUrl: "#",
+      city: "Ocean County",
+      type: "service"
     }
   ];
 
   return (
     <>
       <SEOHead 
-        title="Bayville Golf Carts Showroom | Premier New Jersey Golf Cart Dealer"
-        description="Visit Bayville Golf Carts, New Jersey's premier golf cart showroom. Complete DENAGO and EVOLUTION lineup serving all Bayville area municipalities from Bayville to Seaside Heights."
+        title="Bayville Golf Carts New Jersey Showroom"
+        description="Visit Bayville Golf Carts, New Jersey's premier golf cart showroom with complete DENAGO and EVOLUTION lineup serving all Bayville area municipalities. Call 1-844-844-6638."
         keywords="Bayville golf carts showroom, golf cart dealership New Jersey, DENAGO EVOLUTION Bayville, New Jersey golf cart sales, Bayville NJ"
         canonicalUrl="https://bayvillegolfcarts.com/showroom"
-        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_7zUe5Lu4Q5y7tCLWthTNUg_X4G12-7lSBK0VDHDYkTBEA_1753809417448.png"
+        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 1_1756238390938.jpeg"
         ogType="website"
       />
       <div className="min-h-screen bg-gray-50">

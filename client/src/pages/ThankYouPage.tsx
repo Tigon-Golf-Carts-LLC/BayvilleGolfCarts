@@ -62,10 +62,10 @@ export default function ThankYouPage() {
                 </p>
                 <div className="space-y-3">
                   <a 
-                    href="tel:609-929-0998" 
+                    href="tel:1-844-844-6638" 
                     className="block text-2xl font-bold text-theme-orange hover:text-orange-300 transition-colors"
                   >
-                    609-929-0998
+                    1-844-844-6638
                   </a>
                   <div className="text-sm text-gray-300">
                     <p>Monday-Friday: 9:00 AM - 5:00 PM</p>
@@ -119,24 +119,24 @@ export default function ThankYouPage() {
           <Card className="bg-blue-50 border-blue-200 mb-12">
             <CardContent className="p-8 text-center">
               <h2 className="text-2xl font-bold text-gray-900 mb-4">
-                Serving All of Berks County
+                Serving All of Ocean County
               </h2>
               <p className="text-lg text-gray-600 mb-6">
-                Professional golf cart sales, rentals, and service delivered to all 72 Berks County municipalities - 
-                from Reading City to the smallest townships throughout Pennsylvania Dutch Country.
+                Professional golf cart sales, rentals, and service delivered to all 33 Ocean County municipalities - 
+                from Bayville to Toms River and throughout New Jersey shore communities.
               </p>
               <div className="grid md:grid-cols-2 gap-6 text-left">
                 <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">TIGON Golf Carts Hatfield</h3>
-                  <p className="text-gray-600 text-sm mb-1">2333 Bethlehem Pike</p>
-                  <p className="text-gray-600 text-sm mb-1">Hatfield, PA 19440</p>
-                  <p className="text-theme-orange font-semibold">(215) 595-8736</p>
+                  <h3 className="font-semibold text-gray-900 mb-2">Bayville Golf Carts</h3>
+                  <p className="text-gray-600 text-sm mb-1">Serving Ocean County</p>
+                  <p className="text-gray-600 text-sm mb-1">Bayville, NJ 08721</p>
+                  <p className="text-theme-orange font-semibold">1-844-844-6638</p>
                 </div>
                 <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">TIGON Golf Carts Poconos</h3>
-                  <p className="text-gray-600 text-sm mb-1">1712 Pennsylvania 940</p>
-                  <p className="text-gray-600 text-sm mb-1">Pocono Pines, PA 18350</p>
-                  <p className="text-theme-orange font-semibold">(570) 643-0152</p>
+                  <h3 className="font-semibold text-gray-900 mb-2">Service Area Coverage</h3>
+                  <p className="text-gray-600 text-sm mb-1">Complete Ocean County</p>
+                  <p className="text-gray-600 text-sm mb-1">Bayville to Seaside Heights</p>
+                  <p className="text-theme-orange font-semibold">Toms River • Beachwood • Berkeley</p>
                 </div>
               </div>
             </CardContent>

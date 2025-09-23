@@ -49,11 +49,11 @@ export default function CountyPageTemplate({ county, municipalities }: CountyPag
   return (
     <>
       <SEOHead 
-        title={`${name} Golf Carts | Delaware Golf Carts - All ${name} Towns & Cities`}
-        description={`Professional golf cart sales, rentals, and service throughout ${name}, Delaware. DENAGO and EVOLUTION electric vehicles with expert service in all ${municipalities.length} municipalities.`}
-        keywords={`${name} golf carts, Delaware golf cart sales, ${name} golf cart rentals, DENAGO ${name}, EVOLUTION ${name}, Delaware golf carts`}
-        canonicalUrl={`https://delawaregolfcarts.com${county.url}`}
-        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_ZIJgnM0qSLqCnmqzAiha0w_Tcds7ckvRe6FNLFDKo_aDg_1755541056710.jpeg"
+        title={`${name} Golf Carts`}
+        description={`Get professional golf cart sales, rentals and service throughout ${name} with DENAGO and EVOLUTION electric vehicles from expert Bayville specialists. Call 1-844-844-6638.`}
+        keywords={`${name} golf carts, Bayville area golf cart sales, ${name} golf cart rentals, DENAGO ${name}, EVOLUTION ${name}, New Jersey golf carts`}
+        canonicalUrl={`https://bayvillegolfcarts.com${county.url}`}
+        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 2_1756238390939.jpeg"
         ogType="website"
       />
 

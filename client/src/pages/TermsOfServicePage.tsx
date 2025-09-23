@@ -4,9 +4,10 @@ export function TermsOfServicePage() {
   return (
     <>
       <SEOHead 
-        title="Terms of Service | Bayville Golf Carts"
-        description="Terms of Service for Bayville Golf Carts. Review our terms and conditions for purchasing golf carts, rental services, and using our website."
+        title="Terms of Service"
+        description="Review comprehensive Terms of Service for Bayville Golf Carts covering golf cart purchasing, rental services and website usage. Call 1-844-844-6638."
         keywords="terms of service, terms and conditions, golf cart purchase, rental agreement, Bayville Golf Carts"
+        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 3_1756238390939.jpeg"
       />
       <div className="min-h-screen bg-gray-50 py-12">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -147,7 +148,7 @@ export function TermsOfServicePage() {
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Bayville Golf Carts</strong></p>
                 <p className="mb-2">Email: info@bayvillegolfcarts.com</p>
-                <p className="mb-2">Phone: 609-929-0998</p>
+                <p className="mb-2">Phone: 1-844-844-6638</p>
                 <p className="mb-2">Serving Bayville, New Jersey - All 24 municipalities</p>
                 <p>Website: bayvillegolfcarts.com</p>
               </div>

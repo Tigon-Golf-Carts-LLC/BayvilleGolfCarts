@@ -10,9 +10,10 @@ export default function DenagoEVRoverXL() {
   return (
     <>
       <SEOHead 
-        title="DENAGO® EV ROVER XL - Premium Electric Golf Cart | Bayville area Golf Carts"
-        description="Discover the DENAGO® EV ROVER XL - Ultimate in electric vehicle performance with advanced capabilities and premium features. Available at Bayville area Golf Carts."
-        keywords="DENAGO EV ROVER XL, electric golf cart, premium electric vehicle, DENAGO dealer Bayville area"
+        title="EV ROVER XL"
+        description="Discover the DENAGO EV ROVER XL with ultimate electric vehicle performance featuring advanced capabilities and premium features for modern explorers. Call 1-844-844-6638."
+        keywords="DENAGO EV ROVER XL, electric golf cart, premium electric vehicle, DENAGO dealer Bayville"
+        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 5_1756238390939.jpeg"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">

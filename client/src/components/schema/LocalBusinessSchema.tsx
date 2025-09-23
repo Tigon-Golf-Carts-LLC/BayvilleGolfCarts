@@ -24,22 +24,22 @@ interface LocalBusinessSchemaProps {
 }
 
 export default function LocalBusinessSchema({
-  name = "Lackawanna County Golf Carts",
-  description = "Premier golf cart dealership in Lackawanna County, Pennsylvania specializing in electric golf carts, sales, service, rentals, and financing.",
+  name = "Bayville Golf Carts",
+  description = "Premier golf cart dealership in Bayville, New Jersey specializing in electric golf carts, sales, service, rentals, and financing.",
   address = {
-    streetAddress: "123 Golf Cart Lane",
-    addressLocality: "Scranton",
-    addressRegion: "PA",
-    postalCode: "18229",
+    streetAddress: "Serving Ocean County",
+    addressLocality: "Bayville",
+    addressRegion: "NJ",
+    postalCode: "08721",
     addressCountry: "US"
   },
   geo = {
-    latitude: "41.4084",
-    longitude: "-75.6624"
+    latitude: "39.9106",
+    longitude: "-74.1569"
   },
-  telephone = "609-929-0998",
-  email = "info@lackawannagolfcarts.com",
-  url = "https://lackawannagolfcarts.com",
+  telephone = "1-844-844-6638",
+  email = "info@bayvillegolfcarts.com",
+  url = "https://bayvillegolfcarts.com",
   openingHours = [
     "Mo-Fr 09:00-18:00",
     "Sa 09:00-17:00",
@@ -47,7 +47,7 @@ export default function LocalBusinessSchema({
   ],
   paymentAccepted = ["Cash", "Credit Card", "Debit Card", "Check", "Financing"],
   businessType = "Golf Cart Dealership",
-  areaServed = "Lackawanna County, PA"
+  areaServed = "Ocean County, NJ"
 }: LocalBusinessSchemaProps) {
   useEffect(() => {
     const structuredData = {

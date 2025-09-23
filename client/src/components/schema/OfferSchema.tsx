@@ -34,11 +34,11 @@ export default function OfferSchema({
   validFrom,
   validThrough,
   seller = {
-    name: "Atlantic County Golf Carts",
-    telephone: "609-929-0998",
-    email: "info@lackawannagolfcarts.com"
+    name: "Bayville Golf Carts",
+    telephone: "1-844-844-6638",
+    email: "info@bayvillegolfcarts.com"
   },
-  eligibleRegion = "Atlantic County, NJ",
+  eligibleRegion = "Ocean County, NJ",
   priceSpecification = []
 }: OfferSchemaProps) {
   useEffect(() => {
@@ -63,7 +63,7 @@ export default function OfferSchema({
         ...(seller.email && { "email": seller.email }),
         "address": {
           "@type": "PostalAddress",
-          "addressLocality": "Atlantic City",
+          "addressLocality": "Bayville",
           "addressRegion": "NJ",
           "addressCountry": "US"
         }

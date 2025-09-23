@@ -5,9 +5,10 @@ export default function DeliveryPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Delivery Policy | Lackawanna County Golf Carts"
-        description="Learn about delivery options, fees, and policies for golf cart purchases and rentals in Lackawanna County, Pennsylvania. Free delivery zones and scheduling information."
-        keywords="delivery policy, golf cart delivery, Lackawanna County delivery, Pennsylvania golf cart shipping"
+        title="Delivery Policy"
+        description="Learn about comprehensive delivery options, fees and policies for golf cart purchases and rentals in Bayville, New Jersey with professional service. Call 1-844-844-6638."
+        keywords="delivery policy, golf cart delivery, Bayville NJ delivery, New Jersey golf cart shipping"
+        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 5_1756238390939.jpeg"
       />
       
       {/* Hero Section */}
@@ -17,7 +18,7 @@ export default function DeliveryPolicyPage() {
             Delivery Policy
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Comprehensive delivery services throughout Pennsylvania and surrounding areas for golf cart sales and rentals.
+            Comprehensive delivery services throughout New Jersey and surrounding areas for golf cart sales and rentals.
           </p>
         </div>
       </section>
@@ -33,7 +34,7 @@ export default function DeliveryPolicyPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Delivery Overview</h2>
               <p className="mb-6">
-                Lackawanna County Golf Carts offers comprehensive delivery services throughout Pennsylvania 
+                Bayville Golf Carts offers comprehensive delivery services throughout New Jersey 
                 and surrounding areas. Our delivery policy ensures safe, timely, and professional 
                 transport of your golf cart purchase or rental.
               </p>
