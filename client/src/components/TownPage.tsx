@@ -74,10 +74,10 @@ export default function TownPage({ townName, townType }: TownPageProps) {
   const pageTitle = `${townName} Golf Carts - Luzerne County's Premier Dealership | Sales, Service & Rentals`;
   const pageDescription = `Professional golf cart sales, service, and rentals in ${fullTownName}. Lackawanna County Golf Carts offers premium DENAGO and EVOLUTION electric golf carts with expert service for ${townName} residents.`;
   const pageKeywords = `${townName} golf carts, ${fullTownName} golf cart sales, Luzerne County golf carts, electric golf carts ${townName}, golf cart service ${townName}, golf cart rentals ${townName}`;
-  const canonicalUrl = `https://lackawannagolfcarts.com/${townName.toLowerCase().replace(/\s+/g, '-')}-${townType.toLowerCase()}-golf-carts`;
+  const canonicalUrl = `https://bayvillegolfcarts.com/${townName.toLowerCase().replace(/\s+/g, '-')}-${townType.toLowerCase()}-golf-carts`;
 
   const breadcrumbItems = [
-    { name: "Home", url: "https://lackawannagolfcarts.com" },
+    { name: "Home", url: "https://bayvillegolfcarts.com" },
     { name: `${townName} Golf Carts`, url: canonicalUrl }
   ];
 
@@ -320,7 +320,7 @@ export default function TownPage({ townName, townType }: TownPageProps) {
                   <CardTitle>Call Today</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-2xl font-bold text-blue-600 mb-2">609-929-0998</p>
+                  <p className="text-2xl font-bold text-blue-600 mb-2">1-844-844-6638</p>
                   <p className="text-gray-600">Speak with our {townName} golf cart specialists</p>
                 </CardContent>
               </Card>
@@ -438,7 +438,7 @@ export default function TownPage({ townName, townType }: TownPageProps) {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
-              Call 609-929-0998
+              Call 1-844-844-6638
             </Button>
             <Button size="lg" variant="outline" className="text-blue-600 bg-white border-white hover:bg-gray-100 hover:text-blue-600">
               Request Quote for {townName}

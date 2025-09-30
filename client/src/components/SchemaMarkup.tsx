@@ -24,7 +24,7 @@ export const generateOrganizationSchema = () => ({
     "https://bayvillegolfcarts.com/attached_assets/Luzerne%20County%20Golf%20Carts_1753809066045.png",
     "https://bayvillegolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
   ],
-  "telephone": "609-929-0998",
+  "telephone": "1-844-844-6638",
   "email": "sales@bayvillegolfcarts.com",
   "address": {
     "@type": "PostalAddress",
@@ -90,7 +90,7 @@ export const generateLocalBusinessSchema = () => ({
   "name": "Bayville Golf Carts",
   "description": "Premier golf cart dealer serving all 24 Bayville area municipalities with electric vehicle sales, service, and rentals.",
   "url": "https://bayvillegolfcarts.com",
-  "telephone": "609-929-0998",
+  "telephone": "1-844-844-6638",
   "email": "sales@bayvillegolfcarts.com",
   "priceRange": "$$$",
   "currenciesAccepted": "USD",
@@ -194,7 +194,7 @@ export const generateProductSchema = (vehicle: any) => ({
     "seller": {
       "@type": "Organization",
       "name": "Bayville Golf Carts",
-      "telephone": "609-929-0998",
+      "telephone": "1-844-844-6638",
       "email": "info@bayvillegolfcarts.com"
     },
     "url": `https://bayvillegolfcarts.com/vehicles/${vehicle.id}`
@@ -319,7 +319,7 @@ export const generateContactPageSchema = () => ({
     "contactPoint": [
       {
         "@type": "ContactPoint",
-        "telephone": "609-929-0998",
+        "telephone": "1-844-844-6638",
         "contactType": "customer service",
         "areaServed": "US",
         "availableLanguage": "English"

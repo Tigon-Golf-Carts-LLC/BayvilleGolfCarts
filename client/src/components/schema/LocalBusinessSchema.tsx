@@ -57,13 +57,13 @@ export default function LocalBusinessSchema({
       "description": description,
       "image": {
         "@type": "ImageObject",
-        "url": "https://lackawannagolfcarts.com/logo.png",
+        "url": "https://bayvillegolfcarts.com/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png",
         "width": 400,
         "height": 400
       },
       "logo": {
         "@type": "ImageObject",
-        "url": "https://lackawannagolfcarts.com/logo.png",
+        "url": "https://bayvillegolfcarts.com/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png",
         "width": 400,
         "height": 400
       },
@@ -106,9 +106,9 @@ export default function LocalBusinessSchema({
         "name": areaServed
       },
       "sameAs": [
-        "https://www.facebook.com/lehighgolfcarts",
-        "https://twitter.com/lehighgolfcarts",
-        "https://www.instagram.com/lehighgolfcarts"
+        "https://www.facebook.com/bayvillegolfcarts/",
+        "https://twitter.com/BayvilleGolfCarts",
+        "https://www.pinterest.com/bayvillegolfcarts/"
       ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",

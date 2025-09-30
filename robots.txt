@@ -60,7 +60,7 @@ Allow: /*.pdf
 # Location: Sussex County, Delaware
 # Services: Golf Cart Sales, Service, Rentals, Parts
 # Brands: DENAGO, EVOLUTION
-# Phone: 609-929-0998
+# Phone: 1-844-844-6638
 # Email: info@rehobothgolfcarts.com
 # Coverage: All 27 Sussex County municipalities
 # 

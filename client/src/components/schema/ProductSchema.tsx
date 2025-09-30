@@ -57,7 +57,7 @@ export default function ProductSchema({
       "description": description,
       "image": {
         "@type": "ImageObject",
-        "url": `https://lackawannagolfcarts.com/attached_assets/${image}`,
+        "url": `https://bayvillegolfcarts.com/attached_assets/${image}`,
         "width": 800,
         "height": 600
       },
@@ -80,8 +80,8 @@ export default function ProductSchema({
         "seller": {
           "@type": "Organization",
           "name": "Lackawanna County Golf Carts",
-          "telephone": "609-929-0998",
-          "email": "info@lackawannagolfcarts.com",
+          "telephone": "1-844-844-6638",
+          "email": "info@bayvillegolfcarts.com",
           "address": {
             "@type": "PostalAddress",
             "addressLocality": "Lackawanna County",

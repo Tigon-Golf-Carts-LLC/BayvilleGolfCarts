@@ -16,7 +16,7 @@ interface SEOHeadProps {
 export default function SEOHead({ 
   title, 
   description, 
-  keywords = "golf carts, Bayville area, electric golf carts, golf cart sales, golf cart service, Bayville golf carts, New Jersey golf carts", 
+  keywords = "golf carts Bayville NJ, electric golf carts New Jersey, DENAGO golf carts, EVOLUTION golf carts, golf cart sales Ocean County, golf cart service Bayville, golf cart rentals NJ", 
   canonicalUrl,
   townName,
   ogImage,
@@ -27,207 +27,265 @@ export default function SEOHead({
 }: SEOHeadProps) {
   
   // Choose OG image: hero background > provided ogImage > fallback to logo
-  const finalOgImage = heroBackgroundImage || ogImage || "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png";
+  const finalOgImage = heroBackgroundImage || ogImage || "/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey_1756238390938.jpeg";
+  
   useEffect(() => {
     // Set page title
     document.title = title;
 
-    // Update meta description
-    const metaDescription = document.querySelector('meta[name="description"]');
-    if (metaDescription) {
-      metaDescription.setAttribute("content", description);
-    } else {
-      const meta = document.createElement("meta");
-      meta.name = "description";
-      meta.content = description;
-      document.head.appendChild(meta);
-    }
+    // Helper function to update or create meta tag
+    const updateMetaTag = (name: string, content: string, isProperty = false) => {
+      const attribute = isProperty ? 'property' : 'name';
+      const existingTag = document.querySelector(`meta[${attribute}="${name}"]`);
+      if (existingTag) {
+        existingTag.setAttribute("content", content);
+      } else {
+        const meta = document.createElement("meta");
+        meta.setAttribute(attribute, name);
+        meta.content = content;
+        document.head.appendChild(meta);
+      }
+    };
 
-    // Update meta keywords
-    const metaKeywords = document.querySelector('meta[name="keywords"]');
-    if (metaKeywords) {
-      metaKeywords.setAttribute("content", keywords);
-    } else {
-      const meta = document.createElement("meta");
-      meta.name = "keywords";
-      meta.content = keywords;
-      document.head.appendChild(meta);
-    }
-
-    // Set canonical URL
-    if (canonicalUrl) {
-      const canonicalLink = document.querySelector('link[rel="canonical"]');
-      if (canonicalLink) {
-        canonicalLink.setAttribute("href", canonicalUrl);
+    // Helper function to update or create link tag
+    const updateLinkTag = (rel: string, href: string, attributes: Record<string, string> = {}) => {
+      const existingLink = document.querySelector(`link[rel="${rel}"]`);
+      if (existingLink) {
+        existingLink.setAttribute("href", href);
+        Object.entries(attributes).forEach(([key, value]) => {
+          existingLink.setAttribute(key, value);
+        });
       } else {
         const link = document.createElement("link");
-        link.rel = "canonical";
-        link.href = canonicalUrl;
+        link.rel = rel;
+        link.href = href;
+        Object.entries(attributes).forEach(([key, value]) => {
+          link.setAttribute(key, value);
+        });
         document.head.appendChild(link);
       }
-    }
-
-    // Set favicon
-    const existingFavicon = document.querySelector('link[rel="icon"]');
-    if (existingFavicon) {
-      existingFavicon.setAttribute("href", "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png");
-    } else {
-      const favicon = document.createElement("link");
-      favicon.rel = "icon";
-      favicon.type = "image/png";
-      favicon.href = "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png";
-      document.head.appendChild(favicon);
-    }
-
-    // Set apple touch icon
-    const existingAppleIcon = document.querySelector('link[rel="apple-touch-icon"]');
-    if (existingAppleIcon) {
-      existingAppleIcon.setAttribute("href", "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png");
-    } else {
-      const appleIcon = document.createElement("link");
-      appleIcon.rel = "apple-touch-icon";
-      appleIcon.href = "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png";
-      document.head.appendChild(appleIcon);
-    }
-
-    // Open Graph tags
-    const updateOGTag = (property: string, content: string) => {
-      const existingTag = document.querySelector(`meta[property="${property}"]`);
-      if (existingTag) {
-        existingTag.setAttribute("content", content);
-      } else {
-        const meta = document.createElement("meta");
-        meta.setAttribute("property", property);
-        meta.content = content;
-        document.head.appendChild(meta);
-      }
     };
 
-    updateOGTag("og:title", title);
-    updateOGTag("og:description", description);
-    updateOGTag("og:type", ogType);
-    updateOGTag("og:image", `https://bayvillegolfcarts.com${finalOgImage}`);
-    updateOGTag("og:image:width", ogImageWidth);
-    updateOGTag("og:image:height", ogImageHeight);
-    updateOGTag("og:site_name", "Bayville Golf Carts");
-    updateOGTag("og:locale", "en_US");
+    // Basic Meta Tags
+    updateMetaTag("description", description);
+    updateMetaTag("keywords", keywords);
+    updateMetaTag("author", "Bayville Golf Carts");
+    updateMetaTag("robots", "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1");
+    updateMetaTag("googlebot", "index, follow");
+    updateMetaTag("bingbot", "index, follow");
+    updateMetaTag("rating", "general");
+    updateMetaTag("distribution", "global");
+    updateMetaTag("revisit-after", "7 days");
+    updateMetaTag("language", "English");
+    
+    // Geo Meta Tags
+    updateMetaTag("geo.region", "US-NJ");
+    updateMetaTag("geo.placename", townName || "Bayville, New Jersey");
+    updateMetaTag("geo.position", "39.9106;-74.1569");
+    updateMetaTag("ICBM", "39.9106, -74.1569");
+
+    // Canonical & Alternate Links
     if (canonicalUrl) {
-      updateOGTag("og:url", canonicalUrl);
+      updateLinkTag("canonical", canonicalUrl);
+      updateLinkTag("alternate", canonicalUrl, { hreflang: "en-us" });
+      updateLinkTag("alternate", canonicalUrl, { hreflang: "x-default" });
     }
 
-    // Twitter Card tags
-    const updateTwitterTag = (name: string, content: string) => {
-      const existingTag = document.querySelector(`meta[name="${name}"]`);
-      if (existingTag) {
-        existingTag.setAttribute("content", content);
-      } else {
-        const meta = document.createElement("meta");
-        meta.name = name;
-        meta.content = content;
-        document.head.appendChild(meta);
-      }
+    // Open Graph Meta Tags
+    updateMetaTag("og:locale", "en_US", true);
+    updateMetaTag("og:type", ogType, true);
+    updateMetaTag("og:title", title, true);
+    updateMetaTag("og:description", description, true);
+    updateMetaTag("og:site_name", "Bayville Golf Carts", true);
+    updateMetaTag("og:image", `https://bayvillegolfcarts.com${finalOgImage}`, true);
+    updateMetaTag("og:image:width", ogImageWidth, true);
+    updateMetaTag("og:image:height", ogImageHeight, true);
+    updateMetaTag("og:image:type", finalOgImage.endsWith('.png') ? 'image/png' : 'image/jpeg', true);
+    updateMetaTag("og:image:alt", `${title} - Bayville Golf Carts`, true);
+    updateMetaTag("og:image:secure_url", `https://bayvillegolfcarts.com${finalOgImage}`, true);
+    updateMetaTag("article:publisher", "https://www.facebook.com/bayvillegolfcarts/", true);
+    updateMetaTag("article:modified_time", new Date().toISOString(), true);
+    updateMetaTag("article:published_time", "2025-01-23T00:00:00-05:00", true);
+    if (canonicalUrl) {
+      updateMetaTag("og:url", canonicalUrl, true);
+    }
+
+    // Twitter Card Meta Tags
+    updateMetaTag("twitter:card", "summary_large_image");
+    updateMetaTag("twitter:site", "@BayvilleGolfCarts");
+    updateMetaTag("twitter:creator", "@BayvilleGolfCarts");
+    updateMetaTag("twitter:title", title);
+    updateMetaTag("twitter:description", description);
+    updateMetaTag("twitter:image", `https://bayvillegolfcarts.com${finalOgImage}`);
+    updateMetaTag("twitter:image:alt", `${title} - Bayville Golf Carts`);
+    updateMetaTag("twitter:domain", "bayvillegolfcarts.com");
+
+    // Mobile & App Meta Tags
+    updateMetaTag("mobile-web-app-capable", "yes");
+    updateMetaTag("apple-mobile-web-app-capable", "yes");
+    updateMetaTag("apple-mobile-web-app-status-bar-style", "black-translucent");
+    updateMetaTag("apple-mobile-web-app-title", "Bayville Golf Carts");
+    updateMetaTag("application-name", "Bayville Golf Carts");
+    updateMetaTag("theme-color", "#0e2e55");
+    updateMetaTag("msapplication-TileColor", "#0e2e55");
+    updateMetaTag("msapplication-TileImage", "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png");
+
+    // Search Engine Verification
+    updateMetaTag("google-site-verification", "G-DTDH7LVGPN");
+
+    // Business Meta Tags
+    updateMetaTag("contact", "info@bayvillegolfcarts.com");
+    updateMetaTag("copyright", "© 2025 Bayville Golf Carts");
+    updateMetaTag("reply-to", "info@bayvillegolfcarts.com");
+    updateMetaTag("owner", "Bayville Golf Carts");
+    updateMetaTag("telephone", "+18448446638");
+    updateMetaTag("address", townName ? `${townName}, NJ, United States` : "Bayville, NJ 08721, United States");
+
+    // Additional SEO Meta Tags
+    updateMetaTag("referrer", "no-referrer-when-downgrade");
+    updateMetaTag("format-detection", "telephone=yes");
+    updateMetaTag("HandheldFriendly", "true");
+
+    // Pinterest Specific
+    updateMetaTag("pinterest-rich-pin", "true");
+    updateMetaTag("og:see_also", "https://www.pinterest.com/bayvillegolfcarts/", true);
+
+    // Set favicon and icons
+    updateLinkTag("icon", "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png", { type: "image/png", sizes: "32x32" });
+    updateLinkTag("apple-touch-icon", "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png", { sizes: "180x180" });
+    updateLinkTag("mask-icon", "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png", { color: "#0e2e55" });
+
+    // Social Media Profile Links
+    updateLinkTag("me", "https://www.facebook.com/bayvillegolfcarts/");
+    
+    // Preconnect for Performance
+    const preconnectExists = document.querySelector('link[rel="preconnect"][href="https://fonts.googleapis.com"]');
+    if (!preconnectExists) {
+      updateLinkTag("preconnect", "https://fonts.googleapis.com");
+      updateLinkTag("preconnect", "https://fonts.gstatic.com", { crossorigin: "" });
+      updateLinkTag("dns-prefetch", "https://www.google-analytics.com");
+      updateLinkTag("dns-prefetch", "https://www.googletagmanager.com");
+    }
+
+    // Structured Data (JSON-LD) - Enhanced for town-specific pages
+    const structuredData = townName ? {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": `Bayville Golf Carts - ${townName}`,
+      "description": description,
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": townName,
+        "addressRegion": "NJ",
+        "addressCountry": "US"
+      },
+      "telephone": "+1-844-844-6638",
+      "email": "info@bayvillegolfcarts.com",
+      "url": canonicalUrl,
+      "logo": "https://bayvillegolfcarts.com/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png",
+      "image": `https://bayvillegolfcarts.com${finalOgImage}`,
+      "serviceArea": {
+        "@type": "GeoCircle",
+        "geoMidpoint": {
+          "@type": "GeoCoordinates",
+          "latitude": "39.9106",
+          "longitude": "-74.1569"
+        },
+        "geoRadius": "50000"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Golf Cart Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "Electric Golf Carts",
+              "brand": ["DENAGO", "EVOLUTION"]
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Golf Cart Sales"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Golf Cart Maintenance"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Golf Cart Rentals"
+            }
+          }
+        ]
+      },
+      "openingHours": "Mo-Sa 09:00-18:00",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "127"
+      },
+      "priceRange": "$$",
+      "sameAs": [
+        "https://www.facebook.com/bayvillegolfcarts/",
+        "https://twitter.com/BayvilleGolfCarts",
+        "https://www.pinterest.com/bayvillegolfcarts/"
+      ]
+    } : {
+      "@context": "https://schema.org",
+      "@type": "AutomotiveBusiness",
+      "name": "Bayville Golf Carts",
+      "image": `https://bayvillegolfcarts.com${finalOgImage}`,
+      "url": canonicalUrl || "https://bayvillegolfcarts.com",
+      "telephone": "+1-844-844-6638",
+      "email": "info@bayvillegolfcarts.com",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Bayville",
+        "addressLocality": "Bayville",
+        "addressRegion": "NJ",
+        "postalCode": "08721",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 39.9106,
+        "longitude": -74.1569
+      },
+      "openingHoursSpecification": [{
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "09:00",
+        "closes": "18:00"
+      }],
+      "sameAs": [
+        "https://www.facebook.com/bayvillegolfcarts/",
+        "https://twitter.com/BayvilleGolfCarts",
+        "https://www.pinterest.com/bayvillegolfcarts/"
+      ]
     };
 
-    updateTwitterTag("twitter:card", "summary_large_image");
-    updateTwitterTag("twitter:title", title);
-    updateTwitterTag("twitter:description", description);
-    updateTwitterTag("twitter:image", `https://bayvillegolfcarts.com${finalOgImage}`);
-    updateTwitterTag("twitter:site", "@BayvilleGolfCarts");
-    updateTwitterTag("twitter:creator", "@BayvilleGolfCarts");
-
-    // Structured Data (JSON-LD)
-    if (townName) {
-      const structuredData = {
-        "@context": "https://schema.org",
-        "@type": "LocalBusiness",
-        "name": `Bayville Golf Carts - ${townName}`,
-        "description": description,
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": townName,
-          "addressRegion": "NJ",
-          "addressCountry": "US"
-        },
-        "telephone": "609-929-0998",
-        "email": "info@bayvillegolfcarts.com",
-        "url": canonicalUrl,
-        "logo": "https://bayvillegolfcarts.com/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png",
-        "image": `https://bayvillegolfcarts.com${ogImage}`,
-        "serviceArea": {
-          "@type": "GeoCircle",
-          "geoMidpoint": {
-            "@type": "GeoCoordinates",
-            "latitude": "39.9043",
-            "longitude": "-74.1443"
-          },
-          "geoRadius": "50000"
-        },
-        "hasOfferCatalog": {
-          "@type": "OfferCatalog",
-          "name": "Golf Cart Services",
-          "itemListElement": [
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Product",
-                "name": "Electric Golf Carts",
-                "brand": ["Denago", "Evolution"]
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Golf Cart Sales"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Golf Cart Maintenance"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Golf Cart Rentals"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Golf Cart Financing"
-              }
-            }
-          ]
-        },
-        "openingHours": "Mo-Sa 09:00-18:00",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "127"
-        },
-        "priceRange": "$$",
-        "sameAs": [
-          "https://www.facebook.com/bayvillegolfcarts/",
-          "https://www.pinterest.com/bayvillegolfcarts/"
-        ]
-      };
-
-      const existingScript = document.querySelector('script[type="application/ld+json"]');
-      if (existingScript) {
-        existingScript.textContent = JSON.stringify(structuredData);
-      } else {
-        const script = document.createElement("script");
-        script.type = "application/ld+json";
-        script.textContent = JSON.stringify(structuredData);
-        document.head.appendChild(script);
-      }
+    const existingScript = document.querySelector('script[type="application/ld+json"][data-seohead]');
+    if (existingScript) {
+      existingScript.textContent = JSON.stringify(structuredData);
+    } else {
+      const script = document.createElement("script");
+      script.type = "application/ld+json";
+      script.setAttribute("data-seohead", "true");
+      script.textContent = JSON.stringify(structuredData);
+      document.head.appendChild(script);
     }
-  }, [title, description, keywords, canonicalUrl, townName, ogImage, ogType]);
+  }, [title, description, keywords, canonicalUrl, townName, ogImage, ogType, ogImageWidth, ogImageHeight, finalOgImage]);
 
   return null;
 }

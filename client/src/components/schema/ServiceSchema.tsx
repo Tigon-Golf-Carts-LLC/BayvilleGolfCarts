@@ -33,8 +33,8 @@ export default function ServiceSchema({
       "provider": {
         "@type": "LocalBusiness",
         "name": provider,
-        "telephone": "609-929-0998",
-        "email": "info@lackawannagolfcarts.com",
+        "telephone": "1-844-844-6638",
+        "email": "info@bayvillegolfcarts.com",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Jim Thorpe",
@@ -43,7 +43,7 @@ export default function ServiceSchema({
         },
         "logo": {
           "@type": "ImageObject",
-          "url": "https://lackawannagolfcarts.com/logo.png"
+          "url": "https://bayvillegolfcarts.com/logo.png"
         }
       },
       "areaServed": {
@@ -52,8 +52,8 @@ export default function ServiceSchema({
       },
       "availableChannel": availableChannel.map(channel => ({
         "@type": "ServiceChannel",
-        "serviceUrl": channel === "https://schema.org/OnlineChannel" ? "https://lackawannagolfcarts.com" : undefined,
-        "serviceSmsNumber": channel === "https://schema.org/InStoreChannel" ? "609-929-0998" : undefined
+        "serviceUrl": channel === "https://schema.org/OnlineChannel" ? "https://bayvillegolfcarts.com" : undefined,
+        "serviceSmsNumber": channel === "https://schema.org/InStoreChannel" ? "1-844-844-6638" : undefined
       })),
       ...(offers.length > 0 && {
         "offers": offers.map(offer => ({

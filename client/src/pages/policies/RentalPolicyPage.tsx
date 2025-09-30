@@ -154,7 +154,7 @@ export default function RentalPolicyPage() {
               <h3 className="text-xl font-semibold text-gray-800 mt-6 mb-3">Accidents</h3>
               <ul className="list-disc pl-6 mb-6">
                 <li>Contact 911 if anyone is injured</li>
-                <li>Call Lackawanna County Golf Carts immediately: 609-929-0998</li>
+                <li>Call Lackawanna County Golf Carts immediately: 1-844-844-6638</li>
                 <li>Do not admit fault or make statements about the incident</li>
                 <li>Take photos of damage and scene if safe to do so</li>
                 <li>Obtain contact information from other parties involved</li>
@@ -163,7 +163,7 @@ export default function RentalPolicyPage() {
 
               <h3 className="text-xl font-semibold text-gray-800 mt-6 mb-3">Breakdowns</h3>
               <ul className="list-disc pl-6 mb-6">
-                <li>Contact our 24/7 support line: 609-929-0998</li>
+                <li>Contact our 24/7 support line: 1-844-844-6638</li>
                 <li>Provide location and description of problem</li>
                 <li>Do not attempt repairs yourself</li>
                 <li>Replacement golf cart provided when possible</li>
@@ -174,10 +174,10 @@ export default function RentalPolicyPage() {
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Rental Department</strong></p>
                 <p className="mb-2">Lackawanna County Golf Carts</p>
-                <p className="mb-2">Email: info@lackawannagolfcarts.com</p>
-                <p className="mb-2">Phone: 609-929-0998 (24/7 Support)</p>
+                <p className="mb-2">Email: info@bayvillegolfcarts.com</p>
+                <p className="mb-2">Phone: 1-844-844-6638 (24/7 Support)</p>
                 <p className="mb-2">Serving Lackawanna County, Pennsylvania</p>
-                <p>Website: lackawannagolfcarts.com</p>
+                <p>Website: bayvillegolfcarts.com</p>
               </div>
             </div>
           </div>

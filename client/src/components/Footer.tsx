@@ -49,7 +49,7 @@ export default function Footer() {
           {/* Mobile: Contact Info */}
           <div className="md:hidden">
             <div className="space-y-2">
-              <p className="text-gray-900 font-semibold text-sm">Phone: <a href="tel:609-929-0998" className="hover:text-blue-600">609-929-0998</a></p>
+              <p className="text-gray-900 font-semibold text-sm">Phone: <a href="tel:1-844-844-6638" className="hover:text-blue-600">1-844-844-6638</a></p>
               <p className="text-gray-600 text-sm">Email: info@bayvillegolfcarts.com | bayvillegolfcarts@gmail.com</p>
               <p className="text-gray-600 text-sm">Address: 385 Atlantic City Blvd, Bayville, NJ 08721</p>
               <div className="text-gray-600 text-sm">
@@ -124,7 +124,7 @@ export default function Footer() {
                 <li><Link href="/policies/staffing-report" className="text-gray-600 hover:text-gray-900 text-sm">Staffing Report</Link></li>
               </ul>
               <div className="space-y-2">
-                <p className="text-gray-900 font-semibold text-sm">Phone: <a href="tel:609-929-0998" className="hover:text-blue-600">609-929-0998</a></p>
+                <p className="text-gray-900 font-semibold text-sm">Phone: <a href="tel:1-844-844-6638" className="hover:text-blue-600">1-844-844-6638</a></p>
                 <p className="text-gray-600 text-sm">Email: info@bayvillegolfcarts.com | bayvillegolfcarts@gmail.com</p>
                 <p className="text-gray-600 text-sm">Address: 385 Atlantic City Blvd, Bayville, NJ 08721</p>
                 <div className="text-gray-600 text-sm">

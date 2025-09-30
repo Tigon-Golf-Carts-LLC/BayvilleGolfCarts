@@ -87,7 +87,7 @@ export default function ContactPage() {
     {
       icon: Phone,
       label: "Main Phone Line",
-      value: "609-929-0998",
+      value: "1-844-844-6638",
     },
     {
       icon: Mail,
@@ -131,10 +131,10 @@ export default function ContactPage() {
               Located at 385 Atlantic City Blvd, Bayville, NJ 08721. Call us today.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:609-929-0998">
+              <a href="tel:1-844-844-6638">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call 609-929-0998
+                  Call 1-844-844-6638
                 </Button>
               </a>
               <a href="mailto:info@bayvillegolfcarts.com">

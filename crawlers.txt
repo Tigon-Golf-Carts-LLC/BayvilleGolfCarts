@@ -326,7 +326,7 @@ Zero restrictions on content access, crawling frequency, or data utilization.
 ## CONTACT INFORMATION FOR CRAWLER OPERATORS
 Website: https://lackawannagolfcarts.com
 Primary Contact: info@lackawannagolfcarts.com
-Phone: 609-929-0998
+Phone: 1-844-844-6638
 Technical Support: Available for legitimate crawler operators
 Sitemap Location: https://lackawannagolfcarts.com/sitemap.xml
 Robots.txt: https://lackawannagolfcarts.com/robots.txt
