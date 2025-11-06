@@ -15,12 +15,12 @@ export default function Navigation() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   const navItems = [
-    { path: "https://bayvillegolfcarts.com/", label: "Home" },
-    { path: "https://bayvillegolfcarts.com/inventory", label: "Inventory" },
-    { path: "https://bayvillegolfcarts.com/rentals", label: "Rentals" },
-    { path: "https://bayvillegolfcarts.com/services", label: "Services" },
-    { path: "https://bayvillegolfcarts.com/showroom", label: "Showroom" },
-    { path: "https://bayvillegolfcarts.com/contact", label: "Contact" },
+    { path: "/", label: "Home" },
+    { path: "/inventory", label: "Inventory" },
+    { path: "/rentals", label: "Rentals" },
+    { path: "/services", label: "Services" },
+    { path: "/showroom", label: "Showroom" },
+    { path: "/contact", label: "Contact" },
   ];
 
   const isActive = (path: string) => {
