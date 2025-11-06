@@ -256,7 +256,7 @@ export default function ShowroomPage() {
             <p className="text-gray-600 mb-4">
               Serving all of Sussex County including towns, cities, and surrounding Delaware communities
             </p>
-            <Link href="https://bayvillegolfcarts.com/contact">
+            <Link href="/contact">
               <Button className="bg-theme-orange hover:bg-orange-600 text-white">
                 Contact Us for Service in Your Area
               </Button>
@@ -275,7 +275,7 @@ export default function ShowroomPage() {
             Visit our TIGON Golf Carts showroom in Dover, DE, or call us to see our full inventory of DENAGO and EVOLUTION golf carts.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="https://bayvillegolfcarts.com/contact">
+            <Link href="/contact">
               <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                 Schedule Visit
               </Button>

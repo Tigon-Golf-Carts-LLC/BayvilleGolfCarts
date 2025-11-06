@@ -84,12 +84,12 @@ export default function NewAboutPage() {
               across New Castle, Kent, and Sussex Counties with pride and professionalism.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link href="https://bayvillegolfcarts.com/contact">
+              <Link href="/contact">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white shadow-lg">
                   Contact Our Team
                 </Button>
               </Link>
-              <Link href="https://bayvillegolfcarts.com/inventory">
+              <Link href="/inventory">
                 <Button size="lg" className="bg-white text-theme-primary hover:bg-gray-100 shadow-lg">
                   View Our Inventory
                 </Button>
@@ -302,7 +302,7 @@ export default function NewAboutPage() {
               Join thousands of satisfied customers who trust us for their golf cart needs.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link href="https://bayvillegolfcarts.com/contact">
+              <Link href="/contact">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   Contact Us Today
                 </Button>

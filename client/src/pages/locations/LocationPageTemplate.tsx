@@ -79,7 +79,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                   Call 1-844-844-6638
                 </Button>
               </a>
-              <Link href="https://bayvillegolfcarts.com/inventory">
+              <Link href="/inventory">
                 <Button size="lg" variant="outline" className="bg-white text-gray-900 border-white hover:bg-gray-100">
                   View Available Golf Carts
                 </Button>
@@ -256,7 +256,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                   Call Now: 1-844-844-6638
                 </Button>
               </a>
-              <Link href="https://bayvillegolfcarts.com/contact">
+              <Link href="/contact">
                 <Button size="lg" variant="outline" className="bg-white text-theme-primary border-white hover:bg-gray-100">
                   <Mail className="w-5 h-5 mr-2" />
                   Contact Us Online

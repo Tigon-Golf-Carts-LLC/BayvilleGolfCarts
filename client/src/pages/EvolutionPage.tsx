@@ -258,7 +258,7 @@ export default function EvolutionPage() {
                   Call 1-844-844-6638
                 </Button>
               </a>
-              <Link href="https://bayvillegolfcarts.com/inventory">
+              <Link href="/inventory">
                 <Button size="lg" variant="outline" className="bg-white text-gray-900 border-white hover:bg-gray-100">
                   View EVOLUTION Models
                 </Button>
@@ -435,7 +435,7 @@ export default function EvolutionPage() {
                           View Details
                         </Button>
                       </Link>
-                      <Link href="https://bayvillegolfcarts.com/contact">
+                      <Link href="/contact">
                         <Button variant="outline" className="w-full bg-white text-theme-primary border-theme-primary hover:bg-theme-primary hover:text-white text-sm">
                           Get Quote
                         </Button>
@@ -514,7 +514,7 @@ export default function EvolutionPage() {
                   Call 1-844-844-6638
                 </Button>
               </a>
-              <Link href="https://bayvillegolfcarts.com/contact">
+              <Link href="/contact">
                 <Button size="lg" variant="outline" className="text-gray-900 bg-white border-white hover:bg-gray-100 hover:text-gray-900">
                   Schedule Test Drive
                 </Button>

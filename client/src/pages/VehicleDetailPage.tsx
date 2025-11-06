@@ -55,7 +55,7 @@ export default function VehicleDetailPage() {
           <p className="text-gray-600 mb-6">
             The vehicle you're looking for doesn't exist or has been removed.
           </p>
-          <Link href="https://bayvillegolfcarts.com/inventory">
+          <Link href="/inventory">
             <Button className="bg-theme-orange hover:bg-orange-600 text-white">
               <ArrowLeft className="w-4 h-4 mr-2" />
               Back to Inventory
@@ -131,7 +131,7 @@ export default function VehicleDetailPage() {
         style={getLightBackgroundStyle(`vehicle-${vehicle.id}`)}
       >
         <div className="max-w-7xl mx-auto px-4 py-8">
-      <Link href="https://bayvillegolfcarts.com/inventory">
+      <Link href="/inventory">
         <Button variant="ghost" className="mb-6 text-theme-primary hover:text-blue-600">
           <ArrowLeft className="w-4 h-4 mr-2" />
           Back to Inventory
@@ -256,7 +256,7 @@ export default function VehicleDetailPage() {
                 Contact Sales Team
               </Button>
             </a>
-            <Link href="https://bayvillegolfcarts.com/inventory">
+            <Link href="/inventory">
               <Button size="lg" variant="outline" className="border-navy text-navy hover:bg-navy hover:text-white">
                 View More Vehicles
               </Button>

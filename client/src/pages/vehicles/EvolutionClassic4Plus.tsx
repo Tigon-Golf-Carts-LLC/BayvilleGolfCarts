@@ -22,11 +22,11 @@ export default function EvolutionClassic4Plus() {
         <nav className="py-4 px-4 bg-white border-b border-gray-200">
           <div className="max-w-7xl mx-auto">
             <div className="flex items-center gap-2 text-sm text-gray-600">
-              <a href="https://bayvillegolfcarts.com/" className="text-theme-primary hover:text-blue-800">Home</a>
+              <a href="/" className="text-theme-primary hover:text-blue-800">Home</a>
               <span>→</span>
-              <a href="https://bayvillegolfcarts.com/inventory" className="text-theme-primary hover:text-blue-800">Vehicles</a>
+              <a href="/inventory" className="text-theme-primary hover:text-blue-800">Vehicles</a>
               <span>→</span>
-              <a href="https://bayvillegolfcarts.com/evolution" className="text-theme-primary hover:text-blue-800">EVOLUTION</a>
+              <a href="/evolution" className="text-theme-primary hover:text-blue-800">EVOLUTION</a>
               <span>→</span>
               <span className="text-gray-900">CLASSIC 4 PLUS</span>
             </div>
@@ -72,12 +72,12 @@ export default function EvolutionClassic4Plus() {
 
                 {/* Action Buttons */}
                 <div className="flex flex-col sm:flex-row gap-4">
-                  <Link href="https://bayvillegolfcarts.com/contact">
+                  <Link href="/contact">
                     <Button size="lg" className="w-full sm:w-auto bg-theme-primary hover:bg-theme-primary text-white">
                       Get Quote
                     </Button>
                   </Link>
-                  <Link href="https://bayvillegolfcarts.com/contact">
+                  <Link href="/contact">
                     <Button size="lg" variant="outline" className="w-full sm:w-auto">
                       Schedule Test Drive
                     </Button>
@@ -99,7 +99,7 @@ export default function EvolutionClassic4Plus() {
         </section>
 
         {/* Premium Features */}
-        <section className="relative py-16 px-4 bg-gray-50 bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(249, 250, 251, 0.9)), url('https://bayvillegolfcarts.com/attached_assets/a-photograph-of-a-bright-and-modern-golf_ygMA1CzxR2i0uIyVxAfxjQ_ZqW2atbRQBmR7FYMnoTMSA_1753729066546.png')"}}>
+        <section className="relative py-16 px-4 bg-gray-50 bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(249, 250, 251, 0.9)), url('/attached_assets/a-photograph-of-a-bright-and-modern-golf_ygMA1CzxR2i0uIyVxAfxjQ_ZqW2atbRQBmR7FYMnoTMSA_1753729066546.png')"}}>
           <div className="max-w-7xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-4xl font-bold mb-4 text-theme-primary">Classic Features</h2>
@@ -246,7 +246,7 @@ export default function EvolutionClassic4Plus() {
               Contact Bucks County Golf Carts today for pricing, availability, and to schedule a test drive.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link href="https://bayvillegolfcarts.com/contact">
+              <Link href="/contact">
                 <Button size="lg" className="bg-white text-theme-primary hover:bg-gray-100">
                   Contact Us Today
                 </Button>

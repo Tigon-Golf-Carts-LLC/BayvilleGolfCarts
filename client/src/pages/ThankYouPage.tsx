@@ -148,17 +148,17 @@ export default function ThankYouPage() {
               While You Wait, Explore Our Services
             </h2>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link href="https://bayvillegolfcarts.com/inventory">
+              <Link href="/inventory">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white w-full sm:w-auto">
                   Browse Our Inventory
                 </Button>
               </Link>
-              <Link href="https://bayvillegolfcarts.com/rentals">
+              <Link href="/rentals">
                 <Button size="lg" variant="outline" className="border-theme-primary text-theme-primary hover:bg-theme-primary hover:text-white w-full sm:w-auto">
                   View Rental Options
                 </Button>
               </Link>
-              <Link href="https://bayvillegolfcarts.com/services">
+              <Link href="/services">
                 <Button size="lg" variant="outline" className="border-theme-primary text-theme-primary hover:bg-theme-primary hover:text-white w-full sm:w-auto">
                   Service & Maintenance
                 </Button>
@@ -166,7 +166,7 @@ export default function ThankYouPage() {
             </div>
             
             <div className="pt-8 border-t border-gray-200">
-              <Link href="https://bayvillegolfcarts.com/">
+              <Link href="/">
                 <Button variant="link" className="text-theme-primary hover:text-blue-700">
                   ← Return to Homepage
                 </Button>

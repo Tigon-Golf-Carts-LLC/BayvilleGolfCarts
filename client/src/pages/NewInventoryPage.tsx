@@ -241,7 +241,7 @@ export default function NewInventoryPage() {
               Our team can help you find the perfect golf cart or place a custom order.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link href="https://bayvillegolfcarts.com/contact">
+              <Link href="/contact">
                 <Button size="lg" className="bg-white text-blue-600 hover:bg-gray-100">
                   Contact Our Team
                 </Button>

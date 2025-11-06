@@ -84,9 +84,9 @@ export default function MontgomeryCountyMunicipalityPage({ municipality }: Montg
           <div className="max-w-7xl mx-auto px-4 py-3">
             <nav className="text-sm">
               <ol className="flex items-center space-x-2">
-                <li><Link href="https://bayvillegolfcarts.com/" className="text-gray-500 hover:text-gray-700">Home</Link></li>
+                <li><Link href="/" className="text-gray-500 hover:text-gray-700">Home</Link></li>
                 <li className="text-gray-400">/</li>
-                <li><Link href="https://bayvillegolfcarts.com/locations" className="text-gray-500 hover:text-gray-700">Montgomery County Locations</Link></li>
+                <li><Link href="/locations" className="text-gray-500 hover:text-gray-700">Montgomery County Locations</Link></li>
                 <li className="text-gray-400">/</li>
                 <li className="text-gray-900 font-medium">{fullName}</li>
               </ol>
@@ -107,7 +107,7 @@ export default function MontgomeryCountyMunicipalityPage({ municipality }: Montg
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
-                <Link href="https://bayvillegolfcarts.com/inventory" className="flex items-center gap-2">
+                <Link href="/inventory" className="flex items-center gap-2">
                   <Battery className="h-5 w-5" />
                   Browse Golf Carts
                 </Link>
@@ -181,7 +181,7 @@ export default function MontgomeryCountyMunicipalityPage({ municipality }: Montg
               </div>
               <div className="text-center mt-12">
                 <Button size="lg" asChild>
-                  <Link href="https://bayvillegolfcarts.com/inventory">
+                  <Link href="/inventory">
                     View Complete Inventory
                   </Link>
                 </Button>
@@ -307,7 +307,7 @@ export default function MontgomeryCountyMunicipalityPage({ municipality }: Montg
                 </Button>
               </a>
               <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-blue-600">
-                <Link href="https://bayvillegolfcarts.com/contact">Get Free Quote</Link>
+                <Link href="/contact">Get Free Quote</Link>
               </Button>
             </div>
           </div>

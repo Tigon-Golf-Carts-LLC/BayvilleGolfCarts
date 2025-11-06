@@ -20,11 +20,11 @@ export default function DenagoEvNomadXL() {
         <nav className="py-4 px-4 bg-white border-b border-gray-200">
           <div className="max-w-7xl mx-auto">
             <div className="flex items-center gap-2 text-sm text-gray-600">
-              <a href="https://bayvillegolfcarts.com/" className="text-theme-primary hover:text-blue-800">Home</a>
+              <a href="/" className="text-theme-primary hover:text-blue-800">Home</a>
               <span>→</span>
-              <a href="https://bayvillegolfcarts.com/inventory" className="text-theme-primary hover:text-blue-800">Vehicles</a>
+              <a href="/inventory" className="text-theme-primary hover:text-blue-800">Vehicles</a>
               <span>→</span>
-              <a href="https://bayvillegolfcarts.com/denago" className="text-theme-primary hover:text-blue-800">DENAGO</a>
+              <a href="/denago" className="text-theme-primary hover:text-blue-800">DENAGO</a>
               <span>→</span>
               <span className="text-gray-900">EV Nomad XL</span>
             </div>
@@ -32,7 +32,7 @@ export default function DenagoEvNomadXL() {
         </nav>
 
         {/* Vehicle Hero Section */}
-        <section className="relative py-20 px-4 bg-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(255, 255, 255, 0.9)), url('https://bayvillegolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png')"}}>
+        <section className="relative py-20 px-4 bg-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(255, 255, 255, 0.9)), url('/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png')"}}>
           <div className="max-w-7xl mx-auto">
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               <div className="order-2 lg:order-1">
@@ -70,7 +70,7 @@ export default function DenagoEvNomadXL() {
 
                 {/* Action Buttons */}
                 <div className="flex flex-col sm:flex-row gap-4">
-                  <Link href="https://bayvillegolfcarts.com/contact">
+                  <Link href="/contact">
                     <Button size="lg" className="w-full sm:w-auto bg-theme-orange hover:bg-orange-600 text-white">
                       Get Quote
                     </Button>
@@ -233,7 +233,7 @@ export default function DenagoEvNomadXL() {
               Contact Bucks County Golf Carts today to schedule a test drive or get a personalized quote for your DENAGO EV Nomad XL.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link href="https://bayvillegolfcarts.com/contact">
+              <Link href="/contact">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="w-5 h-5 mr-2" />
                   Get Quote Today

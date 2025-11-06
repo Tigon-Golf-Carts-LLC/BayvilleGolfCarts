@@ -62,7 +62,7 @@ export default function NewServicesPage() {
                 From routine maintenance to major repairs, our certified technicians have you covered.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Link href="https://bayvillegolfcarts.com/contact">
+                <Link href="/contact">
                   <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                     Schedule Service
                   </Button>
@@ -165,7 +165,7 @@ export default function NewServicesPage() {
               Contact us today to schedule your golf cart service or request a quote.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link href="https://bayvillegolfcarts.com/contact">
+              <Link href="/contact">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   Schedule Service Online
                 </Button>
