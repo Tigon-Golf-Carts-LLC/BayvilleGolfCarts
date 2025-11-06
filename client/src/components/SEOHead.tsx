@@ -49,7 +49,13 @@ export default function SEOHead({
 
     // Helper function to update or create link tag
     const updateLinkTag = (rel: string, href: string, attributes: Record<string, string> = {}) => {
-      const existingLink = document.querySelector(`link[rel="${rel}"]`);
+      // Build selector including hreflang if present (for alternate links)
+      let selector = `link[rel="${rel}"]`;
+      if (attributes.hreflang) {
+        selector += `[hreflang="${attributes.hreflang}"]`;
+      }
+      
+      const existingLink = document.querySelector(selector);
       if (existingLink) {
         existingLink.setAttribute("href", href);
         Object.entries(attributes).forEach(([key, value]) => {

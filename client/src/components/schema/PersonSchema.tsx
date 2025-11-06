@@ -15,11 +15,11 @@ interface PersonSchemaProps {
 export default function PersonSchema({
   name,
   jobTitle = "Golf Cart Specialist",
-  description = "Professional golf cart expert at Lackawanna County Golf Carts",
+  description = "Professional golf cart expert at Bayville Golf Carts",
   email,
   telephone,
   image,
-  worksFor = "Lackawanna County Golf Carts",
+  worksFor = "Bayville Golf Carts",
   url,
   sameAs = []
 }: PersonSchemaProps) {
