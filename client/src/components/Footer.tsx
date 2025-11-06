@@ -20,15 +20,15 @@ export default function Footer() {
             <div>
               <h4 className="text-gray-900 font-semibold text-sm mb-2">Navigation</h4>
               <ul className="space-y-2">
-                <li><Link href="/" className="text-gray-600 hover:text-gray-900 text-sm">Home</Link></li>
-                <li><Link href="/inventory" className="text-gray-600 hover:text-gray-900 text-sm">Inventory</Link></li>
-                <li><Link href="/rentals" className="text-gray-600 hover:text-gray-900 text-sm">Rentals</Link></li>
-                <li><Link href="/services" className="text-gray-600 hover:text-gray-900 text-sm">Services</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/" className="text-gray-600 hover:text-gray-900 text-sm">Home</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/inventory" className="text-gray-600 hover:text-gray-900 text-sm">Inventory</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/rentals" className="text-gray-600 hover:text-gray-900 text-sm">Rentals</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/services" className="text-gray-600 hover:text-gray-900 text-sm">Services</Link></li>
                 <li><a href="https://tigongolfcarts.com/apply-for-financing/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-gray-900 text-sm">Financing</a></li>
-                <li><Link href="/about" className="text-gray-600 hover:text-gray-900 text-sm">About</Link></li>
-                <li><Link href="/contact" className="text-gray-600 hover:text-gray-900 text-sm">Contact</Link></li>
-                <li><Link href="/evolution" className="text-gray-600 hover:text-gray-900 text-sm">Evolution Golf Carts</Link></li>
-                <li><Link href="/denago" className="text-gray-600 hover:text-gray-900 text-sm">Denago Golf Carts</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/about" className="text-gray-600 hover:text-gray-900 text-sm">About</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/contact" className="text-gray-600 hover:text-gray-900 text-sm">Contact</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/evolution" className="text-gray-600 hover:text-gray-900 text-sm">Evolution Golf Carts</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/denago" className="text-gray-600 hover:text-gray-900 text-sm">Denago Golf Carts</Link></li>
               </ul>
             </div>
 
@@ -36,12 +36,12 @@ export default function Footer() {
             <div>
               <h4 className="text-gray-900 font-semibold text-sm mb-2">Policies</h4>
               <ul className="space-y-2">
-                <li><Link href="/policies/terms-conditions" className="text-gray-600 hover:text-gray-900 text-sm">Terms & Conditions</Link></li>
-                <li><Link href="/policies/return-policy" className="text-gray-600 hover:text-gray-900 text-sm">Return Policy</Link></li>
-                <li><Link href="/privacy" className="text-gray-600 hover:text-gray-900 text-sm">Privacy Policy</Link></li>
-                <li><Link href="/policies/delivery-policy" className="text-gray-600 hover:text-gray-900 text-sm">Delivery Policy</Link></li>
-                <li><Link href="/policies/rental-policy" className="text-gray-600 hover:text-gray-900 text-sm">Rental Policy</Link></li>
-                <li><Link href="/policies/ethics-policy" className="text-gray-600 hover:text-gray-900 text-sm">Ethics Policy</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/policies/terms-conditions" className="text-gray-600 hover:text-gray-900 text-sm">Terms & Conditions</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/policies/return-policy" className="text-gray-600 hover:text-gray-900 text-sm">Return Policy</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/privacy" className="text-gray-600 hover:text-gray-900 text-sm">Privacy Policy</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/policies/delivery-policy" className="text-gray-600 hover:text-gray-900 text-sm">Delivery Policy</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/policies/rental-policy" className="text-gray-600 hover:text-gray-900 text-sm">Rental Policy</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/policies/ethics-policy" className="text-gray-600 hover:text-gray-900 text-sm">Ethics Policy</Link></li>
               </ul>
             </div>
           </div>
@@ -73,15 +73,15 @@ export default function Footer() {
             <div className="md:col-span-1">
               <h4 className="text-gray-900 font-semibold text-sm mb-3">Navigation</h4>
               <ul className="space-y-2">
-                <li><Link href="/" className="text-gray-600 hover:text-gray-900 text-sm">Home</Link></li>
-                <li><Link href="/inventory" className="text-gray-600 hover:text-gray-900 text-sm">Inventory</Link></li>
-                <li><Link href="/rentals" className="text-gray-600 hover:text-gray-900 text-sm">Rentals</Link></li>
-                <li><Link href="/services" className="text-gray-600 hover:text-gray-900 text-sm">Services</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/" className="text-gray-600 hover:text-gray-900 text-sm">Home</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/inventory" className="text-gray-600 hover:text-gray-900 text-sm">Inventory</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/rentals" className="text-gray-600 hover:text-gray-900 text-sm">Rentals</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/services" className="text-gray-600 hover:text-gray-900 text-sm">Services</Link></li>
                 <li><a href="https://tigongolfcarts.com/apply-for-financing/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-gray-900 text-sm">Financing</a></li>
-                <li><Link href="/about" className="text-gray-600 hover:text-gray-900 text-sm">About</Link></li>
-                <li><Link href="/contact" className="text-gray-600 hover:text-gray-900 text-sm">Contact</Link></li>
-                <li><Link href="/evolution" className="text-gray-600 hover:text-gray-900 text-sm">Evolution</Link></li>
-                <li><Link href="/denago" className="text-gray-600 hover:text-gray-900 text-sm">Denago</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/about" className="text-gray-600 hover:text-gray-900 text-sm">About</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/contact" className="text-gray-600 hover:text-gray-900 text-sm">Contact</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/evolution" className="text-gray-600 hover:text-gray-900 text-sm">Evolution</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/denago" className="text-gray-600 hover:text-gray-900 text-sm">Denago</Link></li>
               </ul>
             </div>
 
@@ -89,9 +89,9 @@ export default function Footer() {
             <div className="md:col-span-1">
               <h4 className="text-gray-900 font-semibold text-sm mb-3">POLICIES</h4>
               <ul className="space-y-2">
-                <li><Link href="/policies/terms-conditions" className="text-gray-600 hover:text-gray-900 text-sm">Terms & Conditions</Link></li>
-                <li><Link href="/policies/return-policy" className="text-gray-600 hover:text-gray-900 text-sm">Return Policy</Link></li>
-                <li><Link href="/privacy" className="text-gray-600 hover:text-gray-900 text-sm">Privacy Policy</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/policies/terms-conditions" className="text-gray-600 hover:text-gray-900 text-sm">Terms & Conditions</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/policies/return-policy" className="text-gray-600 hover:text-gray-900 text-sm">Return Policy</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/privacy" className="text-gray-600 hover:text-gray-900 text-sm">Privacy Policy</Link></li>
               </ul>
             </div>
 
@@ -99,9 +99,9 @@ export default function Footer() {
             <div className="md:col-span-1">
               <h4 className="text-gray-900 font-semibold text-sm mb-3">SERVICE POLICIES</h4>
               <ul className="space-y-2">
-                <li><Link href="/policies/delivery-policy" className="text-gray-600 hover:text-gray-900 text-sm">Delivery Policy</Link></li>
-                <li><Link href="/policies/rental-policy" className="text-gray-600 hover:text-gray-900 text-sm">Rental Policy</Link></li>
-                <li><Link href="/policies/storage-policy" className="text-gray-600 hover:text-gray-900 text-sm">Storage Policy</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/policies/delivery-policy" className="text-gray-600 hover:text-gray-900 text-sm">Delivery Policy</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/policies/rental-policy" className="text-gray-600 hover:text-gray-900 text-sm">Rental Policy</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/policies/storage-policy" className="text-gray-600 hover:text-gray-900 text-sm">Storage Policy</Link></li>
               </ul>
             </div>
 
@@ -109,9 +109,9 @@ export default function Footer() {
             <div className="md:col-span-1">
               <h4 className="text-gray-900 font-semibold text-sm mb-3">CONTENT POLICIES</h4>
               <ul className="space-y-2">
-                <li><Link href="/policies/publishing-policy" className="text-gray-600 hover:text-gray-900 text-sm">Publishing Policy</Link></li>
-                <li><Link href="/policies/feedback-policy" className="text-gray-600 hover:text-gray-900 text-sm">Feedback Policy</Link></li>
-                <li><Link href="/policies/corrections-policy" className="text-gray-600 hover:text-gray-900 text-sm">Corrections Policy</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/policies/publishing-policy" className="text-gray-600 hover:text-gray-900 text-sm">Publishing Policy</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/policies/feedback-policy" className="text-gray-600 hover:text-gray-900 text-sm">Feedback Policy</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/policies/corrections-policy" className="text-gray-600 hover:text-gray-900 text-sm">Corrections Policy</Link></li>
               </ul>
             </div>
 
@@ -119,9 +119,9 @@ export default function Footer() {
             <div className="md:col-span-1">
               <h4 className="text-gray-900 font-semibold text-sm mb-3">WORK POLICIES</h4>
               <ul className="space-y-2 mb-4">
-                <li><Link href="/policies/diversity-policy" className="text-gray-600 hover:text-gray-900 text-sm">Diversity Policy</Link></li>
-                <li><Link href="/policies/ethics-policy" className="text-gray-600 hover:text-gray-900 text-sm">Ethics Policy</Link></li>
-                <li><Link href="/policies/staffing-report" className="text-gray-600 hover:text-gray-900 text-sm">Staffing Report</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/policies/diversity-policy" className="text-gray-600 hover:text-gray-900 text-sm">Diversity Policy</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/policies/ethics-policy" className="text-gray-600 hover:text-gray-900 text-sm">Ethics Policy</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/policies/staffing-report" className="text-gray-600 hover:text-gray-900 text-sm">Staffing Report</Link></li>
               </ul>
               <div className="space-y-2">
                 <p className="text-gray-900 font-semibold text-sm">Phone: <a href="tel:1-844-844-6638" className="hover:text-blue-600">1-844-844-6638</a></p>
@@ -160,8 +160,8 @@ export default function Footer() {
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <div className="text-gray-600 text-sm">
               © 2025 Bayville Golf Carts. All rights reserved. | 
-              <Link href="/privacy-policy" className="hover:text-gray-900 ml-1">Privacy Policy</Link> | 
-              <Link href="/terms-of-service" className="hover:text-gray-900 ml-1">Terms of Service</Link>
+              <Link href="https://bayvillegolfcarts.com/privacy-policy" className="hover:text-gray-900 ml-1">Privacy Policy</Link> | 
+              <Link href="https://bayvillegolfcarts.com/terms-of-service" className="hover:text-gray-900 ml-1">Terms of Service</Link>
             </div>
             <div className="text-gray-600 text-sm">
               Bayville Golf Carts - Serving all Bayville area locations with premium golf carts and exceptional service.

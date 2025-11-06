@@ -76,7 +76,7 @@ export default function HomePage() {
                 Serving Berkeley Township, Toms River, Beachwood, and all Bayville area towns and communities throughout New Jersey.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
-                <Link href="/inventory" className="w-full sm:w-auto">
+                <Link href="https://bayvillegolfcarts.com/inventory" className="w-full sm:w-auto">
                   <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white w-full sm:w-auto">
                     View Inventory
                   </Button>
@@ -90,7 +90,7 @@ export default function HomePage() {
             </div>
             <div className="relative">
               <img 
-                src="/attached_assets/D6-XT6-4wd-color-PORTIMAO-BLUE_1753135231312.png" 
+                src="https://bayvillegolfcarts.com/attached_assets/D6-XT6-4wd-color-PORTIMAO-BLUE_1753135231312.png" 
                 alt="Golf Cart" 
                 className="w-full h-auto max-w-lg mx-auto"
               />
@@ -250,7 +250,7 @@ export default function HomePage() {
                   <span className="text-2xl font-bold text-blue-600">
                     $12,995
                   </span>
-                  <Link href="/vehicle/evolution-d5-maverick-4-plus">
+                  <Link href="https://bayvillegolfcarts.com/vehicle/evolution-d5-maverick-4-plus">
                     <Button size="sm" className="bg-theme-orange hover:bg-orange-600 text-white px-4 py-2">
                       View Details
                     </Button>
@@ -282,7 +282,7 @@ export default function HomePage() {
                   <span className="text-2xl font-bold text-blue-600">
                     $16,995
                   </span>
-                  <Link href="/vehicle/evolution-d6-max-xt4">
+                  <Link href="https://bayvillegolfcarts.com/vehicle/evolution-d6-max-xt4">
                     <Button size="sm" className="bg-theme-orange hover:bg-orange-600 text-white px-4 py-2">
                       View Details
                     </Button>
@@ -314,7 +314,7 @@ export default function HomePage() {
                   <span className="text-2xl font-bold text-blue-600">
                     $11,995
                   </span>
-                  <Link href="/vehicle/denago-ev-city">
+                  <Link href="https://bayvillegolfcarts.com/vehicle/denago-ev-city">
                     <Button size="sm" className="bg-theme-orange hover:bg-orange-600 text-white px-4 py-2">
                       View Details
                     </Button>
@@ -324,7 +324,7 @@ export default function HomePage() {
             </Card>
           </div>
 
-          <Link href="/inventory">
+          <Link href="https://bayvillegolfcarts.com/inventory">
             <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
               View Full Inventory
             </Button>
@@ -355,7 +355,7 @@ export default function HomePage() {
                 </div>
               </div>
 
-              <Link href="/about">
+              <Link href="https://bayvillegolfcarts.com/about">
                 <Button className="bg-theme-orange hover:bg-orange-600 text-white w-full md:w-auto">
                   Learn More
                 </Button>
@@ -447,7 +447,7 @@ export default function HomePage() {
             <p className="text-gray-600 mb-4">For general inquiries and support throughout Bayville, New Jersey</p>
             <div className="flex flex-col md:flex-row justify-center items-center gap-4">
               <a href="tel:1-844-844-6638" className="text-2xl font-bold text-theme-orange hover:underline">1-844-844-6638</a>
-              <Link href="/contact">
+              <Link href="https://bayvillegolfcarts.com/contact">
                 <Button className="bg-theme-orange hover:bg-orange-600 text-white">
                   Contact Us
                 </Button>

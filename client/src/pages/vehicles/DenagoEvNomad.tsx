@@ -24,11 +24,11 @@ export default function DenagoEvNomad() {
         <nav className="py-4 px-4 bg-white border-b border-gray-200">
           <div className="max-w-7xl mx-auto">
             <div className="flex items-center gap-2 text-sm text-gray-600">
-              <a href="/" className="text-theme-primary hover:text-blue-800">Home</a>
+              <a href="https://bayvillegolfcarts.com/" className="text-theme-primary hover:text-blue-800">Home</a>
               <span>→</span>
-              <a href="/inventory" className="text-theme-primary hover:text-blue-800">Vehicles</a>
+              <a href="https://bayvillegolfcarts.com/inventory" className="text-theme-primary hover:text-blue-800">Vehicles</a>
               <span>→</span>
-              <a href="/denago" className="text-theme-primary hover:text-blue-800">DENAGO</a>
+              <a href="https://bayvillegolfcarts.com/denago" className="text-theme-primary hover:text-blue-800">DENAGO</a>
               <span>→</span>
               <span className="text-gray-900">EV NOMAD</span>
             </div>
@@ -74,7 +74,7 @@ export default function DenagoEvNomad() {
 
                 {/* Action Buttons */}
                 <div className="flex flex-col sm:flex-row gap-4">
-                  <Link href="/contact">
+                  <Link href="https://bayvillegolfcarts.com/contact">
                     <Button size="lg" className="w-full sm:w-auto bg-theme-orange hover:bg-orange-600 text-white">
                       Get Quote
                     </Button>
@@ -253,7 +253,7 @@ export default function DenagoEvNomad() {
               Contact Bucks County Golf Carts today for pricing, availability, and to schedule an off-road test drive.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link href="/contact">
+              <Link href="https://bayvillegolfcarts.com/contact">
                 <Button size="lg" className="bg-white text-theme-primary hover:bg-gray-100">
                   Contact Us Today
                 </Button>

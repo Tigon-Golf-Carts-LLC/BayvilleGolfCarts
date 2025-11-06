@@ -199,9 +199,9 @@ function CommunityRentalPage({
           <div className="max-w-7xl mx-auto px-4 py-3">
             <nav className="text-sm">
               <ol className="flex items-center space-x-2">
-                <li><Link href="/" className="text-gray-500 hover:text-gray-700">Home</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/" className="text-gray-500 hover:text-gray-700">Home</Link></li>
                 <li className="text-gray-400">/</li>
-                <li><Link href="/rentals" className="text-gray-500 hover:text-gray-700">Rentals</Link></li>
+                <li><Link href="https://bayvillegolfcarts.com/rentals" className="text-gray-500 hover:text-gray-700">Rentals</Link></li>
                 <li className="text-gray-400">/</li>
                 <li className="text-gray-900 font-medium">{communityName} Rentals</li>
               </ol>
@@ -228,7 +228,7 @@ function CommunityRentalPage({
                 </Button>
               </a>
               <Button size="lg" className="bg-white text-blue-600 hover:bg-gray-100 border-white">
-                <Link href="/inventory" className="flex items-center gap-2">
+                <Link href="https://bayvillegolfcarts.com/inventory" className="flex items-center gap-2">
                   <Battery className="h-5 w-5" />
                   View Golf Carts
                 </Link>
@@ -306,7 +306,7 @@ function CommunityRentalPage({
                 <p className="text-gray-600 mb-4">Get rental information and quotes</p>
                 <div className="flex flex-col md:flex-row justify-center items-center gap-4">
                   <span className="text-lg font-semibold text-gray-700">info@montcogolfcarts.com</span>
-                  <Link href="/contact">
+                  <Link href="https://bayvillegolfcarts.com/contact">
                     <Button className="bg-blue-600 hover:bg-blue-700 text-white">
                       Contact Form
                     </Button>

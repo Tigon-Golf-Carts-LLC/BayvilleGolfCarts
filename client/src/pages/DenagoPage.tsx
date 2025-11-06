@@ -170,7 +170,7 @@ export default function DenagoPage() {
                   Call 1-844-844-6638
                 </Button>
               </a>
-              <Link href="/inventory">
+              <Link href="https://bayvillegolfcarts.com/inventory">
                 <Button size="lg" variant="outline" className="bg-white text-gray-900 border-white hover:bg-gray-100">
                   View DENAGO Models
                 </Button>
@@ -337,7 +337,7 @@ export default function DenagoPage() {
                           View Details
                         </Button>
                       </Link>
-                      <Link href="/contact">
+                      <Link href="https://bayvillegolfcarts.com/contact">
                         <Button variant="outline" className="w-full border-theme-primary text-theme-primary hover:bg-theme-primary hover:text-white">
                           Get Quote
                         </Button>
@@ -353,12 +353,12 @@ export default function DenagoPage() {
                 Can't decide? Compare all DENAGO models or schedule a test drive to experience the difference.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Link href="/inventory">
+                <Link href="https://bayvillegolfcarts.com/inventory">
                   <Button size="lg" className="bg-theme-primary hover:bg-blue-800 text-white">
                     Compare All Models
                   </Button>
                 </Link>
-                <Link href="/contact">
+                <Link href="https://bayvillegolfcarts.com/contact">
                   <Button size="lg" variant="outline" className="border-theme-orange text-theme-orange hover:bg-theme-orange hover:text-white">
                     Schedule Test Drive
                   </Button>
@@ -425,7 +425,7 @@ export default function DenagoPage() {
                   Call 1-844-844-6638
                 </Button>
               </a>
-              <Link href="/contact">
+              <Link href="https://bayvillegolfcarts.com/contact">
                 <Button size="lg" variant="outline" className="text-gray-900 bg-white border-white hover:bg-gray-100 hover:text-gray-900">
                   Schedule Test Drive
                 </Button>

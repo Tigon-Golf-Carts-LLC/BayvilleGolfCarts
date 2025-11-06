@@ -15,12 +15,12 @@ export default function Navigation() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   const navItems = [
-    { path: "/", label: "Home" },
-    { path: "/inventory", label: "Inventory" },
-    { path: "/rentals", label: "Rentals" },
-    { path: "/services", label: "Services" },
-    { path: "/showroom", label: "Showroom" },
-    { path: "/contact", label: "Contact" },
+    { path: "https://bayvillegolfcarts.com/", label: "Home" },
+    { path: "https://bayvillegolfcarts.com/inventory", label: "Inventory" },
+    { path: "https://bayvillegolfcarts.com/rentals", label: "Rentals" },
+    { path: "https://bayvillegolfcarts.com/services", label: "Services" },
+    { path: "https://bayvillegolfcarts.com/showroom", label: "Showroom" },
+    { path: "https://bayvillegolfcarts.com/contact", label: "Contact" },
   ];
 
   const isActive = (path: string) => {
@@ -35,12 +35,12 @@ export default function Navigation() {
           <div className="flex items-center space-x-3">
             <div className="rounded-lg">
               <img 
-                src="/attached_assets/BAYVILLE GOLF CARTS_1756300900325.png" 
+                src="https://bayvillegolfcarts.com/attached_assets/BAYVILLE GOLF CARTS_1756300900325.png" 
                 alt="Bayville Golf Carts Logo" 
                 className="h-20 w-20 object-contain"
               />
             </div>
-            <Link href="/">
+            <Link href="https://bayvillegolfcarts.com/">
               <div className="cursor-pointer">
                 <div className="text-lg font-bold text-theme-primary" style={{lineHeight: '1.1'}}>
                   BAYVILLE<br />
@@ -75,17 +75,17 @@ export default function Navigation() {
                 </DropdownMenuTrigger>
                 <DropdownMenuContent align="end">
                   <DropdownMenuItem asChild>
-                    <Link href="/toms-river-golf-carts" className="w-full">
+                    <Link href="https://bayvillegolfcarts.com/toms-river-golf-carts" className="w-full">
                       Toms River
                     </Link>
                   </DropdownMenuItem>
                   <DropdownMenuItem asChild>
-                    <Link href="/seaside-heights-golf-carts" className="w-full">
+                    <Link href="https://bayvillegolfcarts.com/seaside-heights-golf-carts" className="w-full">
                       Seaside Heights
                     </Link>
                   </DropdownMenuItem>
                   <DropdownMenuItem asChild>
-                    <Link href="/beachwood-golf-carts" className="w-full">
+                    <Link href="https://bayvillegolfcarts.com/beachwood-golf-carts" className="w-full">
                       Beachwood
                     </Link>
                   </DropdownMenuItem>
@@ -100,17 +100,17 @@ export default function Navigation() {
                 </DropdownMenuTrigger>
                 <DropdownMenuContent align="end">
                   <DropdownMenuItem asChild>
-                    <Link href="/about" className="w-full">
+                    <Link href="https://bayvillegolfcarts.com/about" className="w-full">
                       About Us
                     </Link>
                   </DropdownMenuItem>
                   <DropdownMenuItem asChild>
-                    <Link href="/financing" className="w-full">
+                    <Link href="https://bayvillegolfcarts.com/financing" className="w-full">
                       Financing
                     </Link>
                   </DropdownMenuItem>
                   <DropdownMenuItem asChild>
-                    <Link href="/eco-impact" className="w-full">
+                    <Link href="https://bayvillegolfcarts.com/eco-impact" className="w-full">
                       Eco-Impact Calculator
                     </Link>
                   </DropdownMenuItem>
@@ -159,21 +159,21 @@ export default function Navigation() {
                       Areas
                     </div>
                     <Link
-                      href="/toms-river-golf-carts"
+                      href="https://bayvillegolfcarts.com/toms-river-golf-carts"
                       className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
                       Toms River
                     </Link>
                     <Link
-                      href="/seaside-heights-golf-carts"
+                      href="https://bayvillegolfcarts.com/seaside-heights-golf-carts"
                       className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
                       Seaside Heights
                     </Link>
                     <Link
-                      href="/beachwood-golf-carts"
+                      href="https://bayvillegolfcarts.com/beachwood-golf-carts"
                       className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
@@ -187,21 +187,21 @@ export default function Navigation() {
                       About
                     </div>
                     <Link
-                      href="/about"
+                      href="https://bayvillegolfcarts.com/about"
                       className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
                       About Us
                     </Link>
                     <Link
-                      href="/financing"
+                      href="https://bayvillegolfcarts.com/financing"
                       className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
                       Financing
                     </Link>
                     <Link
-                      href="/eco-impact"
+                      href="https://bayvillegolfcarts.com/eco-impact"
                       className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >

@@ -236,7 +236,7 @@ export default function MunicipalityRentalPage({
                   Call Now: {businessPhone}
                 </Button>
               </a>
-              <Link href="/contact">
+              <Link href="https://bayvillegolfcarts.com/contact">
                 <Button size="lg" className="bg-white text-theme-primary hover:bg-gray-100 shadow-lg">
                   Get Free Quote
                 </Button>
@@ -432,7 +432,7 @@ export default function MunicipalityRentalPage({
                   </div>
                   <div className="text-center">
                     <p className="text-sm text-gray-500 mb-2">Or get a free quote online</p>
-                    <Link href="/contact">
+                    <Link href="https://bayvillegolfcarts.com/contact">
                       <Button variant="outline" size="lg" className="w-full">
                         Request Free Quote
                       </Button>
@@ -460,7 +460,7 @@ export default function MunicipalityRentalPage({
                   Call {businessPhone}
                 </Button>
               </a>
-              <Link href="/contact">
+              <Link href="https://bayvillegolfcarts.com/contact">
                 <Button size="lg" className="bg-white text-theme-primary hover:bg-gray-100">
                   Contact Us
                 </Button>

@@ -107,7 +107,7 @@ export default function TownPage({ townName, townType }: TownPageProps) {
                 Serving {townName} residents with premium DENAGO and EVOLUTION electric golf carts.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
-                <Link href="/inventory" className="w-full sm:w-auto">
+                <Link href="https://bayvillegolfcarts.com/inventory" className="w-full sm:w-auto">
                   <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white w-full sm:w-auto">
                     Shop Golf Carts
                   </Button>
@@ -119,7 +119,7 @@ export default function TownPage({ townName, townType }: TownPageProps) {
             </div>
             <div className="relative">
               <img 
-                src="/attached_assets/D6-XT6-4wd-color-PORTIMAO-BLUE_1753135231312.png" 
+                src="https://bayvillegolfcarts.com/attached_assets/D6-XT6-4wd-color-PORTIMAO-BLUE_1753135231312.png" 
                 alt={`Golf Cart ${townName}`}
                 className="w-full h-auto max-w-lg mx-auto"
               />
@@ -291,7 +291,7 @@ export default function TownPage({ townName, townType }: TownPageProps) {
             ))}
           </div>
 
-          <Link href="/inventory">
+          <Link href="https://bayvillegolfcarts.com/inventory">
             <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
               View All Golf Carts
             </Button>

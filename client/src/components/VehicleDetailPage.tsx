@@ -154,7 +154,7 @@ export default function VehicleDetailPage({
                       Call 1-844-844-6638
                     </Button>
                   </a>
-                  <Link href="/contact">
+                  <Link href="https://bayvillegolfcarts.com/contact">
                     <Button size="lg" variant="outline" className="bg-white text-gray-900 border-white hover:bg-gray-100">
                       Request Quote
                     </Button>
@@ -260,7 +260,7 @@ export default function VehicleDetailPage({
                   View {vehicleName} Details
                 </Button>
               </a>
-              <Link href="/contact">
+              <Link href="https://bayvillegolfcarts.com/contact">
                 <Button size="lg" variant="outline" className="border-theme-primary text-theme-primary hover:bg-theme-primary hover:text-white">
                   Schedule Test Drive
                 </Button>
@@ -322,7 +322,7 @@ export default function VehicleDetailPage({
                   Call 1-844-844-6638
                 </Button>
               </a>
-              <Link href="/contact">
+              <Link href="https://bayvillegolfcarts.com/contact">
                 <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-theme-primary">
                   Contact Us Today
                 </Button>

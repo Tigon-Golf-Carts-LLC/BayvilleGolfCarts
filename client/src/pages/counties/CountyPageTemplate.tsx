@@ -81,7 +81,7 @@ export default function CountyPageTemplate({ county, municipalities }: CountyPag
                   Call 1-844-844-6638
                 </Button>
               </a>
-              <Link href="/inventory">
+              <Link href="https://bayvillegolfcarts.com/inventory">
                 <Button size="lg" variant="outline" className="bg-white text-gray-900 border-white hover:bg-gray-100">
                   View Available Golf Carts
                 </Button>
@@ -137,7 +137,7 @@ export default function CountyPageTemplate({ county, municipalities }: CountyPag
 
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
               {largestMunicipalities.map((municipality) => (
-                <Link key={municipality.slug} href={municipality.url}>
+                <Link key={municipality.slug} href={`https://bayvillegolfcarts.com${municipality.url}`}>
                   <Card className="border-none shadow-md hover:shadow-lg transition-shadow cursor-pointer h-full">
                     <CardHeader>
                       <div className="flex items-center justify-between">
@@ -177,7 +177,7 @@ export default function CountyPageTemplate({ county, municipalities }: CountyPag
 
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4">
               {allMunicipalitiesAlphabetical.map((municipality) => (
-                <Link key={municipality.slug} href={municipality.url}>
+                <Link key={municipality.slug} href={`https://bayvillegolfcarts.com${municipality.url}`}>
                   <div className="p-4 bg-gray-50 rounded-lg hover:bg-theme-orange hover:text-white transition-colors cursor-pointer">
                     <h3 className="font-semibold text-sm">{municipality.name}</h3>
                     <p className="text-xs opacity-75 mt-1">{municipality.type}</p>
@@ -204,7 +204,7 @@ export default function CountyPageTemplate({ county, municipalities }: CountyPag
                   Call 1-844-844-6638
                 </Button>
               </a>
-              <Link href="/contact">
+              <Link href="https://bayvillegolfcarts.com/contact">
                 <Button size="lg" variant="outline" className="bg-transparent border-white text-white hover:bg-white hover:text-gray-900">
                   <Mail className="w-5 h-5 mr-2" />
                   Contact Form
