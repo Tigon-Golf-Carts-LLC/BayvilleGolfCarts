@@ -35,7 +35,7 @@ export default function ContactPage() {
 
   const contactMutation = useMutation({
     mutationFn: async (data: ContactForm) => {
-      const response = await fetch("/api/contact", {
+      const response = await fetch("https://bayvillegolfcarts.com/api/contact", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
